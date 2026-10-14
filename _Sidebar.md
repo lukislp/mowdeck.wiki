@@ -53,6 +53,7 @@
   - [ADR 0034: Linked cloud accounts and device discovery](ADR-0034-Linked-Cloud-Accounts-And-Device-Discovery)
   - [ADR 0035: Server-side camera frames and automatic AI analysis on errors](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis)
   - [ADR 0036: Native app shells with Capacitor, loading the web app from the server](ADR-0036-Native-App-Shells-With-Capacitor)
+  - [ADR 0037: Camera panorama calibration in the browser, with the AI supplying points only](ADR-0037-Camera-Panorama-Calibration)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

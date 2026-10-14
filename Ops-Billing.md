@@ -68,7 +68,7 @@ curl https://mowdeck.example.org/api/v1/billing/status
   ```
 
   (`--status active|trialing|past_due|unpaid|canceled|...`; the account id is in `GET /api/v1/identity/me`).
-- **stripe-mock** (`stripe/stripe-mock`, in `infra/images.txt` for CI): `BILLING_STRIPE_API_BASE=http://stripe-mock:12111` with any `sk_test_...` key validates every request against Stripe's API definition, but it keeps no state and sends no webhooks.
+- **stripe-mock** (`stripe/stripe-mock`, pinned in `.github/workflows/ci.yml` for the python job): `BILLING_STRIPE_API_BASE=http://stripe-mock:12111` with any `sk_test_...` key validates every request against Stripe's API definition, but it keeps no state and sends no webhooks.
 
 ## Operations
 
@@ -79,4 +79,4 @@ curl https://mowdeck.example.org/api/v1/billing/status
 
 ---
 
-Mirrored from `docs/ops/billing.md` at commit 07652b271dc0949be1ab46d7ea9b3b6910b3966c. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/billing.md` at commit 723e8b270c2a8bf75e3c879fb791eb556662bbc0. Edit the file in the repository, not this wiki page.

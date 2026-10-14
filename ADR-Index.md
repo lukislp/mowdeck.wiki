@@ -40,7 +40,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0034](ADR-0034-Linked-Cloud-Accounts-And-Device-Discovery) | Linked cloud accounts and device discovery | Accepted |
 | [0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis) | Server-side camera frames and automatic AI analysis on errors | Accepted |
 | [0036](ADR-0036-Native-App-Shells-With-Capacitor) | Native app shells with Capacitor, loading the web app from the server | Accepted |
+| [0037](ADR-0037-Camera-Panorama-Calibration) | Camera panorama calibration in the browser, with the AI supplying points only | Superseded |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 07652b271dc0949be1ab46d7ea9b3b6910b3966c. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 723e8b270c2a8bf75e3c879fb791eb556662bbc0. Edit the file in the repository, not this wiki page.
