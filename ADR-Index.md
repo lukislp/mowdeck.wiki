@@ -41,7 +41,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis) | Server-side camera frames and automatic AI analysis on errors | Accepted |
 | [0036](ADR-0036-Native-App-Shells-With-Capacitor) | Native app shells with Capacitor, loading the web app from the server | Accepted |
 | [0037](ADR-0037-Camera-Panorama-Calibration) | Camera panorama calibration in the browser, with the AI supplying points only | Superseded |
+| [0038](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates) | Dual link per mower (Bluetooth bridge next to the cloud) and firmware updates | Proposed |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 723e8b270c2a8bf75e3c879fb791eb556662bbc0. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 6f2d65a047c49a81b6b5aa090511de2933e289f6. Edit the file in the repository, not this wiki page.
