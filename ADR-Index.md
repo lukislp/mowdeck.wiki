@@ -1,0 +1,46 @@
+# Architecture decisions
+
+Every architecture decision is recorded as an ADR in a MADR-like format with the headings Status, Context, Decision and Consequences. Files are named `NNNN-kebab-case-title.md`; start from `template.md` in this directory. Decisions are never rewritten: a changed decision gets a new ADR that supersedes the old one. A test in `tools/repo-checks` enforces the structure.
+
+| ADR | Title | Status |
+| --- | --- | --- |
+| [0001](ADR-0001-Openfga-For-Authorization) | OpenFGA instead of self-built authorization | Accepted |
+| [0002](ADR-0002-Self-Built-Identity-Service) | Self-built Identity service in FastAPI instead of Keycloak or Zitadel | Accepted |
+| [0003](ADR-0003-Sveltekit-For-The-Web-App) | SvelteKit for the web app | Accepted |
+| [0004](ADR-0004-Monorepo-With-Uv-Workspace) | Monorepo with a uv workspace | Accepted |
+| [0005](ADR-0005-Licensing) | AGPL-3.0 for services and apps, Apache-2.0 for libraries | Accepted |
+| [0006](ADR-0006-Postgresql-For-All-Persistence) | PostgreSQL for all persistence, no SQLite | Accepted |
+| [0007](ADR-0007-Nats-Jetstream-Event-Bus) | NATS JetStream as event bus | Accepted |
+| [0008](ADR-0008-Traefik-As-Gateway) | Traefik as gateway | Accepted |
+| [0009](ADR-0009-Command-And-Event-Envelopes) | Command and event envelopes, subject naming and de-duplication | Accepted |
+| [0010](ADR-0010-Python-3-13) | Python 3.13 for all services and libraries | Accepted |
+| [0011](ADR-0011-Gpl-Package-For-Pymammotion-Adapter) | Separate GPL-3.0 package for the PyMammotion adapter | Accepted |
+| [0012](ADR-0012-Mower-Control-Interface-And-Safety-Rules) | Mower control interface and safety rules | Accepted |
+| [0013](ADR-0013-Device-Gateway-Registry-And-Sharding) | Device-Gateway registry, sharding and per-mower concurrency | Accepted |
+| [0014](ADR-0014-Authorization-Model-And-Tuple-Ownership) | Authorization model, tuple ownership and the mowdeck-authz client | Accepted |
+| [0015](ADR-0015-Tokens-Sessions-And-Key-Rotation) | Tokens, sessions and key rotation | Accepted |
+| [0016](ADR-0016-Fleet-Commands-And-Authorization-Per-Command-Kind) | Fleet commands and authorization per command kind | Accepted |
+| [0017](ADR-0017-Telemetry-Storage-And-Retention) | Telemetry storage and retention | Accepted |
+| [0018](ADR-0018-Realtime-Websocket-Protocol) | Realtime WebSocket protocol | Accepted |
+| [0019](ADR-0019-Mammotion-Adapter-Transports) | Mammotion adapter transports, manual drive and secrets | Accepted |
+| [0020](ADR-0020-Web-App-Architecture) | Web app architecture | Accepted |
+| [0021](ADR-0021-Browser-Auth-Flow) | Browser authentication flow | Accepted |
+| [0022](ADR-0022-Notifications-Rules-And-Delivery) | Notifications: rules, recipients and delivery | Accepted |
+| [0023](ADR-0023-Map-Rendering-And-Projection) | Map rendering and projection | Accepted |
+| [0024](ADR-0024-Scheduler-Recurrence-Rain-Pause-And-Command-Issuing) | Scheduler: recurrence, rain pause and command issuing | Accepted |
+| [0025](ADR-0025-Home-Assistant-Integration-As-Api-Client) | Home Assistant integration as a pure API client | Accepted |
+| [0026](ADR-0026-Manual-Drive-Channel) | Manual drive channel over the Realtime WebSocket | Accepted |
+| [0027](ADR-0027-Health-History-And-Theft-Alarm) | Health history and theft alarm | Accepted |
+| [0028](ADR-0028-Entitlements-Plans-And-Enforcement) | Entitlements: plans as data and enforcement | Accepted |
+| [0029](ADR-0029-Helm-Chart-And-Release-Pipeline) | Helm chart and release pipeline | Accepted |
+| [0030](ADR-0030-Mowing-Patterns-And-Planner) | Mowing patterns as plug-ins and the Planner | Accepted |
+| [0031](ADR-0031-Billing-With-Stripe-Adapter) | Billing with a Stripe adapter | Accepted |
+| [0032](ADR-0032-Live-Camera-Over-Agora) | Live camera over Agora, joined directly by the browser | Accepted |
+| [0033](ADR-0033-Vision-Assisted-Recovery-With-Approval) | Vision-assisted recovery with human approval | Accepted |
+| [0034](ADR-0034-Linked-Cloud-Accounts-And-Device-Discovery) | Linked cloud accounts and device discovery | Accepted |
+| [0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis) | Server-side camera frames and automatic AI analysis on errors | Accepted |
+| [0036](ADR-0036-Native-App-Shells-With-Capacitor) | Native app shells with Capacitor, loading the web app from the server | Accepted |
+
+---
+
+Mirrored from `docs/adr/README.md` at commit 07652b271dc0949be1ab46d7ea9b3b6910b3966c. Edit the file in the repository, not this wiki page.
