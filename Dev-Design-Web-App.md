@@ -852,4 +852,4 @@ Corrections to sections 3.1, 4.4 and 12.6 and to the Task 21 note on grouping mo
 
 ---
 
-Mirrored from `docs/dev/design-web-app.md` at commit 2c87fcd91f6c5e2145a3a5b53c308d2290188468. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/design-web-app.md` at commit c45cf13c0e26cd8aa8ea4ab7f834a9e432b64250. Edit the file in the repository, not this wiki page.
