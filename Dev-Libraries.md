@@ -148,7 +148,7 @@ flowchart LR
 | `geo` | local metres to WGS84 and back, point in polygon |
 | `testing` | `ManualClock` and `ManualTimers` to test timing without sleeping |
 | `SpotMowRun` | spot mowing driven by MowDeck ([ADR 0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths)): drives a Planner plan with joystick frames through the controller (`SpotMow`, rule 12), with a `Geofence` from the map, pure-pursuit steering, RTK pauses and aborts; reads only the neutral state; uses a drive calibration (`SpotRunConfig.calibrated`) and ends `stalled` without progress ([ADR 0042](ADR-0042-Drive-Calibration)) |
-| `DriveCalibrationRun` | drive calibration ([ADR 0042](ADR-0042-Drive-Calibration)): forward and turn steps over the drive channel (`DriveCalibrate`, rule 13), fits full-scale speed, yaw rate and dead zones; blades off, room check, 1.5 m forward budget |
+| `DriveCalibrationRun` | drive calibration ([ADR 0042](ADR-0042-Drive-Calibration)): forward and turn steps over the drive channel (`DriveCalibrate`, rule 13), measures each step over its steady window (without the first 1.5 s, at least 4 reports in 3 s, else `invalid`), drops inconsistent turn pairs and outliers, fits full-scale speed, yaw rate and dead zones from at least two points per axis; blades off, room check, 1.5 m forward budget |
 
 ```python
 from mowdeck_control import MowerController, SimulatedMower
@@ -267,4 +267,4 @@ Settings: `MOWDECK_AUTH_JWKS_URL` (Compose: `http://identity:8000/.well-known/jw
 
 ---
 
-Mirrored from `docs/dev/libraries.md` at commit 357aba38b20f12863ff87b239c86dac4d3dde5fc. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/libraries.md` at commit 0b526af5f1cf83f19b7d919b1f6fe338d73feb09. Edit the file in the repository, not this wiki page.
