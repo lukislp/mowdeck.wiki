@@ -59,6 +59,7 @@
   - [ADR 0040: Link heartbeat for online status](ADR-0040-Link-Heartbeat-For-Online-Status)
   - [ADR 0041: Spot runs from the dock: undock, transit and return](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return)
   - [ADR 0042: Drive calibration](ADR-0042-Drive-Calibration)
+  - [ADR 0043: Turn styles](ADR-0043-Turn-Styles)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

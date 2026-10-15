@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-15); amended by [ADR 0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) (2026-10-15): a run may start at the dock (undocking, a transit planned on the map instead of the straight approach of at most 10 m, the return to the dock afterwards); amended by [ADR 0042](ADR-0042-Drive-Calibration) (2026-10-15): the stick scale, steering gains and `turn_max` come from a drive calibration, and the run-time limit is progress based (`stalled` after 60 s without progress, overall cap `max(20 min, 3 × estimate)`).
+Accepted (2026-10-15); amended by [ADR 0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) (2026-10-15): a run may start at the dock (undocking, a transit planned on the map instead of the straight approach of at most 10 m, the return to the dock afterwards); amended by [ADR 0042](ADR-0042-Drive-Calibration) (2026-10-15): the stick scale, steering gains and `turn_max` come from a drive calibration, and the run-time limit is progress based (`stalled` after 60 s without progress, overall cap `max(20 min, 3 × estimate)`); amended by [ADR 0043](ADR-0043-Turn-Styles) (2026-10-15): the run turns at lane ends as a turn style says (`in_place`, `arc`, `multi_point` with reverse legs), follows shaped turns at 15 °/s at most and turns in place only with `in_place`, where no shaped turn applies or at the geofence's edge.
 
 ## Context
 
@@ -44,4 +44,4 @@ Easier: any spot the Planner can plan can be mown, also on mowers that only acce
 
 ---
 
-Mirrored from `docs/adr/0039-spot-mowing-by-mowdeck-driven-paths.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0039-spot-mowing-by-mowdeck-driven-paths.md` at commit 05f92f9e583cd8d626ddf4d2c7c17cb227e0029f. Edit the file in the repository, not this wiki page.

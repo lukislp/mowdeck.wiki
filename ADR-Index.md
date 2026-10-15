@@ -46,7 +46,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0040](ADR-0040-Link-Heartbeat-For-Online-Status) | Link heartbeat for online status | Accepted |
 | [0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) | Spot runs from the dock: undock, transit and return | Accepted |
 | [0042](ADR-0042-Drive-Calibration) | Drive calibration | Accepted |
+| [0043](ADR-0043-Turn-Styles) | Turn styles | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 05f92f9e583cd8d626ddf4d2c7c17cb227e0029f. Edit the file in the repository, not this wiki page.

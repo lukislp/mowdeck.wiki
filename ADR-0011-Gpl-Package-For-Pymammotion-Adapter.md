@@ -29,4 +29,4 @@ A repository check enforces the boundary: no module under `libs/mowdeck-control`
 
 ---
 
-Mirrored from `docs/adr/0011-gpl-package-for-pymammotion-adapter.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0011-gpl-package-for-pymammotion-adapter.md` at commit 05f92f9e583cd8d626ddf4d2c7c17cb227e0029f. Edit the file in the repository, not this wiki page.

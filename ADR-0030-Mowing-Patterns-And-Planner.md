@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-10)
+Accepted (2026-10-10); amended by [ADR 0043](ADR-0043-Turn-Styles) (2026-10-15): on request the lane ends of stripe patterns are shaped as arcs, bulb turns or three-point turns (reverse segments), clipped to the area and the spot run's geofence.
 
 ## Context
 
@@ -46,4 +46,4 @@ Consequences: a pattern the mower does not support can be saved (the defaults de
 
 ---
 
-Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit 05f92f9e583cd8d626ddf4d2c7c17cb227e0029f. Edit the file in the repository, not this wiki page.
