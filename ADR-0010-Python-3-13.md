@@ -28,4 +28,4 @@ Option 1: the workspace, every library and every service require Python 3.13 (`>
 
 ---
 
-Mirrored from `docs/adr/0010-python-3-13.md` at commit 0b526af5f1cf83f19b7d919b1f6fe338d73feb09. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0010-python-3-13.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.

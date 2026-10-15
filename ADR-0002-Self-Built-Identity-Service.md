@@ -21,4 +21,4 @@ Build a small Identity service in FastAPI. Reasons: (1) sub-users can exist with
 
 ---
 
-Mirrored from `docs/adr/0002-self-built-identity-service.md` at commit 0b526af5f1cf83f19b7d919b1f6fe338d73feb09. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0002-self-built-identity-service.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.

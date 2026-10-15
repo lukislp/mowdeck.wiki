@@ -61,4 +61,4 @@ The controller (`safety.firmware_update_problem`), the adapters and the simulato
 
 ---
 
-Mirrored from `docs/adr/0038-dual-link-per-mower-and-firmware-updates.md` at commit 0b526af5f1cf83f19b7d919b1f6fe338d73feb09. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0038-dual-link-per-mower-and-firmware-updates.md` at commit db21c3776f351cf5110d71a775121811d93c16f7. Edit the file in the repository, not this wiki page.
