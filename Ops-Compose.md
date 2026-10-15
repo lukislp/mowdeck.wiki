@@ -155,4 +155,4 @@ Users switch on "Automatische KI-Analyse bei Fehlern" on the AI provider page; w
 
 ---
 
-Mirrored from `docs/ops/compose.md` at commit cea125eef1c9aa70f39aab3cc1415a074dd5f5ee. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/compose.md` at commit 357aba38b20f12863ff87b239c86dac4d3dde5fc. Edit the file in the repository, not this wiki page.

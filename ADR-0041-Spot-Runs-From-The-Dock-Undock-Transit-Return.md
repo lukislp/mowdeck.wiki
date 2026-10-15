@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-15)
+Accepted (2026-10-15); amended by [ADR 0042](ADR-0042-Drive-Calibration) (2026-10-15): the transit counts towards the progress-based time limit like the plan.
 
 ## Context
 
@@ -51,4 +51,4 @@ To check on hardware before the first real run: what the LUBA reports while it l
 
 ---
 
-Mirrored from `docs/adr/0041-spot-runs-from-the-dock-undock-transit-return.md` at commit cea125eef1c9aa70f39aab3cc1415a074dd5f5ee. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0041-spot-runs-from-the-dock-undock-transit-return.md` at commit 357aba38b20f12863ff87b239c86dac4d3dde5fc. Edit the file in the repository, not this wiki page.

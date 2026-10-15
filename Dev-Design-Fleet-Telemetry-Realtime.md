@@ -1554,4 +1554,4 @@ class CommandLog(ContractModel):
 
 ---
 
-Mirrored from `docs/dev/design-fleet-telemetry-realtime.md` at commit cea125eef1c9aa70f39aab3cc1415a074dd5f5ee. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/design-fleet-telemetry-realtime.md` at commit 357aba38b20f12863ff87b239c86dac4d3dde5fc. Edit the file in the repository, not this wiki page.

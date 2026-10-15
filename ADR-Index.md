@@ -45,7 +45,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) | Spot mowing by MowDeck-driven paths | Accepted |
 | [0040](ADR-0040-Link-Heartbeat-For-Online-Status) | Link heartbeat for online status | Accepted |
 | [0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) | Spot runs from the dock: undock, transit and return | Accepted |
+| [0042](ADR-0042-Drive-Calibration) | Drive calibration | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit cea125eef1c9aa70f39aab3cc1415a074dd5f5ee. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 357aba38b20f12863ff87b239c86dac4d3dde5fc. Edit the file in the repository, not this wiki page.

@@ -58,6 +58,7 @@
   - [ADR 0039: Spot mowing by MowDeck-driven paths](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths)
   - [ADR 0040: Link heartbeat for online status](ADR-0040-Link-Heartbeat-For-Online-Status)
   - [ADR 0041: Spot runs from the dock: undock, transit and return](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return)
+  - [ADR 0042: Drive calibration](ADR-0042-Drive-Calibration)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
