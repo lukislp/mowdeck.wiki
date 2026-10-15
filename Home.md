@@ -1,6 +1,6 @@
 # MowDeck
 
-MowDeck is a self-hosted control centre for robotic mowers: live status and map, starting a job with your own settings, weather-aware schedules, the cameras, notifications and an optional AI assistant, for one household or several accounts, with the data kept at home. It is made of small, separately scalable services and runs on a mini PC at home (Docker Compose) as well as on Kubernetes with the same images. It is not tied to one manufacturer: the services use the `mowdeck-control` interface, and each manufacturer is an adapter package behind it. The first adapter is for Mammotion (LUBA, YUKA), built on PyMammotion; a simulator implements the same interface.
+MowDeck is a self-hosted control centre for robotic mowers: live status and map, starting a job with your own settings, spot mowing that MowDeck steers itself, weather-aware schedules, the cameras, notifications and an optional AI assistant, for one household or several accounts, with the data kept at home. It is made of small, separately scalable services and runs on a mini PC at home (Docker Compose) as well as on Kubernetes with the same images. It is not tied to one manufacturer: the services use the `mowdeck-control` interface, and each manufacturer is an adapter package behind it. The first adapter is for Mammotion (LUBA, YUKA), built on PyMammotion; a simulator implements the same interface.
 
 **Status:** Phases 1 to 4 are done (foundation, web app, scheduler and integrations, fleet and entitlements); the camera, spot-mowing and AI features of Phases 5 and 6 are in use. See [Phases and gates](Phases).
 
@@ -17,4 +17,4 @@ MowDeck is a self-hosted control centre for robotic mowers: live status and map,
 
 ---
 
-Mirrored from `docs/index.md` at commit 05f92f9e583cd8d626ddf4d2c7c17cb227e0029f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/index.md` at commit 6a87264c6123f07c8474e153053525dc1816feb7. Edit the file in the repository, not this wiki page.
