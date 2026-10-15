@@ -44,7 +44,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0038](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates) | Dual link per mower (cloud plus Bluetooth bridge) and firmware updates | Accepted |
 | [0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) | Spot mowing by MowDeck-driven paths | Accepted |
 | [0040](ADR-0040-Link-Heartbeat-For-Online-Status) | Link heartbeat for online status | Accepted |
+| [0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) | Spot runs from the dock: undock, transit and return | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 8c8254b14e81192d7b4958c21daa852c4c33c587. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit cea125eef1c9aa70f39aab3cc1415a074dd5f5ee. Edit the file in the repository, not this wiki page.

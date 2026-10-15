@@ -55,6 +55,9 @@
   - [ADR 0036: Native app shells with Capacitor, loading the web app from the server](ADR-0036-Native-App-Shells-With-Capacitor)
   - [ADR 0037: Camera panorama calibration in the browser, with the AI supplying points only](ADR-0037-Camera-Panorama-Calibration)
   - [ADR 0038: Dual link per mower and firmware updates](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates)
+  - [ADR 0039: Spot mowing by MowDeck-driven paths](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths)
+  - [ADR 0040: Link heartbeat for online status](ADR-0040-Link-Heartbeat-For-Online-Status)
+  - [ADR 0041: Spot runs from the dock: undock, transit and return](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
