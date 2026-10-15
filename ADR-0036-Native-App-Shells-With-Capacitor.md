@@ -49,4 +49,4 @@ Options considered:
 
 ---
 
-Mirrored from `docs/adr/0036-native-app-shells-with-capacitor.md` at commit 5a299397e9590123b15d3c8ce352e955f27c0e41. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0036-native-app-shells-with-capacitor.md` at commit 2c87fcd91f6c5e2145a3a5b53c308d2290188468. Edit the file in the repository, not this wiki page.

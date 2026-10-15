@@ -43,7 +43,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0037](ADR-0037-Camera-Panorama-Calibration) | Camera panorama calibration in the browser, with the AI supplying points only | Superseded |
 | [0038](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates) | Dual link per mower (cloud plus Bluetooth bridge) and firmware updates | Accepted |
 | [0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) | Spot mowing by MowDeck-driven paths | Accepted |
+| [0040](ADR-0040-Link-Heartbeat-For-Online-Status) | Link heartbeat for online status | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 5a299397e9590123b15d3c8ce352e955f27c0e41. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 2c87fcd91f6c5e2145a3a5b53c308d2290188468. Edit the file in the repository, not this wiki page.
