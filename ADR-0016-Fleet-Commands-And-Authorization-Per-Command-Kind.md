@@ -56,4 +56,4 @@ Consequences: previews need NATS and a gateway that holds the mower (503 otherwi
 
 ---
 
-Mirrored from `docs/adr/0016-fleet-commands-and-authorization-per-command-kind.md` at commit 6f2d65a047c49a81b6b5aa090511de2933e289f6. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0016-fleet-commands-and-authorization-per-command-kind.md` at commit be5c3e493a861ecd0ac27f6fd077c2d5fbd18ac5. Edit the file in the repository, not this wiki page.
