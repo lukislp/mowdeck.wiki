@@ -63,4 +63,4 @@ Images and the chart are not signed yet. Keyless signing with [Cosign](https://d
 
 ---
 
-Mirrored from `docs/ops/release.md` at commit ece6ee30a823ddddb362f72ba3de0de63156b930. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/release.md` at commit 5a299397e9590123b15d3c8ce352e955f27c0e41. Edit the file in the repository, not this wiki page.
