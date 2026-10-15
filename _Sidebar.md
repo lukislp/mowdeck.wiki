@@ -54,7 +54,7 @@
   - [ADR 0035: Server-side camera frames and automatic AI analysis on errors](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis)
   - [ADR 0036: Native app shells with Capacitor, loading the web app from the server](ADR-0036-Native-App-Shells-With-Capacitor)
   - [ADR 0037: Camera panorama calibration in the browser, with the AI supplying points only](ADR-0037-Camera-Panorama-Calibration)
-  - [ADR 0038: Dual link per mower (Bluetooth bridge next to the cloud) and firmware updates](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates)
+  - [ADR 0038: Dual link per mower and firmware updates](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
