@@ -42,7 +42,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0036](ADR-0036-Native-App-Shells-With-Capacitor) | Native app shells with Capacitor, loading the web app from the server | Accepted |
 | [0037](ADR-0037-Camera-Panorama-Calibration) | Camera panorama calibration in the browser, with the AI supplying points only | Superseded |
 | [0038](ADR-0038-Dual-Link-Per-Mower-And-Firmware-Updates) | Dual link per mower (cloud plus Bluetooth bridge) and firmware updates | Accepted |
+| [0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) | Spot mowing by MowDeck-driven paths | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 40389c1880fbaa4a39b97a3dd2095ef2fd03b3fc. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 72f334c2b1fa44a1a34bdc2a941bef1dfa478ebe. Edit the file in the repository, not this wiki page.
