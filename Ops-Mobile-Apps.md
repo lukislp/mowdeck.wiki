@@ -143,6 +143,7 @@ On Windows `@capacitor/assets` can fail with `EBUSY` on `mipmap-anydpi-v26/ic_la
 | Apple Push on, but nothing arrives in the background | Server without APNs key (the panel says so), `APNS_ENVIRONMENT=production` for a Mac-installed build (must be `development`), or a different bundle id on server and app. The notifications log names Apple's reason (`BadDeviceToken`, `TopicDisallowed`, ...). |
 | `errSecInternalComponent` over SSH | `~/.mowdeck-sign-pass` missing or wrong. |
 | `sign-and-install.sh`: no iPhone found | Unlock the phone; pair by USB once; Wi-Fi install needs the same network. |
+| iPhone: the top bar can be dragged under the status bar, or the page bounces | A build from before the edge-to-edge layout (`ios.contentInset: 'always'`, page bounce on). Rebuild with `build-ios.sh` (it runs `cap sync`, which carries `contentInset: 'never'` into the Xcode project) and install again. |
 | Android: nothing in the background | Expected without ntfy; set up ntfy. Some vendors also kill background apps aggressively ([dontkillmyapp.com](https://dontkillmyapp.com)). |
 
 ## What has been verified where
@@ -151,4 +152,4 @@ The configuration, scripts and native code were written against the Capacitor 8.
 
 ---
 
-Mirrored from `docs/ops/mobile-apps.md` at commit 099247c41f180a78f6d865936ba633deda931072. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/mobile-apps.md` at commit 94c46ef36cabac4c3a0bacfc0cc0c0af4defdca3. Edit the file in the repository, not this wiki page.
