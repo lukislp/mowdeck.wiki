@@ -90,7 +90,7 @@ The service `web` serves the web app (a static SvelteKit PWA in an unprivileged,
 
 **Live camera.** `WEB_CAMERA_ENABLED=false` by default. With `true` the browser may join the live video of cloud mowers on Agora's servers: the `web` container adds `*.agora.io` and `*.sd-rtn.com` (on any port) to the CSP `connect-src` (and `blob:` to `media-src` and `worker-src`) and sets `cameraEnabled` in `/config.json` at start ([ADR 0032](ADR-0032-Live-Camera-Over-Agora)). The live video needs HTTPS (or `localhost`). **Privacy:** the video of the garden and the viewer's IP address go to Agora and Mammotion; over 4G the stream counts against the mower's video allowance. The simulated mower's test pattern works without the switch.
 
-**HTTPS.** Installing the PWA reliably and Web Push (Task 12) need HTTPS. At home the intended path is Tailscale with its HTTPS certificates (for example `https://mowdeck.<tailnet>.ts.net`) or a reverse proxy with a certificate in front of Traefik. Behind HTTPS set `IDENTITY_REFRESH_COOKIE_SECURE=true` (the refresh cookie gets the `Secure` flag) and `REALTIME_ALLOWED_ORIGINS` to the HTTPS origin, then `docker compose up -d`.
+**HTTPS.** Installing the PWA reliably and Web Push (Task 12) need HTTPS. At home the intended path is Tailscale with its HTTPS certificates (for example `https://mowdeck.<tailnet>.ts.net`) or a reverse proxy with a certificate in front of Traefik. Behind HTTPS set `IDENTITY_REFRESH_COOKIE_SECURE=true` (the refresh cookie gets the `Secure` flag) and `REALTIME_ALLOWED_ORIGINS` to the HTTPS origin, then `docker compose up -d`. Behind your own reverse proxy also set `GATEWAY_TRUSTED_PROXIES` to the proxy's address (comma separated IPs or CIDRs, empty by default): Traefik then keeps the proxy's `X-Forwarded-For` and `X-Forwarded-Proto`, so Identity's login throttling and audit log see each user's real IP instead of the proxy's. Without it Traefik discards incoming `X-Forwarded-*` headers, which also keeps clients from faking their address. The proxy needs WebSocket upgrade and a long read timeout, and port 80 should only be reachable from the proxy and the LAN; the checklist is in [infra/compose/README.md](https://github.com/lukislp/mowdeck/blob/main/infra/compose/README.md#behind-your-own-reverse-proxy).
 
 ## Notifications
 
@@ -157,4 +157,4 @@ Users switch on "Automatische KI-Analyse bei Fehlern" on the AI provider page; w
 
 ---
 
-Mirrored from `docs/ops/compose.md` at commit a3a81beda204b8c6b72b9e57e0a6514f6baca68b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/compose.md` at commit a117684672263ba4f0b7e2e3538233456122d24e. Edit the file in the repository, not this wiki page.
