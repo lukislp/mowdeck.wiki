@@ -60,6 +60,7 @@
   - [ADR 0041: Spot runs from the dock: undock, transit and return](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return)
   - [ADR 0042: Drive calibration](ADR-0042-Drive-Calibration)
   - [ADR 0043: Turn styles](ADR-0043-Turn-Styles)
+  - [ADR 0044: Drive view with camera](ADR-0044-Drive-View-With-Camera)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

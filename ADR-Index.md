@@ -47,7 +47,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0041](ADR-0041-Spot-Runs-From-The-Dock-Undock-Transit-Return) | Spot runs from the dock: undock, transit and return | Accepted |
 | [0042](ADR-0042-Drive-Calibration) | Drive calibration | Accepted |
 | [0043](ADR-0043-Turn-Styles) | Turn styles | Accepted |
+| [0044](ADR-0044-Drive-View-With-Camera) | Drive view with camera | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 94c46ef36cabac4c3a0bacfc0cc0c0af4defdca3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit a3a81beda204b8c6b72b9e57e0a6514f6baca68b. Edit the file in the repository, not this wiki page.
