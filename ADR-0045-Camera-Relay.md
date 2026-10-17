@@ -107,7 +107,7 @@ Harder: two more moving parts (relay and MediaMTX) and an optional bridge the op
 Phased plan, one PR each:
 
 1. ADR and contracts (this decision).
-2. Release port in the adapters (simulator and Mammotion) and the gateway request.
+2. Release port in the adapters (simulator and Mammotion) and the gateway request. Implemented: `mowdeck_control.CameraSessionRelease` (`release_camera_session(channel)`, `release_camera_session_of`), the simulator records releases, the Mammotion cloud connection calls PyMammotion's `stop_stream`, and the Device-Gateway answers `gateway.mower.<id>.camera.release` (`CameraReleaseRequest` / `CameraReleaseReply`).
 3. Relay domain: sessions, leases, grace, account separation, fully tested with two accounts.
 4. Media plane with the `fake` source: MediaMTX, auth callback, transcoder, gateway route, Compose and Helm.
 5. Fleet: the camera endpoint through the relay, `transport`, renew and detach, audit.
@@ -120,4 +120,4 @@ To check on hardware: latency on the drive page; Safari, the iOS app and Chrome 
 
 ---
 
-Mirrored from `docs/adr/0045-camera-relay.md` at commit 690a4b82f5ebf7597d0952b648aa5798d083620e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0045-camera-relay.md` at commit cbd78dccfdc4d224880f335502cd648a59b5f2a3. Edit the file in the repository, not this wiki page.
