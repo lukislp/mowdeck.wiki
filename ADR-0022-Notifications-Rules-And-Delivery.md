@@ -42,4 +42,4 @@ A kind is sent at most once per cooldown (300 s) and mower. The first state of a
 
 ---
 
-Mirrored from `docs/adr/0022-notifications-rules-and-delivery.md` at commit cbd78dccfdc4d224880f335502cd648a59b5f2a3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0022-notifications-rules-and-delivery.md` at commit b58ae236aad2e3726f16118a0fdd77f3733f4abd. Edit the file in the repository, not this wiki page.

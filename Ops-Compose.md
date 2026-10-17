@@ -37,6 +37,7 @@ docker compose down -v          # reset, deletes all data
 | scheduler | `mowdeck/scheduler:dev`, built from the repository | via Traefik at `/api/v1/scheduler` |
 | vision-migrate | `mowdeck/vision:dev`, built from the repository | one-shot, no port |
 | vision | `mowdeck/vision:dev`, built from the repository | via Traefik at `/api/v1/vision` |
+| camera-relay (profile `relay`) | `mowdeck/camera-relay:dev`, built from the repository | none (internal, NATS requests `relay.camera.*`; [ADR 0045](ADR-0045-Camera-Relay), answers `unavailable` until the media plane follows) |
 | web | `mowdeck/web:dev`, built from `apps/web/Dockerfile` | via Traefik at `/` (the web app; router priority 1, behind every `/api/v1` route) |
 
 PostgreSQL creates the databases `identity`, `fleet`, `telemetry`, `scheduler`, `notifications`, `entitlements`, `billing`, `vision`, `openfga`, each with a role of the same name.
@@ -157,4 +158,4 @@ Users switch on "Automatische KI-Analyse bei Fehlern" on the AI provider page; w
 
 ---
 
-Mirrored from `docs/ops/compose.md` at commit cbd78dccfdc4d224880f335502cd648a59b5f2a3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/compose.md` at commit b58ae236aad2e3726f16118a0fdd77f3733f4abd. Edit the file in the repository, not this wiki page.
