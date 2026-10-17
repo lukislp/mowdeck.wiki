@@ -30,4 +30,4 @@
 
 ---
 
-Mirrored from `docs/architecture/12-glossary.md` at commit 84b58bc576caeed83b463a6354e91c0ed9d6ebc3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/12-glossary.md` at commit 48952bb9b91359a6f6bbab7a792b758d46f4f88f. Edit the file in the repository, not this wiki page.
