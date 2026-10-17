@@ -74,4 +74,4 @@ To check on hardware: whether the opening `max_run_speed` alone removes the craw
 
 ---
 
-Mirrored from `docs/adr/0042-drive-calibration.md` at commit 48952bb9b91359a6f6bbab7a792b758d46f4f88f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0042-drive-calibration.md` at commit 171b5ecc465b30a55b96cc4dac933c2279bc82f1. Edit the file in the repository, not this wiki page.
