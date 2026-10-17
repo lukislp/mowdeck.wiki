@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-10)
+Accepted (2026-10-10). Amended by [ADR 0045](ADR-0045-Camera-Relay) (proposed, 2026-10-17): by default the browser plays MowDeck's camera relay (provider `relay`, WHEP) instead of joining the vendor channel; the direct path stays as the manual transport `direct` and as the automatic fallback when the relay has no driver for the provider.
 
 ## Context
 
@@ -42,4 +42,4 @@ Options considered:
 
 ---
 
-Mirrored from `docs/adr/0032-live-camera-over-agora.md` at commit 2c6fc48775976ede21f9aad7b8f72d6ccddfabad. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0032-live-camera-over-agora.md` at commit 690a4b82f5ebf7597d0952b648aa5798d083620e. Edit the file in the repository, not this wiki page.

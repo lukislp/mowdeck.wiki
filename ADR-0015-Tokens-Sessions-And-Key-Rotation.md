@@ -41,4 +41,4 @@ The full design is in [Design: identity and authorization](Dev-Design-Identity-A
 
 ---
 
-Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 2c6fc48775976ede21f9aad7b8f72d6ccddfabad. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 690a4b82f5ebf7597d0952b648aa5798d083620e. Edit the file in the repository, not this wiki page.

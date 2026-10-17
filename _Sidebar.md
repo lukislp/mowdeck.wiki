@@ -61,6 +61,7 @@
   - [ADR 0042: Drive calibration](ADR-0042-Drive-Calibration)
   - [ADR 0043: Turn styles](ADR-0043-Turn-Styles)
   - [ADR 0044: Drive view with camera](ADR-0044-Drive-View-With-Camera)
+  - [ADR 0045: Camera relay](ADR-0045-Camera-Relay)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -70,6 +71,7 @@
   - [Design: web app](Dev-Design-Web-App)
   - [Web app](Dev-Web-App)
   - [Home Assistant integration](Dev-Home-Assistant)
+  - [Camera source bridge protocol](Dev-Camera-Relay-Bridge-Protocol)
   - [GitHub wiki mirror](Dev-Wiki)
 - **Operations**
   - [Operating the Compose stack](Ops-Compose)

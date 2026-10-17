@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-16); amends [ADR 0026](ADR-0026-Manual-Drive-Channel) (the drive page) and [ADR 0032](ADR-0032-Live-Camera-Over-Agora) (the camera player is shared).
+Accepted (2026-10-16); amends [ADR 0026](ADR-0026-Manual-Drive-Channel) (the drive page) and [ADR 0032](ADR-0032-Live-Camera-Over-Agora) (the camera player is shared). Amended by [ADR 0045](ADR-0045-Camera-Relay) (proposed, 2026-10-17): the stage plays the camera relay over WHEP; the relay never repeats or invents frames, so the freeze detection and the hold are unchanged.
 
 ## Context
 
@@ -42,4 +42,4 @@ To check on hardware: Safari on macOS and iOS and the iOS app with `?camdebug=1`
 
 ---
 
-Mirrored from `docs/adr/0044-drive-view-with-camera.md` at commit 2c6fc48775976ede21f9aad7b8f72d6ccddfabad. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0044-drive-view-with-camera.md` at commit 690a4b82f5ebf7597d0952b648aa5798d083620e. Edit the file in the repository, not this wiki page.
