@@ -51,4 +51,4 @@ Real Mammotion mowers have no still image command (PyMammotion 0.10.9 has none, 
 
 ---
 
-Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit 2c48b2899f2ca14dce7e3cddcc9203944a030713. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit a46c22cf085b9be11366cd38887abd045c842630. Edit the file in the repository, not this wiki page.
