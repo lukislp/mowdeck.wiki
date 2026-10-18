@@ -48,4 +48,4 @@ Alternatives considered:
 
 ---
 
-Mirrored from `docs/adr/0013-device-gateway-registry-and-sharding.md` at commit cb46ac5074dee783a333b60ecc6a9b05a1c7cf33. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0013-device-gateway-registry-and-sharding.md` at commit 2c95bd2e71e632d0ce48646e30681257807fac8c. Edit the file in the repository, not this wiki page.

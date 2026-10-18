@@ -36,4 +36,4 @@ The design ([Design: web app](Dev-Design-Web-App), sections 2 and 7) proposed th
 
 ---
 
-Mirrored from `docs/adr/0021-browser-auth-flow.md` at commit cb46ac5074dee783a333b60ecc6a9b05a1c7cf33. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0021-browser-auth-flow.md` at commit 2c95bd2e71e632d0ce48646e30681257807fac8c. Edit the file in the repository, not this wiki page.
