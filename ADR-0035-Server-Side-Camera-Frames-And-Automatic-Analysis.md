@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-11). Amends [ADR 0033](ADR-0033-Vision-Assisted-Recovery-With-Approval) (images of a real mower, the trigger of an analysis) and [ADR 0032](ADR-0032-Live-Camera-Over-Agora) (a second Agora viewer besides the browser). Amended by [ADR 0045](ADR-0045-Camera-Relay) (proposed, 2026-10-17): in a later phase Vision takes frames from the camera relay (a `vision` lease with its limits) and the capture worker is retired.
+Accepted (2026-10-11). Amends [ADR 0033](ADR-0033-Vision-Assisted-Recovery-With-Approval) (images of a real mower, the trigger of an analysis) and [ADR 0032](ADR-0032-Live-Camera-Over-Agora) (a second Agora viewer besides the browser). Amended by [ADR 0045](ADR-0045-Camera-Relay) (accepted 2026-10-18): Vision takes its frames from the camera relay's frame tap (a `vision` lease with its limits; the Device-Gateway's `RelaySnapshotter`). The capture worker below is **deprecated**: it stays one release as the gateway's fallback for mowers the relay cannot serve (relay not configured or not reachable, no source driver for the camera) and is then removed.
 
 ## Context
 
@@ -54,4 +54,4 @@ Typical, after the state arrives: watch and limits a few ms; stream token about 
 
 ---
 
-Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit a46c22cf085b9be11366cd38887abd045c842630. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit c03bc34a3c4f19de66e7db7fe953c9f1a411223a. Edit the file in the repository, not this wiki page.
