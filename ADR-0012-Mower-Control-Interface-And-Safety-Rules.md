@@ -65,4 +65,4 @@ Consequences: `MowerCapabilities` is not extended; whether a preview is possible
 
 ---
 
-Mirrored from `docs/adr/0012-mower-control-interface-and-safety-rules.md` at commit c03bc34a3c4f19de66e7db7fe953c9f1a411223a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0012-mower-control-interface-and-safety-rules.md` at commit 20288b7586dddd62e476bdf3a7d8fc1bb920ed7d. Edit the file in the repository, not this wiki page.
