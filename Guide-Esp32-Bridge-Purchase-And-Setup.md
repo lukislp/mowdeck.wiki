@@ -173,4 +173,4 @@ An intermediate option is ESPHome with its `wireguard` component, which builds a
 
 ---
 
-Mirrored from `docs/guides/esp32-bridge-purchase-and-setup.md` at commit 7a69f8fd3aa8db1190f49b61839ec2b2f0e93699. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/esp32-bridge-purchase-and-setup.md` at commit 39d94611bba54fac5f4323dbf079c1a7130bec01. Edit the file in the repository, not this wiki page.

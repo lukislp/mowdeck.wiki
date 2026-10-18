@@ -146,4 +146,4 @@ Each service describes itself (rights it defines, plan features, events, UI area
 
 ---
 
-Mirrored from `docs/architecture/05-building-blocks.md` at commit 7a69f8fd3aa8db1190f49b61839ec2b2f0e93699. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/05-building-blocks.md` at commit 39d94611bba54fac5f4323dbf079c1a7130bec01. Edit the file in the repository, not this wiki page.
