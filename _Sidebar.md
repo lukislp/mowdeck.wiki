@@ -80,6 +80,7 @@
   - [Releases](Ops-Release)
   - [Billing operations](Ops-Billing)
   - [iPhone and Android apps](Ops-Mobile-Apps)
+  - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
   - [Spikes](Spikes)
   - [Spike 0001: BLE bridge and PyMammotion](Spike-0001-Ble-Bridge-And-Pymammotion)

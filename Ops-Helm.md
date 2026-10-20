@@ -51,6 +51,7 @@ The Entitlements plan file is a ConfigMap built from `infra/helm/mowdeck/files/p
 | `ingress.*` | class, host, TLS, annotations; `ingress.auth` for the login paths |
 | `services.<name>` | `enabled`, `replicas`, `resources`, `autoscaling`, `pdb`, `extraEnv`, `extraVolumes`, scheduling |
 | `migrations.*`, `authzBootstrap.*` | job mode, retries, the wait init containers |
+| `config.SOURCE_URL` | repository of the running code for the source code link and `X-Source-Code` (AGPL-3.0 section 13); empty keeps the images' own value, see [Source code offer](Ops-Source-Code) |
 | `metrics.*` | scrape annotations, ServiceMonitor |
 | `nats.*`, `openfga.*` | values of the subcharts |
 
@@ -313,4 +314,4 @@ Every service serves Prometheus metrics at `/metrics` on port 8000 (HTTP request
 
 ---
 
-Mirrored from `docs/ops/helm.md` at commit bc84cc2590cb3e4026c28d16755a7ee056e54ece. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/helm.md` at commit 32723166e3fa13d222a9a002b72158f33002bd15. Edit the file in the repository, not this wiki page.

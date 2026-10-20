@@ -52,4 +52,4 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit bc84cc2590cb3e4026c28d16755a7ee056e54ece. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 32723166e3fa13d222a9a002b72158f33002bd15. Edit the file in the repository, not this wiki page.
