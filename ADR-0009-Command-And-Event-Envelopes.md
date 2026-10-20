@@ -47,4 +47,4 @@ Options considered: CloudEvents as the envelope (rejected for now: more fields t
 
 ---
 
-Mirrored from `docs/adr/0009-command-and-event-envelopes.md` at commit 2c9609de9b0b50870721351ec9e9d5d626eac46b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0009-command-and-event-envelopes.md` at commit 49140ce0b9934d773bffe585d118b7337f6b8704. Edit the file in the repository, not this wiki page.
