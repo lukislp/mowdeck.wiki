@@ -97,7 +97,7 @@ helm upgrade mowdeck oci://ghcr.io/lukislp/charts/mowdeck --version <current> -n
 
 Database migrations are not rolled back: they are backward compatible, and the older images start against the newer schema (their `wait-for-schema` init container accepts a revision it does not know). A rollback across a release whose migrations were not backward compatible needs a database restore ([Backups](Ops-Helm#backups)). The authorization model follows the release: rolling back runs the older bootstrap Job, which writes the older model as the latest one.
 
-With Compose, the stack runs `mowdeck/<service>:${MOWDECK_VERSION}`; to run a published version instead of a local build, pull and retag it (`docker pull ghcr.io/lukislp/mowdeck/<service>:0.1.0 && docker tag ghcr.io/lukislp/mowdeck/<service>:0.1.0 mowdeck/<service>:0.1.0` for every image), set `MOWDECK_VERSION=0.1.0` and start with `docker compose up -d --no-build --wait`.
+With Compose, set `MOWDECK_IMAGE_REGISTRY=ghcr.io/lukislp/mowdeck` in `infra/compose/.env`; `./verify-release.sh <version>` checks the release's images (tag digest equals the release notes, cosign signature) and pins them by digest in `docker-compose.release.yml`, and `docker compose -f docker-compose.yml -f docker-compose.release.yml up -d --no-build --wait` starts them. A rollback runs the same steps with the earlier version ([Updating to a release](Ops-Compose#updating-to-a-release)).
 
 ## Licences
 
@@ -146,4 +146,4 @@ gh attestation verify mowdeck-$VERSION.tgz -R lukislp/mowdeck --bundle mowdeck-$
 
 ---
 
-Mirrored from `docs/ops/release.md` at commit 49140ce0b9934d773bffe585d118b7337f6b8704. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/release.md` at commit b862a17f1b54a901f286720fb18d2999580f6d15. Edit the file in the repository, not this wiki page.
