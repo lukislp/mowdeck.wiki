@@ -22,4 +22,4 @@ Use OpenFGA (CNCF project, relationship-based access control in the style of Goo
 
 ---
 
-Mirrored from `docs/adr/0001-openfga-for-authorization.md` at commit 311f208e8a72acf3ba1f09fe15ef1f593a1bb027. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0001-openfga-for-authorization.md` at commit 6a752d1a8544cf65f8374b31e0955f4fdc28ea1b. Edit the file in the repository, not this wiki page.
