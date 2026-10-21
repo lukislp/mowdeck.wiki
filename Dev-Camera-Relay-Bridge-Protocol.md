@@ -94,4 +94,4 @@ The relay's tests run against a fake bridge that replays a recorded stream throu
 
 ---
 
-Mirrored from `docs/dev/camera-relay-bridge-protocol.md` at commit 67a955174a483ced5641c1b144e0b8ae785722c3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/camera-relay-bridge-protocol.md` at commit 311f208e8a72acf3ba1f09fe15ef1f593a1bb027. Edit the file in the repository, not this wiki page.
