@@ -12,4 +12,4 @@ The integration is a pure client of the public MowDeck API and shares no code wi
 
 ---
 
-Mirrored from `docs/dev/home-assistant.md` at commit cbf7206d0ba5f8944033aa9627f817bd37b462d4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/home-assistant.md` at commit 9fb9e025338afc566bc866e41f365ebcc52ba976. Edit the file in the repository, not this wiki page.
