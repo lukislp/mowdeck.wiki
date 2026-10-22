@@ -29,4 +29,4 @@
 
 ---
 
-Mirrored from `docs/architecture/02-constraints.md` at commit 07744c5450d88815f412bdd7e7c4607ac3ac00a2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/02-constraints.md` at commit cbf7206d0ba5f8944033aa9627f817bd37b462d4. Edit the file in the repository, not this wiki page.
