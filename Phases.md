@@ -127,7 +127,7 @@ Verification:
 
 Against the Compose stack with simulated mowers:
 
-1. A simulated mower with `stuck_after_seconds` gets stuck while mowing; `POST /recover` yields a proposal, the owner gets the `vision_proposal` notification with a link to it, the approval drives the steps (a drive session with `origin: vision` in Fleet) and the proposal ends `recovered` with the mower idle again.
+1. A simulated mower with `stuck_after_seconds` gets stuck while mowing; `POST /recover` yields a proposal, the owner gets the `vision_proposal` notification with a link to it, the approval drives the steps (a drive session with `origin: vision` in Fleet) and the proposal ends `recovered` with the mower free again (`paused` when the error interrupted a job, which `resume` continues).
 2. An answer with a risk flag (for example `fake/people`) is `rejected_by_ai` and never drives; an emergency stop during an execution aborts it at once and no further frame is sent.
 3. A user configures an own provider (key write-only), tests it, and the next request uses it; without an own provider the installation model is used only when the plan has `ai_recover_hosted`, otherwise the answer is `409 vision-provider-missing`.
 4. A real vision model (Anthropic or a local Ollama model) answers a recover request on the simulator's image with a valid assessment; tokens and cost are recorded.
@@ -157,4 +157,4 @@ Items the owner asked for after the first tests with the real LUBA 2 AWD X; each
 
 ---
 
-Mirrored from `docs/phases.md` at commit 9fb9e025338afc566bc866e41f365ebcc52ba976. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/phases.md` at commit e5d5f9afceabad71ea2a12a6fb9ca3d7da05d4ef. Edit the file in the repository, not this wiki page.

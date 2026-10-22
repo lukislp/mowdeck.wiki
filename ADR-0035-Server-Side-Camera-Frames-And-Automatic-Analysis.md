@@ -54,4 +54,4 @@ Typical, after the state arrives: watch and limits a few ms; stream token about 
 
 ---
 
-Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit 9fb9e025338afc566bc866e41f365ebcc52ba976. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit e5d5f9afceabad71ea2a12a6fb9ca3d7da05d4ef. Edit the file in the repository, not this wiki page.
