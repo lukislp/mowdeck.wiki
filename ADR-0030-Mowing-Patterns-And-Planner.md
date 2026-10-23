@@ -46,4 +46,4 @@ Consequences: a pattern the mower does not support can be saved (the defaults de
 
 ---
 
-Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit f3f2b5ae7ab7d9158e711ea8d81e711d3d459a5e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit 4ea6d4599b898a94c19c67bdd448a3cb49cc2df8. Edit the file in the repository, not this wiki page.
