@@ -136,4 +136,4 @@ To check on hardware: latency on the drive page; Safari, the iOS app and Chrome 
 
 ---
 
-Mirrored from `docs/adr/0045-camera-relay.md` at commit 819f7d520b17e2e972cf58ceae671db23021e0d4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0045-camera-relay.md` at commit 1370be5de2c5d209cee8a2223f5ffb39d9d22123. Edit the file in the repository, not this wiki page.
