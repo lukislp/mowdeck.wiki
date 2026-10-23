@@ -84,4 +84,4 @@ Change the template and the services generated from it together. `tools/repo-che
 
 ---
 
-Mirrored from `docs/dev/service-template.md` at commit 263090da962765ea6e2320fe67505db3e4149621. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/service-template.md` at commit f3f2b5ae7ab7d9158e711ea8d81e711d3d459a5e. Edit the file in the repository, not this wiki page.

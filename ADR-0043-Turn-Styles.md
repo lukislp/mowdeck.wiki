@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-15); amends [ADR 0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) (how a spot run turns) and [ADR 0030](ADR-0030-Mowing-Patterns-And-Planner) (the Planner shapes lane ends on request).
+Accepted (2026-10-15); amends [ADR 0039](ADR-0039-Spot-Mowing-By-Mowdeck-Driven-Paths) (how a spot run turns) and [ADR 0030](ADR-0030-Mowing-Patterns-And-Planner) (the Planner shapes lane ends on request); amended by [ADR 0046](ADR-0046-Device-Settings-As-Capabilities) (the mower's own turn setting can be changed as the setting `turn_style`).
 
 ## Context
 
@@ -48,4 +48,4 @@ To check on hardware: the LUBA's turning radius at low speed that does not scuff
 
 ---
 
-Mirrored from `docs/adr/0043-turn-styles.md` at commit 263090da962765ea6e2320fe67505db3e4149621. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0043-turn-styles.md` at commit f3f2b5ae7ab7d9158e711ea8d81e711d3d459a5e. Edit the file in the repository, not this wiki page.

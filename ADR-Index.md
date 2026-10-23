@@ -49,7 +49,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0043](ADR-0043-Turn-Styles) | Turn styles | Accepted |
 | [0044](ADR-0044-Drive-View-With-Camera) | Drive view with camera | Accepted |
 | [0045](ADR-0045-Camera-Relay) | Camera relay | Accepted |
+| [0046](ADR-0046-Device-Settings-As-Capabilities) | Device settings as capabilities | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 263090da962765ea6e2320fe67505db3e4149621. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit f3f2b5ae7ab7d9158e711ea8d81e711d3d459a5e. Edit the file in the repository, not this wiki page.
