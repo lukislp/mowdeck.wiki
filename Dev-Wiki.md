@@ -41,4 +41,4 @@ This writes the pages to `build/wiki` (ignored by git). To pass a commit hash fo
 
 ---
 
-Mirrored from `docs/dev/wiki.md` at commit 076c7f528fe0038a2f9d25227623dca3d510ad97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/wiki.md` at commit fae9c007ae27ff648ea80edba8c0ee8da0660dfd. Edit the file in the repository, not this wiki page.

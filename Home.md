@@ -17,4 +17,4 @@ MowDeck is a self-hosted control centre for robotic mowers: live status and map,
 
 ---
 
-Mirrored from `docs/index.md` at commit 076c7f528fe0038a2f9d25227623dca3d510ad97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/index.md` at commit fae9c007ae27ff648ea80edba8c0ee8da0660dfd. Edit the file in the repository, not this wiki page.

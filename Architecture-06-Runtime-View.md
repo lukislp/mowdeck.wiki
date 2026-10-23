@@ -141,9 +141,9 @@ sequenceDiagram
     No->>No: per recipient: render DE/EN, inbox item (unique dedupe_key), deliveries (quiet hours: none)
     No->>N: event.notifications.sent
     loop delivery worker on every replica
-        No->>No: claim due deliveries FOR UPDATE SKIP LOCKED, attempts + 1, lease
-        No->>P: Web Push (VAPID, aes128gcm, TTL, Urgency) or ntfy JSON publish
-        P-->>No: 201 sent, 410 gone (subscription deleted), 429 or 5xx retry with backoff
+        No->>No: claim due deliveries per channel up to its free send slots, FOR UPDATE SKIP LOCKED, attempts + 1, lease
+        No->>P: Web Push (VAPID, aes128gcm, TTL, Urgency) or ntfy JSON publish, one task each, under the send deadline
+        P-->>No: 201 sent, 410 gone (subscription deleted), 429, 5xx or no answer in time: retry with backoff
     end
     L->>No: GET /api/v1/notifications/inbox, POST /inbox/{id}/read
 ```
@@ -408,4 +408,4 @@ A user of account B requests mower `X` of account A. The service takes the accou
 
 ---
 
-Mirrored from `docs/architecture/06-runtime-view.md` at commit 076c7f528fe0038a2f9d25227623dca3d510ad97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/06-runtime-view.md` at commit fae9c007ae27ff648ea80edba8c0ee8da0660dfd. Edit the file in the repository, not this wiki page.
