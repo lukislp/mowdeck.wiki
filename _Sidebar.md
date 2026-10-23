@@ -63,6 +63,7 @@
   - [ADR 0044: Drive view with camera](ADR-0044-Drive-View-With-Camera)
   - [ADR 0045: Camera relay](ADR-0045-Camera-Relay)
   - [ADR 0046: Device settings as capabilities](ADR-0046-Device-Settings-As-Capabilities)
+  - [ADR 0048: Maintenance commands](ADR-0048-Maintenance-Commands)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

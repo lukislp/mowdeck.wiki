@@ -21,4 +21,4 @@ Use Traefik v3. In Compose, services are discovered through the Docker provider 
 
 ---
 
-Mirrored from `docs/adr/0008-traefik-as-gateway.md` at commit 4ea6d4599b898a94c19c67bdd448a3cb49cc2df8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0008-traefik-as-gateway.md` at commit 076c7f528fe0038a2f9d25227623dca3d510ad97. Edit the file in the repository, not this wiki page.
