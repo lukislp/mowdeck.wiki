@@ -63,6 +63,7 @@
   - [ADR 0044: Drive view with camera](ADR-0044-Drive-View-With-Camera)
   - [ADR 0045: Camera relay](ADR-0045-Camera-Relay)
   - [ADR 0046: Device settings as capabilities](ADR-0046-Device-Settings-As-Capabilities)
+  - [ADR 0047: The RTK base station as a Fleet device](ADR-0047-Rtk-Base-Station-As-A-Fleet-Device)
   - [ADR 0048: Maintenance commands](ADR-0048-Maintenance-Commands)
 - **Development**
   - [Getting started](Dev-Getting-Started)

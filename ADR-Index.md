@@ -50,8 +50,9 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0044](ADR-0044-Drive-View-With-Camera) | Drive view with camera | Accepted |
 | [0045](ADR-0045-Camera-Relay) | Camera relay | Accepted |
 | [0046](ADR-0046-Device-Settings-As-Capabilities) | Device settings as capabilities | Accepted |
+| [0047](ADR-0047-Rtk-Base-Station-As-A-Fleet-Device) | The RTK base station as a Fleet device | Accepted |
 | [0048](ADR-0048-Maintenance-Commands) | Maintenance commands | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit fae9c007ae27ff648ea80edba8c0ee8da0660dfd. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 1482479ad827c7a45f9044230d213599a5abf361. Edit the file in the repository, not this wiki page.
