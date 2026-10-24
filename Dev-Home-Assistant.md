@@ -76,4 +76,4 @@ For Mammotion mowers MowDeck drives over the Bluetooth bridge (ADR 0038), which 
 
 ---
 
-Mirrored from `docs/dev/home-assistant.md` at commit b6eb96bdb0a5b87e01e7d433750e2c5a6b8ea95e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/home-assistant.md` at commit 286d395918f1eb29c03dc065d294f0d9a974f877. Edit the file in the repository, not this wiki page.
