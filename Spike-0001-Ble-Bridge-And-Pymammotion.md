@@ -884,4 +884,4 @@ After the run, add the filled table to this document under a new section "Result
 
 ---
 
-Mirrored from `docs/spikes/0001-ble-bridge-and-pymammotion.md` at commit e865187472c509197e230cc83de70c4dc0d5b74d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/spikes/0001-ble-bridge-and-pymammotion.md` at commit f62a3829023ce18707943b9b2e3d2277c0ea3fcb. Edit the file in the repository, not this wiki page.

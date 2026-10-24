@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-10-10). Amended by [ADR 0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis): frames of a real camera through the capture worker, automatic analyses on errors.
+Accepted (2026-10-10). Amended by [ADR 0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis): frames of a real camera through the capture worker (since replaced by the camera relay's frame tap, [ADR 0045](ADR-0045-Camera-Relay); the worker is removed), automatic analyses on errors.
 
 ## Context
 
@@ -47,7 +47,7 @@ The LUBA 2 AWD X has a front left and a front right camera, and the camera panel
 
 ## Addendum: server-side camera frames and automatic analysis (2026-10-11)
 
-Real Mammotion mowers have no still image command (PyMammotion 0.10.9 has none, see [ADR 0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis)). The Device-Gateway now answers photo requests of camera-capable adapters with a frame from the capture worker (`vision-capture`, headless Chromium with the Agora Web SDK, optional), so Vision gets a picture without an open browser. Analyses can also start by themselves when a mower enters a recoverable error and a user opted in (`trigger = error`, notification `vision_auto_proposal`); the approval rules of this ADR apply unchanged.
+Real Mammotion mowers have no still image command (PyMammotion 0.10.9 has none, see [ADR 0035](ADR-0035-Server-Side-Camera-Frames-And-Automatic-Analysis)). The Device-Gateway now answers photo requests of camera-capable adapters with a frame from the capture worker (`vision-capture`, headless Chromium with the Agora Web SDK, optional; replaced by the camera relay's frame tap of [ADR 0045](ADR-0045-Camera-Relay) and removed in the first release after v0.20.0), so Vision gets a picture without an open browser. Analyses can also start by themselves when a mower enters a recoverable error and a user opted in (`trigger = error`, notification `vision_auto_proposal`); the approval rules of this ADR apply unchanged.
 
 ## Addendum: return to dock and the map image (2026-10-18)
 
@@ -92,4 +92,4 @@ Live case: a LUBA (obstacle detection set to sensitive on purpose) stopped with 
 
 ---
 
-Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit e865187472c509197e230cc83de70c4dc0d5b74d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit f62a3829023ce18707943b9b2e3d2277c0ea3fcb. Edit the file in the repository, not this wiki page.
