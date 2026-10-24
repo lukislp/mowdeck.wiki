@@ -40,4 +40,4 @@ Easier: a docked, connected mower shows online; a dropped link shows offline at 
 
 ---
 
-Mirrored from `docs/adr/0040-link-heartbeat-for-online-status.md` at commit 51fb8445b5852a7dc5482895760ac5f4fe128f07. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0040-link-heartbeat-for-online-status.md` at commit ab71dc67ed638e27a31b80a1db8629d5f7105ff3. Edit the file in the repository, not this wiki page.

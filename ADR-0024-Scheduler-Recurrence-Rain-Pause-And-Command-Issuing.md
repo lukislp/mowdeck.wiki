@@ -38,4 +38,4 @@ A review found the rain rule twice: the mower page had its own default threshold
 
 ---
 
-Mirrored from `docs/adr/0024-scheduler-recurrence-rain-pause-and-command-issuing.md` at commit 51fb8445b5852a7dc5482895760ac5f4fe128f07. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0024-scheduler-recurrence-rain-pause-and-command-issuing.md` at commit ab71dc67ed638e27a31b80a1db8629d5f7105ff3. Edit the file in the repository, not this wiki page.
