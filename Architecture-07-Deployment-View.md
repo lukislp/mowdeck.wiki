@@ -82,4 +82,4 @@ Storage is exchangeable: PostgreSQL for time series, local volume or S3-compatib
 
 ---
 
-Mirrored from `docs/architecture/07-deployment-view.md` at commit 390e16fbe180a5d628ba0bc4995a86afb05c2396. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/07-deployment-view.md` at commit a75cc7fd166c58c8cb7afaef28d7e99409b2fa74. Edit the file in the repository, not this wiki page.
