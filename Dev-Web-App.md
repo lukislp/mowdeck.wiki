@@ -450,4 +450,4 @@ nginx sends a strict Content Security Policy (`apps/web/nginx/security-headers.c
 
 ---
 
-Mirrored from `docs/dev/web-app.md` at commit 973a9218cfbeca75751298f7f7488d716640d1c1. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/web-app.md` at commit 249f7458688fd35aa6fd95a349ff217dfb50e8d8. Edit the file in the repository, not this wiki page.

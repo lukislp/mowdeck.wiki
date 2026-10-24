@@ -159,4 +159,4 @@ Items the owner asked for after the first tests with the real LUBA 2 AWD X; each
 
 ---
 
-Mirrored from `docs/phases.md` at commit 973a9218cfbeca75751298f7f7488d716640d1c1. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/phases.md` at commit 249f7458688fd35aa6fd95a349ff217dfb50e8d8. Edit the file in the repository, not this wiki page.
