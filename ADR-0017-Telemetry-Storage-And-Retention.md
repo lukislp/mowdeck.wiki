@@ -37,4 +37,4 @@ The design ([Design: fleet, telemetry, realtime](Dev-Design-Fleet-Telemetry-Real
 
 ---
 
-Mirrored from `docs/adr/0017-telemetry-storage-and-retention.md` at commit a75cc7fd166c58c8cb7afaef28d7e99409b2fa74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0017-telemetry-storage-and-retention.md` at commit fc8c6102b05b8e631cf1003ca50aa3eab7e1ad29. Edit the file in the repository, not this wiki page.

@@ -61,4 +61,4 @@ Left out on purpose: the rain delay and the rain protection modes (X5 series onl
 
 ---
 
-Mirrored from `docs/adr/0046-device-settings-as-capabilities.md` at commit a75cc7fd166c58c8cb7afaef28d7e99409b2fa74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0046-device-settings-as-capabilities.md` at commit fc8c6102b05b8e631cf1003ca50aa3eab7e1ad29. Edit the file in the repository, not this wiki page.
