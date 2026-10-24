@@ -92,4 +92,4 @@ Live case: a LUBA (obstacle detection set to sensitive on purpose) stopped with 
 
 ---
 
-Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit 4167dbc8e410bf02355b92472691af16a630ee1f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0033-vision-assisted-recovery-with-approval.md` at commit b6eb96bdb0a5b87e01e7d433750e2c5a6b8ea95e. Edit the file in the repository, not this wiki page.
