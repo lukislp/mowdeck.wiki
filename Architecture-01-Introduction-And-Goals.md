@@ -51,4 +51,4 @@ It is open and self-hostable without cloud lock-in, and the mower control is a r
 
 ---
 
-Mirrored from `docs/architecture/01-introduction-and-goals.md` at commit 1d5518f33b1c736a57df761ff718e38f5678eacf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/01-introduction-and-goals.md` at commit 64e3685cd52c2f24198eeee12dea94846954fe13. Edit the file in the repository, not this wiki page.

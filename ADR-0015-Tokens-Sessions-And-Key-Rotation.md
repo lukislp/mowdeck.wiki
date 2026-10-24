@@ -50,4 +50,4 @@ Revoking kept the row, and nothing ever removed it: an account that rotates its 
 
 ---
 
-Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 1d5518f33b1c736a57df761ff718e38f5678eacf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 64e3685cd52c2f24198eeee12dea94846954fe13. Edit the file in the repository, not this wiki page.
