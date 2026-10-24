@@ -63,4 +63,4 @@ Live case: a LUBA mowing away from the dock stopped with error 1201 at 12:14:57 
 
 ---
 
-Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit 286d395918f1eb29c03dc065d294f0d9a974f877. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit 795ba21e3652408f008f7d732772d9a562114493. Edit the file in the repository, not this wiki page.
