@@ -21,4 +21,4 @@ Use SvelteKit (TypeScript) with the static adapter, packaged as a PWA. The map u
 
 ---
 
-Mirrored from `docs/adr/0003-sveltekit-for-the-web-app.md` at commit 64e3685cd52c2f24198eeee12dea94846954fe13. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0003-sveltekit-for-the-web-app.md` at commit e865187472c509197e230cc83de70c4dc0d5b74d. Edit the file in the repository, not this wiki page.
