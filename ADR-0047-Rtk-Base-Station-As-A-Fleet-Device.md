@@ -62,4 +62,4 @@ From every report: `rtk.mqtt_rtk_info`, `rtk.lora_info`, `rtk.score_info` and th
 
 ---
 
-Mirrored from `docs/adr/0047-rtk-base-station-as-a-fleet-device.md` at commit 1482479ad827c7a45f9044230d213599a5abf361. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0047-rtk-base-station-as-a-fleet-device.md` at commit 51fb8445b5852a7dc5482895760ac5f4fe128f07. Edit the file in the repository, not this wiki page.

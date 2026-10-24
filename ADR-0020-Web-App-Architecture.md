@@ -41,4 +41,4 @@ The design ([Design: web app](Dev-Design-Web-App), sections 1, 3, 6, 9 and 12) p
 
 ---
 
-Mirrored from `docs/adr/0020-web-app-architecture.md` at commit 1482479ad827c7a45f9044230d213599a5abf361. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0020-web-app-architecture.md` at commit 51fb8445b5852a7dc5482895760ac5f4fe128f07. Edit the file in the repository, not this wiki page.
