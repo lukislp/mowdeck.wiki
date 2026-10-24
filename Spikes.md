@@ -6,4 +6,4 @@ Spike documents live here. A spike answers open technical questions (see the ope
 
 ---
 
-Mirrored from `docs/spikes/index.md` at commit f62a3829023ce18707943b9b2e3d2277c0ea3fcb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/spikes/index.md` at commit b20cbe60af4ba24ab1cd3b3bfdd93219a8313120. Edit the file in the repository, not this wiki page.

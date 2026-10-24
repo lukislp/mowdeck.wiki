@@ -72,6 +72,19 @@ Harder: the owner has to run the calibration once per mower (and again after fir
 
 To check on hardware: whether the opening `max_run_speed` alone removes the crawl (a calibration before and after, or `--turn-check`), the calibration table of the LUBA 2 at the current speed setting (the expected result is a large dead zone and a few degrees per second at full turn), whether the full-scale speed changes proportionally with the speed setting, and a dry spot run with the stored calibration.
 
+## Amendment (2026-10-25): an area start uses the mower's own speed setting
+
+The Mammotion adapter kept the last `SetSpeed` in memory only and sent `speed_mps = last SetSpeed or 0.3` in the route settings of every area start (`generate_route_information`). After a gateway restart or deploy every start without an explicit speed (a schedule without a speed, the start sheet with the speed untouched) therefore sent 0.3 m/s and overrode whatever the owner had set on the mower or in the vendor app, and `MowerState.speed_mps` showed that 0.3 while idle (`raw.speed_source = setpoint`).
+
+PyMammotion 0.10.9 has no separate read of a "job speed": the vendor app and Mammotion-HA send the speed in the route settings of each start (Mammotion-HA keeps its number entity locally and never reads it back), `report_data.work.man_run_speed` is only reported while working, and `work.speed` (the route settings the mower echoes, `bidire_reqconver_path`) is reset when the job ends. The one value the mower holds and answers is the speed setting of this ADR, `get_speed` (`DrvSrSpeed`, stored as `mower_state.travel_speed`), which `SetSpeed` writes as well. So it is the mower's own speed for the next job:
+
+- `MammotionBase` reads it at connect (with the device information, background priority, again while unanswered) and once more before each area start that names no speed (`USER` priority, 3 s per attempt), so a change in the vendor app is picked up. A mower that never answered is asked once per connection only.
+- The route's speed is, in order: `pattern.speed_mps`; a `SetSpeed` the mower has not confirmed yet; the mower's setting (`travel_speed`, else the echoed `work.speed` of a paused job) when it lies in the model's mowing speed range (a faster value is a travel speed, not a mowing speed); else 0.3 m/s with a warning in the log.
+- `MowerState.speed_mps` while idle is that same value with `raw.speed_source` `setpoint`, `device` or `default` (`reported` while working, unchanged).
+- An explicit `SetSpeed` or `SetBladeHeight` only bridges until the mower shows it (or until the next start sent it); from then on the mower's value is the truth again, so a later change in the vendor app wins over an old MowDeck command. The blade height of a start was already the reported `knife_height` after a restart; it now also stops preferring a stale in-memory `SetBladeHeight`.
+
+Nothing is persisted across restarts: the mower is the source of truth and answers the read, and when it does not the start says so (`default`) instead of replaying an old value. **To check on the LUBA:** that `get_speed` answers while docked, that its value matches the mowing speed shown in the vendor app (and changes when it is changed there), and that a job started without `SetSpeed` mows at that speed.
+
 ---
 
-Mirrored from `docs/adr/0042-drive-calibration.md` at commit f62a3829023ce18707943b9b2e3d2277c0ea3fcb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0042-drive-calibration.md` at commit b20cbe60af4ba24ab1cd3b3bfdd93219a8313120. Edit the file in the repository, not this wiki page.
