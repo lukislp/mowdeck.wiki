@@ -48,4 +48,4 @@ To check on hardware: the LUBA's turning radius at low speed that does not scuff
 
 ---
 
-Mirrored from `docs/adr/0043-turn-styles.md` at commit 6dd772166d204747790cc5f9b0911fb38605300d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0043-turn-styles.md` at commit 390e16fbe180a5d628ba0bc4995a86afb05c2396. Edit the file in the repository, not this wiki page.
