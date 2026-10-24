@@ -140,4 +140,4 @@ The frame tap no longer serves Vision alone. Fleet's `GET /api/v1/fleet/mowers/{
 
 ---
 
-Mirrored from `docs/adr/0045-camera-relay.md` at commit 6615f8037400a0d32d2976fc19cdaacac8afb948. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0045-camera-relay.md` at commit 6dd772166d204747790cc5f9b0911fb38605300d. Edit the file in the repository, not this wiki page.
