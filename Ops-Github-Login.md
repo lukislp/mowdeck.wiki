@@ -88,7 +88,8 @@ See the user guide [Signing in with GitHub](Guide-Github-Login).
 
 - Scope `read:user` only; MowDeck reads GitHub's numeric user id (the link) and the login name (display). E-mail addresses are never requested.
 - Authorization code flow with PKCE S256; the single-use `state` is bound to the browser by an `HttpOnly` cookie holding the PKCE verifier (only its hash is stored); round trips expire after 10 minutes.
-- The GitHub access token is used for one request and revoked at once; MowDeck stores no GitHub token.
+- The GitHub access token is used for one request (`GET /user`) and dropped; MowDeck never stores or logs it. It is not revoked: revoking an OAuth App's last token deletes the user's authorization, and GitHub would then show its consent page and e-mail "a third-party OAuth application was authorized" at every sign-in ([ADR 0051, amendment 2026-10-25](ADR-0051-Sign-In-With-Github#amendment-2026-10-25-keep-the-github-authorization-no-token-revocation)). GitHub revokes OAuth tokens unused for a year.
+- Unlinking in MowDeck does not remove the authorization on GitHub's side (MowDeck holds no token to do it with); the settings panel points the user to <https://github.com/settings/applications>.
 - A GitHub account belongs to at most one MowDeck user and a user has at most one GitHub account. Linking needs the current password (the login limits apply).
 - Rate limits: the callback and the link start are under the login limit (Traefik `identity-auth`, Helm `-auth` Ingress, and in-process); `POST /api/v1/identity/oauth/github/start` has the looser limit of the passkey challenge.
 - Audit log: `external_identity.linked`, `external_identity.unlinked`, `external_identity.link_failed`, `external_identity.reauth_failed`, `session.login` / `session.login_failed` with `method: github`.
@@ -111,4 +112,4 @@ Migration `0004` of Identity adds `external_identities` and `oauth_states`; it r
 
 ---
 
-Mirrored from `docs/ops/github-login.md` at commit d61227eac83c10b8fdd70d9a3ccddfcd64fa0649. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/github-login.md` at commit 765ecbb8010b27fc329bcaee15b6f6ed59d37d2e. Edit the file in the repository, not this wiki page.
