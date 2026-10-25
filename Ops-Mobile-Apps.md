@@ -192,4 +192,4 @@ The configuration, scripts and native code were written against the Capacitor 8.
 
 ---
 
-Mirrored from `docs/ops/mobile-apps.md` at commit d5f59a879247da28172379236316e2a4dcd2ae09. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/mobile-apps.md` at commit 99e41f2138d66bcc9341c01d4125272b1aa65bc4. Edit the file in the repository, not this wiki page.
