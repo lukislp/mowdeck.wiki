@@ -65,6 +65,7 @@
   - [ADR 0046: Device settings as capabilities](ADR-0046-Device-Settings-As-Capabilities)
   - [ADR 0047: The RTK base station as a Fleet device](ADR-0047-Rtk-Base-Station-As-A-Fleet-Device)
   - [ADR 0048: Maintenance commands](ADR-0048-Maintenance-Commands)
+  - [ADR 0049: Manual driving over the Mammotion cloud](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

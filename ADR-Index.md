@@ -52,7 +52,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0046](ADR-0046-Device-Settings-As-Capabilities) | Device settings as capabilities | Accepted |
 | [0047](ADR-0047-Rtk-Base-Station-As-A-Fleet-Device) | The RTK base station as a Fleet device | Accepted |
 | [0048](ADR-0048-Maintenance-Commands) | Maintenance commands | Accepted |
+| [0049](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud) | Manual driving over the Mammotion cloud | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 2ea9dac165d5ede6d79aa364a1ae6e7e8b0a8a8d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 2cab4147f74f4cf50a8c9b919077eb897bb1efcb. Edit the file in the repository, not this wiki page.

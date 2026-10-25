@@ -37,6 +37,10 @@ Alternatives considered:
 - Every cloud mower holds its own PyMammotion client and login; sharing one client per account is a later optimisation.
 - The owner's spike run (step 1 to 4 with the script) confirms or corrects the unverified mappings: work modes and RTK fields of the LUBA 2 AWD X, the map reference with network RTK, the dock convention, the StartMow pattern mapping and the emergency stop sequence.
 
+## Amendment (2026-10-24): manual driving over the cloud
+
+Point 3 is superseded by [ADR 0049](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud): `RemoteDriveSession` was verified on the owner's LUBA 2 AWD X (firmware 1.30.31.19), and the cloud connection offers manual driving (forwards and turns, no reverse) when the mower supports it, with the owner account.
+
 ---
 
-Mirrored from `docs/adr/0019-mammotion-adapter-transports.md` at commit 2ea9dac165d5ede6d79aa364a1ae6e7e8b0a8a8d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0019-mammotion-adapter-transports.md` at commit 2cab4147f74f4cf50a8c9b919077eb897bb1efcb. Edit the file in the repository, not this wiki page.

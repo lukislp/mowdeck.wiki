@@ -59,6 +59,10 @@ Easier: one registration per mower with the camera and the joystick; firmware up
 
 The controller (`safety.firmware_update_problem`), the adapters and the simulator (which call it), the contract's `FirmwareUpdate` description and the web panel's hints follow the same rule.
 
+## Amendment (2026-10-24): the cloud as the second drive link
+
+[ADR 0049](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud) adds the vendor's cloud remote drive. The role `drive` keeps the bridge first: a session opens over Bluetooth while the bridge's proxy link is up, and over the cloud only while it is down (and the mower offers cloud driving). A Bluetooth session still never falls back to the cloud mid-session; "manual driving needs the bridge" no longer holds, and `capabilities.manual_drive` follows the bridge or the cloud (`drive_reverse` the bridge only).
+
 ---
 
-Mirrored from `docs/adr/0038-dual-link-per-mower-and-firmware-updates.md` at commit 2ea9dac165d5ede6d79aa364a1ae6e7e8b0a8a8d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0038-dual-link-per-mower-and-firmware-updates.md` at commit 2cab4147f74f4cf50a8c9b919077eb897bb1efcb. Edit the file in the repository, not this wiki page.
