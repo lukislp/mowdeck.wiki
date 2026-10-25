@@ -37,7 +37,7 @@ The full design is in [Design: identity and authorization](Dev-Design-Identity-A
 - A disabled user or a removed grant loses object rights at once (tuples are removed, and `identity.grants.changed` clears the services' decision caches), but a token-level check such as `require_permission` can accept the old access token until it expires (at most 10 minutes). Revocation lists are deliberately not used.
 - New rights reach the token-level pre-filter with the next access token; the web app refreshes after changing roles.
 - Operators must keep the key-encryption key safe and backed up: without it Identity cannot sign, and all sessions must start over after a new key is created.
-- Multi-account switching (`/session/switch-account`) and OIDC login are later work. Passkeys came with [ADR 0050](ADR-0050-Passkeys-And-App-Login-Hand-Off), GitHub login (the first `RedirectAuthenticator`) with [ADR 0051](ADR-0051-Sign-In-With-Github).
+- Multi-account switching (`/session/switch-account`) and OIDC login are later work. Passkeys came with [ADR 0050](ADR-0050-Passkeys-And-App-Login-Hand-Off), GitHub login (the first `RedirectAuthenticator`) with [ADR 0051](ADR-0051-Sign-In-With-Github), Apple login with [ADR 0052](ADR-0052-Sign-In-With-Apple).
 
 ## Addendum: deleting revoked API tokens (2026-10-24)
 
@@ -50,4 +50,4 @@ Revoking kept the row, and nothing ever removed it: an account that rotates its 
 
 ---
 
-Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 765ecbb8010b27fc329bcaee15b6f6ed59d37d2e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0015-tokens-sessions-and-key-rotation.md` at commit 73d5a3a260acf9fe900f15741d7bc8550f44be16. Edit the file in the repository, not this wiki page.

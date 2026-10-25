@@ -68,6 +68,7 @@
   - [ADR 0049: Manual driving over the Mammotion cloud](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud)
   - [ADR 0050: Passkeys and the app login hand-off](ADR-0050-Passkeys-And-App-Login-Hand-Off)
   - [ADR 0051: Sign in with GitHub](ADR-0051-Sign-In-With-Github)
+  - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -89,6 +90,7 @@
   - [iPhone and Android apps](Ops-Mobile-Apps)
   - [Passkeys](Ops-Passkeys)
   - [Sign in with GitHub](Ops-Github-Login)
+  - [Sign in with Apple](Ops-Apple-Login)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
   - [Spikes](Spikes)
@@ -98,4 +100,5 @@
   - [ESP32 bridge: purchase and setup](Guide-Esp32-Bridge-Purchase-And-Setup)
   - [Signing in with a passkey](Guide-Passkeys)
   - [Signing in with GitHub](Guide-Github-Login)
+  - [Signing in with Apple](Guide-Apple-Login)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

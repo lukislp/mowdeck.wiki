@@ -55,7 +55,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0049](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud) | Manual driving over the Mammotion cloud | Accepted |
 | [0050](ADR-0050-Passkeys-And-App-Login-Hand-Off) | Passkeys and the app login hand-off | Accepted |
 | [0051](ADR-0051-Sign-In-With-Github) | Sign in with GitHub | Accepted |
+| [0052](ADR-0052-Sign-In-With-Apple) | Sign in with Apple | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 765ecbb8010b27fc329bcaee15b6f6ed59d37d2e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 73d5a3a260acf9fe900f15741d7bc8550f44be16. Edit the file in the repository, not this wiki page.
