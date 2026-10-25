@@ -41,4 +41,4 @@ All decisions are recorded as ADRs in the [ADR index](ADR-Index).
 
 ---
 
-Mirrored from `docs/architecture/09-architecture-decisions.md` at commit 99e41f2138d66bcc9341c01d4125272b1aa65bc4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/09-architecture-decisions.md` at commit d61227eac83c10b8fdd70d9a3ccddfcd64fa0649. Edit the file in the repository, not this wiki page.

@@ -54,7 +54,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0048](ADR-0048-Maintenance-Commands) | Maintenance commands | Accepted |
 | [0049](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud) | Manual driving over the Mammotion cloud | Accepted |
 | [0050](ADR-0050-Passkeys-And-App-Login-Hand-Off) | Passkeys and the app login hand-off | Accepted |
+| [0051](ADR-0051-Sign-In-With-Github) | Sign in with GitHub | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 99e41f2138d66bcc9341c01d4125272b1aa65bc4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit d61227eac83c10b8fdd70d9a3ccddfcd64fa0649. Edit the file in the repository, not this wiki page.

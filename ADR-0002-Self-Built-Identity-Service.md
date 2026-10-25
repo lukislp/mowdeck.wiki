@@ -16,9 +16,9 @@ Build a small Identity service in FastAPI. Reasons: (1) sub-users can exist with
 
 - Full control over the account and sub-user model and the token content.
 - We own the security of the login path: rate limits, Argon2id parameters, session handling and reviews against OWASP ASVS are our responsibility.
-- Federation (OIDC providers) is added as plug-ins later instead of being available on day one.
+- Federation (OIDC providers) is added as plug-ins later instead of being available on day one. Passkeys came with [ADR 0050](ADR-0050-Passkeys-And-App-Login-Hand-Off), GitHub with [ADR 0051](ADR-0051-Sign-In-With-Github).
 - Alternatives considered: Keycloak (heavy, JVM, e-mail centric), Zitadel (good fit but a large external dependency and a different tenancy model).
 
 ---
 
-Mirrored from `docs/adr/0002-self-built-identity-service.md` at commit 99e41f2138d66bcc9341c01d4125272b1aa65bc4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0002-self-built-identity-service.md` at commit d61227eac83c10b8fdd70d9a3ccddfcd64fa0649. Edit the file in the repository, not this wiki page.

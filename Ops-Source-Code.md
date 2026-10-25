@@ -50,4 +50,4 @@ Do not remove the link or the header; they are how the installation meets sectio
 
 ---
 
-Mirrored from `docs/ops/source-code.md` at commit 99e41f2138d66bcc9341c01d4125272b1aa65bc4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/source-code.md` at commit d61227eac83c10b8fdd70d9a3ccddfcd64fa0649. Edit the file in the repository, not this wiki page.
