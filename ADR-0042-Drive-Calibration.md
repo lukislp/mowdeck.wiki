@@ -87,4 +87,4 @@ Nothing is persisted across restarts: the mower is the source of truth and answe
 
 ---
 
-Mirrored from `docs/adr/0042-drive-calibration.md` at commit 73d5a3a260acf9fe900f15741d7bc8550f44be16. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0042-drive-calibration.md` at commit 5968113c667cb4a8b25f17c329e950f2eeb6af3b. Edit the file in the repository, not this wiki page.
