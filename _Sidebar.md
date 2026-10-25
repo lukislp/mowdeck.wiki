@@ -66,6 +66,7 @@
   - [ADR 0047: The RTK base station as a Fleet device](ADR-0047-Rtk-Base-Station-As-A-Fleet-Device)
   - [ADR 0048: Maintenance commands](ADR-0048-Maintenance-Commands)
   - [ADR 0049: Manual driving over the Mammotion cloud](ADR-0049-Manual-Driving-Over-The-Mammotion-Cloud)
+  - [ADR 0050: Passkeys and the app login hand-off](ADR-0050-Passkeys-And-App-Login-Hand-Off)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -85,6 +86,7 @@
   - [Releases](Ops-Release)
   - [Billing operations](Ops-Billing)
   - [iPhone and Android apps](Ops-Mobile-Apps)
+  - [Passkeys](Ops-Passkeys)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
   - [Spikes](Spikes)
@@ -92,4 +94,5 @@
 - **Guides**
   - [Guides](Guides)
   - [ESP32 bridge: purchase and setup](Guide-Esp32-Bridge-Purchase-And-Setup)
+  - [Signing in with a passkey](Guide-Passkeys)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)
