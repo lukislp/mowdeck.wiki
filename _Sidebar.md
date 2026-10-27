@@ -70,6 +70,7 @@
   - [ADR 0050: Passkeys and the app login hand-off](ADR-0050-Passkeys-And-App-Login-Hand-Off)
   - [ADR 0051: Sign in with GitHub](ADR-0051-Sign-In-With-Github)
   - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
+  - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

@@ -333,6 +333,8 @@ flowchart LR
   q_camera_relay -->|"gateway.mower.*.camera.release<br/>gateway.mower.*.camera.session"| r_device_gateway
   q_fleet["fleet"]
   q_fleet -->|"gateway.cloud.discover<br/>gateway.mower.*.bridge.scan<br/>gateway.mower.*.camera.session<br/>+3 more"| r_device_gateway
+  q_notifications["notifications"]
+  q_notifications -->|"gateway.mower.*.photo"| r_device_gateway
   q_vision["vision"]
   q_vision -->|"gateway.mower.*.photo"| r_device_gateway
 ```
@@ -406,7 +408,7 @@ flowchart LR
 | `gateway.mower.*.camera.session` | core | camera-relay, fleet | device-gateway |
 | `gateway.mower.*.firmware.check` | core | fleet | device-gateway |
 | `gateway.mower.*.path.preview` | core | fleet | device-gateway |
-| `gateway.mower.*.photo` | core | fleet, vision | device-gateway |
+| `gateway.mower.*.photo` | core | fleet, notifications, vision | device-gateway |
 | `relay.camera.attach` | core | fleet | camera-relay |
 | `relay.camera.detach` | core | fleet | camera-relay |
 | `relay.camera.renew` | core | fleet | camera-relay |
@@ -451,7 +453,7 @@ flowchart LR
   end
   subgraph notifications["notifications"]
     direction TB
-    notifications_notifications["notifications<br/>16 operations"]
+    notifications_notifications["notifications<br/>18 operations"]
   end
   subgraph planner["planner"]
     direction TB
@@ -494,7 +496,7 @@ flowchart LR
 | `identity` | `identity: platform` | 1 | 1 |
 | `identity` | `identity: sessions` | 15 | 15 |
 | `identity` | `operations` | 1 | 1 |
-| `notifications` | `notifications` | 16 | 11 |
+| `notifications` | `notifications` | 18 | 13 |
 | `notifications` | `operations` | 1 | 1 |
 | `planner` | `operations` | 1 | 1 |
 | `planner` | `planner` | 8 | 6 |
@@ -530,7 +532,7 @@ flowchart LR
     db_entitlements[("entitlements<br/>2 migrations")]
     db_fleet[("fleet<br/>12 migrations")]
     db_identity[("identity<br/>4 migrations")]
-    db_notifications[("notifications<br/>6 migrations")]
+    db_notifications[("notifications<br/>7 migrations")]
     db_planner[("planner<br/>2 migrations")]
     db_scheduler[("scheduler<br/>3 migrations")]
     db_telemetry[("telemetry<br/>10 migrations")]
@@ -551,4 +553,4 @@ Services without a database: `agora-bridge`, `camera-relay`, `device-gateway`, `
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit 5ace4ca1a4b08db7c7abd60f4b34831776a7f936. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 33539970013be4ba2bb15c4779aa2d7203bc90c4. Edit the file in the repository, not this wiki page.
