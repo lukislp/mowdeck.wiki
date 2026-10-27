@@ -15,6 +15,7 @@
   - [10. Quality requirements](Architecture-10-Quality-Requirements)
   - [11. Risks and technical debt](Architecture-11-Risks-And-Technical-Debt)
   - [12. Glossary](Architecture-12-Glossary)
+  - [Generated architecture diagrams](Architecture-Generated)
 - **Decisions (ADR)**
   - [Architecture decisions](ADR-Index)
   - [ADR 0001: OpenFGA instead of self-built authorization](ADR-0001-Openfga-For-Authorization)

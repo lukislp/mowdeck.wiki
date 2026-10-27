@@ -104,4 +104,4 @@ fast-check prints the seed and the shrunk counterexample of a failure; `fc.asser
 
 ---
 
-Mirrored from `docs/dev/fuzzing.md` at commit c5249610e87c1e9ba95140a5c66c6f23b8d31d76. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/fuzzing.md` at commit 5ace4ca1a4b08db7c7abd60f4b34831776a7f936. Edit the file in the repository, not this wiki page.

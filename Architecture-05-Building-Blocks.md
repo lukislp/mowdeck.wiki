@@ -1,5 +1,9 @@
 # 5. Building blocks
 
+!!! tip "Diagrams generated from the code"
+    The diagrams below are hand-written. For the routes, NATS subjects, API surface and database
+    ownership as the code has them today, see [Generated architecture diagrams](Architecture-Generated).
+
 ## Container view (C4 level 2)
 
 ```mermaid
@@ -146,4 +150,4 @@ Each service describes itself (rights it defines, plan features, events, UI area
 
 ---
 
-Mirrored from `docs/architecture/05-building-blocks.md` at commit c5249610e87c1e9ba95140a5c66c6f23b8d31d76. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/05-building-blocks.md` at commit 5ace4ca1a4b08db7c7abd60f4b34831776a7f936. Edit the file in the repository, not this wiki page.
