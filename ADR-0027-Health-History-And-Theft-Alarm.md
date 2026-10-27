@@ -38,4 +38,4 @@ The notification body carries the position and the `url` a map link. **Acknowled
 
 ---
 
-Mirrored from `docs/adr/0027-health-history-and-theft-alarm.md` at commit 4fd15228653493a58784e30c7c683b9ec3342267. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0027-health-history-and-theft-alarm.md` at commit c5249610e87c1e9ba95140a5c66c6f23b8d31d76. Edit the file in the repository, not this wiki page.
