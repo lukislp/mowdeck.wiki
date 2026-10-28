@@ -62,7 +62,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0056](ADR-0056-Camera-Photo-In-Push-Notifications) | Camera photo in push notifications for errors and theft alarms | Accepted |
 | [0057](ADR-0057-Step-Up-Reauthentication) | Step-up re-authentication for critical actions | Accepted |
 | [0058](ADR-0058-Theft-Tracking-Mode) | Theft tracking mode | Accepted |
+| [0059](ADR-0059-Ios-Widgets-And-Live-Activity) | iOS widgets and the mowing Live Activity | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 17f5a900eee8cb106a159e16ad7dee5422cecc72. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit fde1ac8667e50d3cf7aeb870bf4ab7626e3dc29b. Edit the file in the repository, not this wiki page.

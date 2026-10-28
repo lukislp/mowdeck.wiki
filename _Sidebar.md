@@ -76,6 +76,7 @@
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
   - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
   - [ADR 0058: Theft tracking mode](ADR-0058-Theft-Tracking-Mode)
+  - [ADR 0059: iOS widgets and the mowing Live Activity](ADR-0059-Ios-Widgets-And-Live-Activity)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -113,4 +114,5 @@
   - [Aerial photo under the map](Guide-Aerial-Photo)
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
+  - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)
