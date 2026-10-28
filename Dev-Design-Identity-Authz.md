@@ -846,4 +846,4 @@ End to end (compose): register, create sub-user Anna with Operator at default si
 
 ---
 
-Mirrored from `docs/dev/design-identity-authz.md` at commit 0eb7e977b309b2d070b1d1b09304c904f15673a5. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/design-identity-authz.md` at commit d963f2433ad29ecb1bc1938ca4f0f547c1dafdb0. Edit the file in the repository, not this wiki page.

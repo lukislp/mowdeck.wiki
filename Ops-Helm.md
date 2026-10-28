@@ -35,6 +35,7 @@ kubectl -n mowdeck create secret docker-registry ghcr-pull \
 | web | Deployment (nginx, uid 101, port 8080) | `/healthz`, runtime config from `WEB_MAP_*` |
 | camera-relay, mediamtx | Deployment each (`services.cameraRelay.enabled`) + a third Ingress `mowdeck-media` | off by default, see [Camera relay](#camera-relay-media-plane) |
 | agora-bridge | a second container of the camera-relay pod (`services.cameraRelay.agoraBridge`, your own image) | off by default, see [Agora source](#agora-source) |
+| matter-server | Deployment with `hostNetwork` and the `Recreate` strategy, a PersistentVolumeClaim (`services.matterServer.enabled`) | off by default; `/api/v1/matter` through the Ingress, API tokens from `secrets.MATTER_API_TOKENS`; pin it to a node in the hub's LAN and firewall that node's ports, see [Matter server](Ops-Matter#helm) |
 
 Every MowDeck pod runs as a non-root user with a read-only root file system, `allowPrivilegeEscalation: false`, all capabilities dropped, the `RuntimeDefault` seccomp profile, a memory-backed `/tmp` and no service account token. Settings come from a ConfigMap per service; secrets are mounted as files under `/run/secrets/mowdeck` and passed as the services' `MOWDECK_<NAME>_FILE` settings (database URL, OpenFGA token, Identity's key encryption key, the VAPID private key), so they never appear in the environment. Database services wait in an init container (`wait-for-schema`) until their database carries the newest migration of their image; services using OpenFGA wait (`wait-for-model`) until the store's latest model is the one of their release.
 
@@ -315,4 +316,4 @@ Every service serves Prometheus metrics at `/metrics` on port 8000 (HTTP request
 
 ---
 
-Mirrored from `docs/ops/helm.md` at commit 0eb7e977b309b2d070b1d1b09304c904f15673a5. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/helm.md` at commit d963f2433ad29ecb1bc1938ca4f0f547c1dafdb0. Edit the file in the repository, not this wiki page.
