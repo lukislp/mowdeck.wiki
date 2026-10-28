@@ -470,7 +470,7 @@ flowchart LR
   end
   subgraph scheduler["scheduler"]
     direction TB
-    scheduler_schedules["schedules<br/>11 operations"]
+    scheduler_schedules["schedules<br/>14 operations"]
   end
   subgraph telemetry["telemetry"]
     direction TB
@@ -510,7 +510,7 @@ flowchart LR
 | `planner` | `planner` | 8 | 6 |
 | `realtime` | `operations` | 1 | 1 |
 | `scheduler` | `operations` | 1 | 1 |
-| `scheduler` | `schedules` | 11 | 8 |
+| `scheduler` | `schedules` | 14 | 10 |
 | `telemetry` | `operations` | 1 | 1 |
 | `telemetry` | `public` | 1 | 1 |
 | `telemetry` | `telemetry` | 21 | 21 |
@@ -544,7 +544,7 @@ flowchart LR
     db_identity[("identity<br/>5 migrations")]
     db_notifications[("notifications<br/>9 migrations")]
     db_planner[("planner<br/>2 migrations")]
-    db_scheduler[("scheduler<br/>3 migrations")]
+    db_scheduler[("scheduler<br/>4 migrations")]
     db_telemetry[("telemetry<br/>12 migrations")]
     db_vision[("vision<br/>7 migrations")]
   end
@@ -563,4 +563,4 @@ Services without a database: `agora-bridge`, `camera-relay`, `device-gateway`, `
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 82eec033bc09737c59b18d37bfc9a9fb1823afb6. Edit the file in the repository, not this wiki page.

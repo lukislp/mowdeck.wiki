@@ -64,7 +64,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0058](ADR-0058-Theft-Tracking-Mode) | Theft tracking mode | Accepted |
 | [0059](ADR-0059-Ios-Widgets-And-Live-Activity) | iOS widgets and the mowing Live Activity | Accepted |
 | [0060](ADR-0060-Apple-Watch-App) | Apple Watch app | Accepted |
+| [0061](ADR-0061-Mowing-Angle-Rotation) | Mowing angle rotation | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 82eec033bc09737c59b18d37bfc9a9fb1823afb6. Edit the file in the repository, not this wiki page.

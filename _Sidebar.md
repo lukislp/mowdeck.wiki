@@ -78,6 +78,7 @@
   - [ADR 0058: Theft tracking mode](ADR-0058-Theft-Tracking-Mode)
   - [ADR 0059: iOS widgets and the mowing Live Activity](ADR-0059-Ios-Widgets-And-Live-Activity)
   - [ADR 0060: Apple Watch app](ADR-0060-Apple-Watch-App)
+  - [ADR 0061: Mowing angle rotation](ADR-0061-Mowing-Angle-Rotation)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
