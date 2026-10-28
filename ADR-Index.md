@@ -61,7 +61,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0055](ADR-0055-Deploy-Maintenance-Window) | Deploy maintenance window | Accepted |
 | [0056](ADR-0056-Camera-Photo-In-Push-Notifications) | Camera photo in push notifications for errors and theft alarms | Accepted |
 | [0057](ADR-0057-Step-Up-Reauthentication) | Step-up re-authentication for critical actions | Accepted |
+| [0058](ADR-0058-Theft-Tracking-Mode) | Theft tracking mode | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 16767307c29b3c1117a72106a08484336c5f4d00. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 17f5a900eee8cb106a159e16ad7dee5422cecc72. Edit the file in the repository, not this wiki page.

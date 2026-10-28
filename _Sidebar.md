@@ -75,6 +75,7 @@
   - [ADR 0055: Deploy maintenance window](ADR-0055-Deploy-Maintenance-Window)
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
   - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
+  - [ADR 0058: Theft tracking mode](ADR-0058-Theft-Tracking-Mode)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -99,6 +100,7 @@
   - [Sign in with GitHub](Ops-Github-Login)
   - [Aerial photo under the map](Ops-Aerial-Photo)
   - [Sign in with Apple](Ops-Apple-Login)
+  - [Theft tracking mode](Ops-Theft-Tracking)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
   - [Spikes](Spikes)
