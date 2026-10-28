@@ -10,7 +10,8 @@
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
 - [Apple Home and Google Home (Matter)](Guide-Matter): pair each mower with the Home app, start, pause and send it home from there.
+- [Scripting MowDeck](Guide-Scripting): personal access tokens, the API with examples in curl, Python and JavaScript, and the [API reference](Reference-Index).
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 09d8b4ab2755d4b575d7f71f98e5e9de6cb8e709. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 0eb7e977b309b2d070b1d1b09304c904f15673a5. Edit the file in the repository, not this wiki page.

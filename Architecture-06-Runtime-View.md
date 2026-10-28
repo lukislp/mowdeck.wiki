@@ -408,4 +408,4 @@ A user of account B requests mower `X` of account A. The service takes the accou
 
 ---
 
-Mirrored from `docs/architecture/06-runtime-view.md` at commit 09d8b4ab2755d4b575d7f71f98e5e9de6cb8e709. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/06-runtime-view.md` at commit 0eb7e977b309b2d070b1d1b09304c904f15673a5. Edit the file in the repository, not this wiki page.

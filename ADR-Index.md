@@ -67,7 +67,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0061](ADR-0061-Mowing-Angle-Rotation) | Mowing angle rotation | Accepted |
 | [0062](ADR-0062-Setup-Tour) | Setup tour for new users | Accepted |
 | [0063](ADR-0063-Matter-Server) | Matter server: mowers in Apple Home and Google Home | Accepted |
+| [0064](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs) | Personal access tokens and the public API documentation | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 09d8b4ab2755d4b575d7f71f98e5e9de6cb8e709. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 0eb7e977b309b2d070b1d1b09304c904f15673a5. Edit the file in the repository, not this wiki page.
