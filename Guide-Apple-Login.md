@@ -26,4 +26,4 @@ In the iPhone or Android app the panel tells you to link Apple in the browser; a
 
 ---
 
-Mirrored from `docs/guides/apple-login.md` at commit fde1ac8667e50d3cf7aeb870bf4ab7626e3dc29b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/apple-login.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.

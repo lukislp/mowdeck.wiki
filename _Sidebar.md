@@ -77,6 +77,7 @@
   - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
   - [ADR 0058: Theft tracking mode](ADR-0058-Theft-Tracking-Mode)
   - [ADR 0059: iOS widgets and the mowing Live Activity](ADR-0059-Ios-Widgets-And-Live-Activity)
+  - [ADR 0060: Apple Watch app](ADR-0060-Apple-Watch-App)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -115,4 +116,5 @@
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
   - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
+  - [Apple Watch](Guide-Apple-Watch)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

@@ -7,7 +7,8 @@
 - [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
 - [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
+- [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit fde1ac8667e50d3cf7aeb870bf4ab7626e3dc29b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.

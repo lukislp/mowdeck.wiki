@@ -47,4 +47,4 @@ Migration `0003` of Identity adds `passkeys`, `webauthn_challenges`, `app_login_
 
 ---
 
-Mirrored from `docs/ops/passkeys.md` at commit fde1ac8667e50d3cf7aeb870bf4ab7626e3dc29b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/passkeys.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.

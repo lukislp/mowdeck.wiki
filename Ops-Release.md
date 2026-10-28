@@ -174,4 +174,4 @@ gh attestation verify mowdeck-$VERSION.tgz -R lukislp/mowdeck --bundle mowdeck-$
 
 ---
 
-Mirrored from `docs/ops/release.md` at commit fde1ac8667e50d3cf7aeb870bf4ab7626e3dc29b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/release.md` at commit f2b638806535ae0bd3f33714e176f58bf05f35f2. Edit the file in the repository, not this wiki page.
