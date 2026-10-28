@@ -4,7 +4,7 @@ Telemetry bounds its tables with age limits and thins old positions at night ([A
 
 ## Settings
 
-Set as environment variables of the Telemetry service (Compose `.env`, Helm `telemetry.env`).
+Set as environment variables of the Telemetry service (Compose `.env`, Helm `telemetry.env`). Compose and the Helm chart pass `TELEMETRY_RETENTION_POSITIONS_DAYS`, `TELEMETRY_POSITIONS_DETAIL_DAYS` and `TELEMETRY_MAINTENANCE_TIMEZONE` through under the `MOWDECK_` names below.
 
 | Variable | Default | Meaning |
 | --- | --- | --- |
@@ -78,4 +78,4 @@ Rule of thumb: multiply the bytes of query 1 by the ratio `rows_after_approx / r
 
 ---
 
-Mirrored from `docs/ops/telemetry-retention.md` at commit 8c1fe2347766aa3cfb54c38e058931b723c3b178. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/telemetry-retention.md` at commit 16767307c29b3c1117a72106a08484336c5f4d00. Edit the file in the repository, not this wiki page.
