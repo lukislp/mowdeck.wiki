@@ -80,6 +80,7 @@
   - [ADR 0060: Apple Watch app](ADR-0060-Apple-Watch-App)
   - [ADR 0061: Mowing angle rotation](ADR-0061-Mowing-Angle-Rotation)
   - [ADR 0062: Setup tour for new users](ADR-0062-Setup-Tour)
+  - [ADR 0063: Matter server (mowers in Apple Home and Google Home)](ADR-0063-Matter-Server)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -105,6 +106,7 @@
   - [Aerial photo under the map](Ops-Aerial-Photo)
   - [Sign in with Apple](Ops-Apple-Login)
   - [Theft tracking mode](Ops-Theft-Tracking)
+  - [Matter server](Ops-Matter)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
   - [Spikes](Spikes)
@@ -120,4 +122,5 @@
   - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
   - [Apple Watch](Guide-Apple-Watch)
   - [The setup tour](Guide-Setup-Tour)
+  - [Apple Home and Google Home (Matter)](Guide-Matter)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

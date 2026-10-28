@@ -34,4 +34,4 @@ None recorded yet. Known deliberate shortcuts: the Compose stack uses one shared
 
 ---
 
-Mirrored from `docs/architecture/11-risks-and-technical-debt.md` at commit c398e44bf109d03c0f38a451f66d94bc9772f07f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/11-risks-and-technical-debt.md` at commit dd868d25facdb18b7085b15b8307e49b09160c62. Edit the file in the repository, not this wiki page.

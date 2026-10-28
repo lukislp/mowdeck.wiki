@@ -66,7 +66,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0060](ADR-0060-Apple-Watch-App) | Apple Watch app | Accepted |
 | [0061](ADR-0061-Mowing-Angle-Rotation) | Mowing angle rotation | Accepted |
 | [0062](ADR-0062-Setup-Tour) | Setup tour for new users | Accepted |
+| [0063](ADR-0063-Matter-Server) | Matter server: mowers in Apple Home and Google Home | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit c398e44bf109d03c0f38a451f66d94bc9772f07f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit dd868d25facdb18b7085b15b8307e49b09160c62. Edit the file in the repository, not this wiki page.

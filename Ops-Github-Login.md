@@ -112,4 +112,4 @@ Migration `0004` of Identity adds `external_identities` and `oauth_states`; it r
 
 ---
 
-Mirrored from `docs/ops/github-login.md` at commit c398e44bf109d03c0f38a451f66d94bc9772f07f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/github-login.md` at commit dd868d25facdb18b7085b15b8307e49b09160c62. Edit the file in the repository, not this wiki page.

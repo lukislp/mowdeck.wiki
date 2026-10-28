@@ -9,7 +9,8 @@
 - [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
+- [Apple Home and Google Home (Matter)](Guide-Matter): pair each mower with the Home app, start, pause and send it home from there.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit c398e44bf109d03c0f38a451f66d94bc9772f07f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit dd868d25facdb18b7085b15b8307e49b09160c62. Edit the file in the repository, not this wiki page.
