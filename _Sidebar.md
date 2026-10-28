@@ -79,6 +79,7 @@
   - [ADR 0059: iOS widgets and the mowing Live Activity](ADR-0059-Ios-Widgets-And-Live-Activity)
   - [ADR 0060: Apple Watch app](ADR-0060-Apple-Watch-App)
   - [ADR 0061: Mowing angle rotation](ADR-0061-Mowing-Angle-Rotation)
+  - [ADR 0062: Setup tour for new users](ADR-0062-Setup-Tour)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -118,4 +119,5 @@
   - [Confirming critical actions](Guide-Step-Up)
   - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
   - [Apple Watch](Guide-Apple-Watch)
+  - [The setup tour](Guide-Setup-Tour)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

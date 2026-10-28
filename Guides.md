@@ -1,5 +1,6 @@
 # Guides
 
+- [The setup tour](Guide-Setup-Tour): the guided setup for new accounts, what each step checks, skipping and resuming, the first-time hints.
 - [ESP32 bridge: purchase and setup](Guide-Esp32-Bridge-Purchase-And-Setup): what to buy, how to flash the ESPHome Bluetooth Proxy, and how to mount it on the mower.
 - [Signing in with a passkey](Guide-Passkeys): add a passkey in the browser and sign in without a password, in the browser and in the apps.
 - [Signing in with GitHub](Guide-Github-Login): link your GitHub account in the settings and sign in with it; unlink at any time.
@@ -11,4 +12,4 @@
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 82eec033bc09737c59b18d37bfc9a9fb1823afb6. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit c398e44bf109d03c0f38a451f66d94bc9772f07f. Edit the file in the repository, not this wiki page.
