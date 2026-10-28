@@ -41,7 +41,8 @@ Source research (verified 2026-10-27): the Bayerische Vermessungsverwaltung publ
 - With a photo source the source learns the operator's server address and the tile coordinates around the garden, not the users. Documented in the ops guide.
 - WMS sources must support EPSG:3857; sources without it are used through an XYZ proxy of the operator's choice.
 - The first view of a garden costs some dozens of requests; later views and other users of the map come from the cache.
+- Theft tracking reuses the source, the cache and the fetch limits for its base map, but around the tracked positions instead of the garden ([ADR 0058](ADR-0058-Theft-Tracking-Mode), base map).
 
 ---
 
-Mirrored from `docs/adr/0054-aerial-photo-under-the-map.md` at commit d963f2433ad29ecb1bc1938ca4f0f547c1dafdb0. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0054-aerial-photo-under-the-map.md` at commit 11a94afbcace55924c9675ef400e93c7785b4ac5. Edit the file in the repository, not this wiki page.
