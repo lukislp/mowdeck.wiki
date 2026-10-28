@@ -72,6 +72,7 @@
   - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
   - [ADR 0053: Retention and downsampling of the position track](ADR-0053-Position-Retention-And-Downsampling)
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
+  - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -105,4 +106,5 @@
   - [Signing in with a passkey](Guide-Passkeys)
   - [Signing in with GitHub](Guide-Github-Login)
   - [Signing in with Apple](Guide-Apple-Login)
+  - [Confirming critical actions](Guide-Step-Up)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

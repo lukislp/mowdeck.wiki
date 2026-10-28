@@ -44,4 +44,4 @@ Options considered: converting to GeoJSON on the server (a second representation
 
 ---
 
-Mirrored from `docs/adr/0023-map-rendering-and-projection.md` at commit b2fcfb9e44867157c684531139ed1647eb2ffe50. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0023-map-rendering-and-projection.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.

@@ -4,7 +4,8 @@
 - [Signing in with a passkey](Guide-Passkeys): add a passkey in the browser and sign in without a password, in the browser and in the apps.
 - [Signing in with GitHub](Guide-Github-Login): link your GitHub account in the settings and sign in with it; unlink at any time.
 - [Signing in with Apple](Guide-Apple-Login): the same with your Apple ID.
+- [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit b2fcfb9e44867157c684531139ed1647eb2ffe50. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.
