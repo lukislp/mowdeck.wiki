@@ -468,7 +468,7 @@ flowchart LR
   end
   subgraph telemetry["telemetry"]
     direction TB
-    telemetry_telemetry["telemetry<br/>17 operations"]
+    telemetry_telemetry["telemetry<br/>19 operations"]
   end
   subgraph vision["vision"]
     direction TB
@@ -504,7 +504,7 @@ flowchart LR
 | `scheduler` | `operations` | 1 | 1 |
 | `scheduler` | `schedules` | 10 | 7 |
 | `telemetry` | `operations` | 1 | 1 |
-| `telemetry` | `telemetry` | 17 | 17 |
+| `telemetry` | `telemetry` | 19 | 19 |
 | `vision` | `operations` | 1 | 1 |
 | `vision` | `vision` | 16 | 13 |
 
@@ -553,4 +553,4 @@ Services without a database: `agora-bridge`, `camera-relay`, `device-gateway`, `
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 8c1fe2347766aa3cfb54c38e058931b723c3b178. Edit the file in the repository, not this wiki page.

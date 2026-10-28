@@ -44,4 +44,4 @@ Easier: any spot the Planner can plan can be mown, also on mowers that only acce
 
 ---
 
-Mirrored from `docs/adr/0039-spot-mowing-by-mowdeck-driven-paths.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0039-spot-mowing-by-mowdeck-driven-paths.md` at commit 8c1fe2347766aa3cfb54c38e058931b723c3b178. Edit the file in the repository, not this wiki page.

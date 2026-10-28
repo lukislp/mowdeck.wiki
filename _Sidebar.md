@@ -71,6 +71,7 @@
   - [ADR 0051: Sign in with GitHub](ADR-0051-Sign-In-With-Github)
   - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
   - [ADR 0053: Retention and downsampling of the position track](ADR-0053-Position-Retention-And-Downsampling)
+  - [ADR 0054: Aerial photo under the mower map](ADR-0054-Aerial-Photo-Under-The-Map)
   - [ADR 0055: Deploy maintenance window](ADR-0055-Deploy-Maintenance-Window)
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
   - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
@@ -96,6 +97,7 @@
   - [iPhone and Android apps](Ops-Mobile-Apps)
   - [Passkeys](Ops-Passkeys)
   - [Sign in with GitHub](Ops-Github-Login)
+  - [Aerial photo under the map](Ops-Aerial-Photo)
   - [Sign in with Apple](Ops-Apple-Login)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
 - **Spikes**
@@ -106,6 +108,7 @@
   - [ESP32 bridge: purchase and setup](Guide-Esp32-Bridge-Purchase-And-Setup)
   - [Signing in with a passkey](Guide-Passkeys)
   - [Signing in with GitHub](Guide-Github-Login)
+  - [Aerial photo under the map](Guide-Aerial-Photo)
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
 - [Original plan (German)](https://github.com/lukislp/mowdeck/blob/main/docs/plan/project-plan.de.md)

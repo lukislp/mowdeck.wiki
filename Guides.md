@@ -5,7 +5,8 @@
 - [Signing in with GitHub](Guide-Github-Login): link your GitHub account in the settings and sign in with it; unlink at any time.
 - [Signing in with Apple](Guide-Apple-Login): the same with your Apple ID.
 - [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
+- [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 8c1fe2347766aa3cfb54c38e058931b723c3b178. Edit the file in the repository, not this wiki page.
