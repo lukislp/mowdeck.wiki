@@ -535,7 +535,7 @@ flowchart LR
     db_notifications[("notifications<br/>7 migrations")]
     db_planner[("planner<br/>2 migrations")]
     db_scheduler[("scheduler<br/>3 migrations")]
-    db_telemetry[("telemetry<br/>10 migrations")]
+    db_telemetry[("telemetry<br/>11 migrations")]
     db_vision[("vision<br/>7 migrations")]
   end
   billing -->|owns| db_billing
@@ -553,4 +553,4 @@ Services without a database: `agora-bridge`, `camera-relay`, `device-gateway`, `
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit 33539970013be4ba2bb15c4779aa2d7203bc90c4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit b2fcfb9e44867157c684531139ed1647eb2ffe50. Edit the file in the repository, not this wiki page.

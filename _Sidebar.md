@@ -70,6 +70,7 @@
   - [ADR 0050: Passkeys and the app login hand-off](ADR-0050-Passkeys-And-App-Login-Hand-Off)
   - [ADR 0051: Sign in with GitHub](ADR-0051-Sign-In-With-Github)
   - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
+  - [ADR 0053: Retention and downsampling of the position track](ADR-0053-Position-Retention-And-Downsampling)
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
 - **Development**
   - [Getting started](Dev-Getting-Started)
@@ -89,6 +90,7 @@
   - [Building the Bluetooth bridge (ESPHome on a XIAO ESP32-S3)](Ops-Ble-Bridge-Esphome)
   - [Releases](Ops-Release)
   - [Billing operations](Ops-Billing)
+  - [Telemetry: retention and position downsampling](Ops-Telemetry-Retention)
   - [iPhone and Android apps](Ops-Mobile-Apps)
   - [Passkeys](Ops-Passkeys)
   - [Sign in with GitHub](Ops-Github-Login)

@@ -56,8 +56,9 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0050](ADR-0050-Passkeys-And-App-Login-Hand-Off) | Passkeys and the app login hand-off | Accepted |
 | [0051](ADR-0051-Sign-In-With-Github) | Sign in with GitHub | Accepted |
 | [0052](ADR-0052-Sign-In-With-Apple) | Sign in with Apple | Accepted |
+| [0053](ADR-0053-Position-Retention-And-Downsampling) | Retention and downsampling of the position track | Accepted |
 | [0056](ADR-0056-Camera-Photo-In-Push-Notifications) | Camera photo in push notifications for errors and theft alarms | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 33539970013be4ba2bb15c4779aa2d7203bc90c4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit b2fcfb9e44867157c684531139ed1647eb2ffe50. Edit the file in the repository, not this wiki page.
