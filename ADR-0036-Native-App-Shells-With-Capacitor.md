@@ -57,4 +57,4 @@ The owner wants the app on iPhone and iPad without the Mac at hand. The on-deman
 
 ---
 
-Mirrored from `docs/adr/0036-native-app-shells-with-capacitor.md` at commit dd868d25facdb18b7085b15b8307e49b09160c62. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0036-native-app-shells-with-capacitor.md` at commit 09d8b4ab2755d4b575d7f71f98e5e9de6cb8e709. Edit the file in the repository, not this wiki page.
