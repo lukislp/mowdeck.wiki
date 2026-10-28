@@ -57,9 +57,10 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0051](ADR-0051-Sign-In-With-Github) | Sign in with GitHub | Accepted |
 | [0052](ADR-0052-Sign-In-With-Apple) | Sign in with Apple | Accepted |
 | [0053](ADR-0053-Position-Retention-And-Downsampling) | Retention and downsampling of the position track | Accepted |
+| [0055](ADR-0055-Deploy-Maintenance-Window) | Deploy maintenance window | Accepted |
 | [0056](ADR-0056-Camera-Photo-In-Push-Notifications) | Camera photo in push notifications for errors and theft alarms | Accepted |
 | [0057](ADR-0057-Step-Up-Reauthentication) | Step-up re-authentication for critical actions | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.

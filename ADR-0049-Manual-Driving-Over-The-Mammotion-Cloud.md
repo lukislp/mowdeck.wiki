@@ -80,4 +80,4 @@ On a cloud mower with a bridge link: **the bridge when its proxy link is up, els
 
 ---
 
-Mirrored from `docs/adr/0049-manual-driving-over-the-mammotion-cloud.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0049-manual-driving-over-the-mammotion-cloud.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.

@@ -71,6 +71,7 @@
   - [ADR 0051: Sign in with GitHub](ADR-0051-Sign-In-With-Github)
   - [ADR 0052: Sign in with Apple](ADR-0052-Sign-In-With-Apple)
   - [ADR 0053: Retention and downsampling of the position track](ADR-0053-Position-Retention-And-Downsampling)
+  - [ADR 0055: Deploy maintenance window](ADR-0055-Deploy-Maintenance-Window)
   - [ADR 0056: Camera photo in push notifications for errors and theft alarms](ADR-0056-Camera-Photo-In-Push-Notifications)
   - [ADR 0057: Step-up re-authentication for critical actions](ADR-0057-Step-Up-Reauthentication)
 - **Development**

@@ -35,4 +35,4 @@
 
 ---
 
-Mirrored from `docs/architecture/04-solution-strategy.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/04-solution-strategy.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.

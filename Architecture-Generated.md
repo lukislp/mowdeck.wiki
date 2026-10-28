@@ -532,7 +532,7 @@ flowchart LR
     db_entitlements[("entitlements<br/>2 migrations")]
     db_fleet[("fleet<br/>12 migrations")]
     db_identity[("identity<br/>5 migrations")]
-    db_notifications[("notifications<br/>7 migrations")]
+    db_notifications[("notifications<br/>8 migrations")]
     db_planner[("planner<br/>2 migrations")]
     db_scheduler[("scheduler<br/>3 migrations")]
     db_telemetry[("telemetry<br/>11 migrations")]
@@ -553,4 +553,4 @@ Services without a database: `agora-bridge`, `camera-relay`, `device-gateway`, `
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit d57703db99eacaece0dce9b385b41ee4baf8d0a8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit dcc4210cc5278348aacbd8f95206819d0cda0c7f. Edit the file in the repository, not this wiki page.
