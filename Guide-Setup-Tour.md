@@ -39,4 +39,4 @@ The tour needs no configuration. Identity stores each user's choices in the tabl
 
 ---
 
-Mirrored from `docs/guides/setup-tour.md` at commit 1a1b94279c9cf2f567cd26e3df13323cbd900232. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/setup-tour.md` at commit 8ec760d105f048c4f863a92aef72785cd8e39158. Edit the file in the repository, not this wiki page.

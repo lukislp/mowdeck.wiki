@@ -68,9 +68,10 @@ Never log a credential, never put one into an exception message, and never answe
 | Provider | Package | Licence | User provides | Tested on hardware | On by default |
 | --- | --- | --- | --- | --- | --- |
 | `mammotion` | `mowdeck-control-mammotion` | GPL-3.0 | e-mail and password of a second Mammotion account | yes (LUBA 2 AWD X) | yes |
+| `husqvarna` | `mowdeck-control-husqvarna` | Apache-2.0 | application key and secret of their own application in the Husqvarna Developer Portal (free developer account) | no | no (`MOWDECK_CLOUD_PROVIDERS_ENABLE=husqvarna`) |
 
-The research behind further vendors (Husqvarna, Segway Navimow, Worx) is in [ADR 0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors).
+The Husqvarna adapter's capabilities, state mapping, commands and rate limits are in `libs/mowdeck-control-husqvarna/README.md`. The research behind further vendors (Husqvarna, Segway Navimow, Worx) is in [ADR 0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors).
 
 ---
 
-Mirrored from `docs/dev/cloud-providers.md` at commit 1a1b94279c9cf2f567cd26e3df13323cbd900232. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/cloud-providers.md` at commit 8ec760d105f048c4f863a92aef72785cd8e39158. Edit the file in the repository, not this wiki page.
