@@ -72,4 +72,4 @@ Docs live in this repository and are built with MkDocs Material: arc42, C4 as Me
 
 ---
 
-Mirrored from `docs/architecture/08-crosscutting-concepts.md` at commit 11a94afbcace55924c9675ef400e93c7785b4ac5. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/08-crosscutting-concepts.md` at commit d31bb5cc2fa17ace35f89531465b76d8f888ece6. Edit the file in the repository, not this wiki page.
