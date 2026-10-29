@@ -53,4 +53,4 @@ Existing hard ceilings (`MOWDECK_MAX_MOWERS_PER_ACCOUNT`, `MOWDECK_SCHEDULER_MAX
 
 ---
 
-Mirrored from `docs/adr/0028-entitlements-plans-and-enforcement.md` at commit 8ec760d105f048c4f863a92aef72785cd8e39158. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0028-entitlements-plans-and-enforcement.md` at commit f35a29d9ffffa8faa57b2ccdb3554c9a5c35e2a5. Edit the file in the repository, not this wiki page.

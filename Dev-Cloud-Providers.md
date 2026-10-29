@@ -29,7 +29,7 @@ MowDeck is the same for every provider; a mower shows what its adapter declares 
 
 1. **Package** `libs/mowdeck-control-<vendor>`: Apache-2.0, or GPL-3.0 with its own `LICENSE` when the SDK is GPL ([ADR 0011](ADR-0011-Gpl-Package-For-Pymammotion-Adapter); read the SDK's `LICENSE` file, not only PyPI). Pin the SDK exactly.
 2. **Connection**: a thin `MowerConnection` ([ADR 0012](ADR-0012-Mower-Control-Interface-And-Safety-Rules)). Declare only what the mower does in `MowerCapabilities` (the defaults mean "not supported"; the controller refuses the rest); map the state, `raw.lifted` and `raw.blade_on` ([ADR 0027](ADR-0027-Health-History-And-Theft-Alarm)), and `error_category` from your error lexicon.
-3. **Plugin**: a `CloudProviderPlugin` with its `descriptor` (credential fields, setup steps, links, `needs_developer_account`, `tested_on_hardware`, `mower_options` for the settings its mowers take), `discover`, `create_connection`, `close`, and a fake cloud for `ProviderContext.fake`.
+3. **Plugin**: a `CloudProviderPlugin` with its `descriptor` (credential fields, setup steps, links, `needs_developer_account`, `tested_on_hardware`, `mower_options` for the settings its mowers take), `discover`, `create_connection`, `close`, and a fake cloud for `ProviderContext.fake`. Write every user-visible text as `{"en": ..., "de": ...}` (the app's languages; `test_provider_texts.py` checks it) and leave generic hints such as "stored encrypted" to the web app.
 4. **Declarations** in `pyproject.toml`:
 
     ```toml
@@ -74,4 +74,4 @@ The Husqvarna adapter's capabilities, state mapping, commands and rate limits ar
 
 ---
 
-Mirrored from `docs/dev/cloud-providers.md` at commit 8ec760d105f048c4f863a92aef72785cd8e39158. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/cloud-providers.md` at commit f35a29d9ffffa8faa57b2ccdb3554c9a5c35e2a5. Edit the file in the repository, not this wiki page.
