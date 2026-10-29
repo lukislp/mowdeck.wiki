@@ -51,4 +51,4 @@ Conventional Commits, one task at a time with tests and README, ADR for every ar
 
 ---
 
-Mirrored from `docs/dev/getting-started.md` at commit f35a29d9ffffa8faa57b2ccdb3554c9a5c35e2a5. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/getting-started.md` at commit e0b34bac49248f771a8a013bbf6cbe8225f81629. Edit the file in the repository, not this wiki page.
