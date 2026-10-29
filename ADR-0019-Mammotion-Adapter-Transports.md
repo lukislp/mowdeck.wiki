@@ -43,4 +43,4 @@ Point 3 is superseded by [ADR 0049](ADR-0049-Manual-Driving-Over-The-Mammotion-C
 
 ---
 
-Mirrored from `docs/adr/0019-mammotion-adapter-transports.md` at commit 537bc4895c4cd44f27af1f7fb48fbd77ec194dae. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0019-mammotion-adapter-transports.md` at commit bca81b167d181211d6d6ae93a04ef3da6de7461c. Edit the file in the repository, not this wiki page.

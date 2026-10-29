@@ -83,11 +83,13 @@
   - [ADR 0063: Matter server (mowers in Apple Home and Google Home)](ADR-0063-Matter-Server)
   - [ADR 0064: Personal access tokens and the public API documentation](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs)
   - [ADR 0065: Security center and new-login alerts](ADR-0065-Security-Center-And-New-Login-Alerts)
+  - [ADR 0067: Error code lexicon, provider independent](ADR-0067-Error-Code-Lexicon)
   - [ADR 0068: Public demo mode](ADR-0068-Public-Demo-Mode)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
   - [Shared libraries](Dev-Libraries)
+  - [Adding an error lexicon for a vendor](Dev-Error-Lexicon)
   - [Design: identity and authorization](Dev-Design-Identity-Authz)
   - [Design: fleet, telemetry, realtime](Dev-Design-Fleet-Telemetry-Realtime)
   - [Design: web app](Dev-Design-Web-App)

@@ -15,11 +15,11 @@ Every MowDeck service publishes an HTTP API under `/api/v1/<service>` on the sam
 | [planner](Reference-Planner) | `/api/v1/planner` | 8 | Mowing patterns, spot paths and plans. |
 | [realtime](Reference-Realtime) | `/api/v1/realtime` | 0 | The WebSocket for live state and command results (protocol in the guide). |
 | [scheduler](Reference-Scheduler) | `/api/v1/scheduler` | 14 | Schedules, their runs, rain pause and the weather. |
-| [telemetry](Reference-Telemetry) | `/api/v1/telemetry` | 34 | Current state, history, positions, maps, health and reports. |
+| [telemetry](Reference-Telemetry) | `/api/v1/telemetry` | 38 | Current state, history, positions, maps, health and reports. |
 | [vision](Reference-Vision) | `/api/v1/vision` | 16 | AI assisted recovery: proposals, approvals and the provider settings. |
 
 The raw OpenAPI 3.1 documents are in [`apps/web/openapi`](https://github.com/lukislp/mowdeck/blob/main/apps/web/openapi): load them into Swagger UI, Redoc, Scalar, Insomnia, Bruno or a client generator of your choice.
 
 ---
 
-Mirrored from `docs/reference/api/index.md` at commit 537bc4895c4cd44f27af1f7fb48fbd77ec194dae. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/index.md` at commit bca81b167d181211d6d6ae93a04ef3da6de7461c. Edit the file in the repository, not this wiki page.

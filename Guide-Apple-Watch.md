@@ -47,4 +47,4 @@ Long-press the watch face, **Edit**, pick a slot, and choose **MowDeck**. The co
 
 ---
 
-Mirrored from `docs/guides/apple-watch.md` at commit 537bc4895c4cd44f27af1f7fb48fbd77ec194dae. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/apple-watch.md` at commit bca81b167d181211d6d6ae93a04ef3da6de7461c. Edit the file in the repository, not this wiki page.
