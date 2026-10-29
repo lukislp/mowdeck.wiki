@@ -69,9 +69,10 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0063](ADR-0063-Matter-Server) | Matter server: mowers in Apple Home and Google Home | Accepted |
 | [0064](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs) | Personal access tokens and the public API documentation | Accepted |
 | [0065](ADR-0065-Security-Center-And-New-Login-Alerts) | Security center and new-login alerts | Accepted |
+| [0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors) | Cloud provider plugins and adapters for more vendors | Proposed |
 | [0067](ADR-0067-Error-Code-Lexicon) | Error code lexicon, provider independent | Accepted |
 | [0068](ADR-0068-Public-Demo-Mode) | Public demo mode | Proposed |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 1a1b94279c9cf2f567cd26e3df13323cbd900232. Edit the file in the repository, not this wiki page.

@@ -9,7 +9,7 @@ Every MowDeck service publishes an HTTP API under `/api/v1/<service>` on the sam
 | [billing](Reference-Billing) | `/api/v1/billing` | 6 | Plans, checkout and the Stripe webhook (only with billing enabled). |
 | [device-gateway](Reference-Device-Gateway) | `/api/v1/device-gateway` | 1 | Mower links of the installation (operator view). |
 | [entitlements](Reference-Entitlements) | `/api/v1/entitlements` | 8 | What the account's plan allows; usage and limits. |
-| [fleet](Reference-Fleet) | `/api/v1/fleet` | 54 | Mowers, sites, groups, linked cloud accounts, base stations and commands. |
+| [fleet](Reference-Fleet) | `/api/v1/fleet` | 55 | Mowers, sites, groups, linked cloud accounts, base stations and commands. |
 | [identity](Reference-Identity) | `/api/v1/identity` | 75 | Accounts, users, roles, sessions, API tokens and personal access tokens. |
 | [notifications](Reference-Notifications) | `/api/v1/notifications` | 22 | Inbox, rules, channels and push devices. |
 | [planner](Reference-Planner) | `/api/v1/planner` | 8 | Mowing patterns, spot paths and plans. |
@@ -22,4 +22,4 @@ The raw OpenAPI 3.1 documents are in [`apps/web/openapi`](https://github.com/luk
 
 ---
 
-Mirrored from `docs/reference/api/index.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/index.md` at commit 1a1b94279c9cf2f567cd26e3df13323cbd900232. Edit the file in the repository, not this wiki page.

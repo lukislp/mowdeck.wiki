@@ -213,7 +213,7 @@ A mowable area (a "zone" in the Mammotion app).
 | Field | Type | Required | Notes |
 | --- | --- | --- | --- |
 | `boundary` | array of array of any | yes | min items 3 |
-| `id` | string | yes | Stable id; for Mammotion the zone hash.; min length 1; max length 128 |
+| `id` | string | yes | Stable id, e.g. the vendor's zone hash.; min length 1; max length 128 |
 | `name` | string or null | no |  |
 
 ### MapPath
@@ -248,7 +248,7 @@ The map of one mower: areas, no-go zones, obstacles, paths and the dock.
 | `obstacles` | array of [MapZone](#mapzone) | no |  |
 | `paths` | array of [MapPath](#mappath) | no |  |
 | `reference` | [GeoReference](#georeference) | yes |  |
-| `revision` | string or null | no | Map version; for Mammotion the map hash. |
+| `revision` | string or null | no | Map version, e.g. the vendor's map hash. |
 
 ### MowerSpecIn
 
@@ -479,4 +479,4 @@ Type: `"in_place"` \| `"arc"` \| `"multi_point"`
 
 ---
 
-Mirrored from `docs/reference/api/planner.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/planner.md` at commit 1a1b94279c9cf2f567cd26e3df13323cbd900232. Edit the file in the repository, not this wiki page.
