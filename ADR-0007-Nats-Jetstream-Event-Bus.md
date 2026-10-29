@@ -21,4 +21,4 @@ Use NATS with JetStream. Subjects: `command.mower.<id>`, `telemetry.mower.<id>` 
 
 ---
 
-Mirrored from `docs/adr/0007-nats-jetstream-event-bus.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0007-nats-jetstream-event-bus.md` at commit 537bc4895c4cd44f27af1f7fb48fbd77ec194dae. Edit the file in the repository, not this wiki page.

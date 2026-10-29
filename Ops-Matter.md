@@ -100,4 +100,4 @@ Installations that already run Home Assistant with the MowDeck integration can e
 
 ---
 
-Mirrored from `docs/ops/matter.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/matter.md` at commit 537bc4895c4cd44f27af1f7fb48fbd77ec194dae. Edit the file in the repository, not this wiki page.

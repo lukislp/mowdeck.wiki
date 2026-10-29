@@ -83,6 +83,7 @@
   - [ADR 0063: Matter server (mowers in Apple Home and Google Home)](ADR-0063-Matter-Server)
   - [ADR 0064: Personal access tokens and the public API documentation](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs)
   - [ADR 0065: Security center and new-login alerts](ADR-0065-Security-Center-And-New-Login-Alerts)
+  - [ADR 0068: Public demo mode](ADR-0068-Public-Demo-Mode)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -110,6 +111,7 @@
   - [Theft tracking mode](Ops-Theft-Tracking)
   - [Matter server](Ops-Matter)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
+  - [Public demo](Ops-Demo)
 - **Spikes**
   - [Spikes](Spikes)
   - [Spike 0001: BLE bridge and PyMammotion](Spike-0001-Ble-Bridge-And-Pymammotion)
