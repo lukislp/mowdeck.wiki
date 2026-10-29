@@ -423,7 +423,7 @@ The stored activity (tokens are not echoed).
 
 What a notification is about.
 
-Type: `"mowing_finished"` \| `"mower_stuck"` \| `"battery_low"` \| `"mower_offline"` \| `"mower_online"` \| `"job_started"` \| `"mower_lifted"` \| `"mower_left_dock_unexpectedly"` \| `"geofence_exit"` \| `"blade_maintenance"` \| `"vision_proposal"` \| `"vision_auto_proposal"` \| `"firmware_update_available"` \| `"firmware_update_finished"` \| `"firmware_update_failed"` \| `"tracking_started"` \| `"tracking_moved"` \| `"tracking_stale"` \| `"tracking_ended"` \| `"test"`
+Type: `"mowing_finished"` \| `"mower_stuck"` \| `"battery_low"` \| `"mower_offline"` \| `"mower_online"` \| `"job_started"` \| `"mower_lifted"` \| `"mower_left_dock_unexpectedly"` \| `"geofence_exit"` \| `"blade_maintenance"` \| `"vision_proposal"` \| `"vision_auto_proposal"` \| `"firmware_update_available"` \| `"firmware_update_finished"` \| `"firmware_update_failed"` \| `"tracking_started"` \| `"tracking_moved"` \| `"tracking_stale"` \| `"tracking_ended"` \| `"security_new_login"` \| `"test"`
 
 ### NotificationSeverity
 
@@ -561,4 +561,4 @@ The `applicationServerKey` for `pushManager.subscribe`.
 
 ---
 
-Mirrored from `docs/reference/api/notifications.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/notifications.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.

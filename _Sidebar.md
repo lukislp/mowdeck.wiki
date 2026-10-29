@@ -82,6 +82,7 @@
   - [ADR 0062: Setup tour for new users](ADR-0062-Setup-Tour)
   - [ADR 0063: Matter server (mowers in Apple Home and Google Home)](ADR-0063-Matter-Server)
   - [ADR 0064: Personal access tokens and the public API documentation](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs)
+  - [ADR 0065: Security center and new-login alerts](ADR-0065-Security-Center-And-New-Login-Alerts)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -120,6 +121,7 @@
   - [Aerial photo under the map](Guide-Aerial-Photo)
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
+  - [Your security page](Guide-Security)
   - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
   - [Apple Watch](Guide-Apple-Watch)
   - [The setup tour](Guide-Setup-Tour)

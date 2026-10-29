@@ -6,6 +6,7 @@
 - [Signing in with GitHub](Guide-Github-Login): link your GitHub account in the settings and sign in with it; unlink at any time.
 - [Signing in with Apple](Guide-Apple-Login): the same with your Apple ID.
 - [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
+- [Your security page](Guide-Security): signed-in devices, signing one out, alerts about new sign-ins and the security events.
 - [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
@@ -14,4 +15,4 @@
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.

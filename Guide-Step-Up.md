@@ -8,6 +8,7 @@ For actions that are hard to undo or that change who can get in, MowDeck asks yo
 - creating an API token,
 - creating or removing users, changing roles and admin rights, setting a sub-user's password,
 - removing a passkey, unlinking GitHub or Apple, adding a passkey or linking one,
+- signing out another device or all other devices, turning off the alerts about new sign-ins ([Your security page](Guide-Security)),
 - deleting the account.
 
 Your confirmation counts for **5 minutes** (your administrator can change that). Signing in counts as a confirmation too, so right after signing in it does not ask again.
@@ -22,4 +23,4 @@ API tokens, for example the one Home Assistant uses, cannot confirm anything. Th
 
 ---
 
-Mirrored from `docs/guides/step-up.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/step-up.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.

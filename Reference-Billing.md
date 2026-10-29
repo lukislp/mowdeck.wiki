@@ -223,4 +223,4 @@ Answer to the provider: received (and what it did, for the logs of the provider)
 
 ---
 
-Mirrored from `docs/reference/api/billing.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/billing.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.

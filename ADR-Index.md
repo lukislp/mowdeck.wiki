@@ -68,7 +68,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0062](ADR-0062-Setup-Tour) | Setup tour for new users | Accepted |
 | [0063](ADR-0063-Matter-Server) | Matter server: mowers in Apple Home and Google Home | Accepted |
 | [0064](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs) | Personal access tokens and the public API documentation | Accepted |
+| [0065](ADR-0065-Security-Center-And-New-Login-Alerts) | Security center and new-login alerts | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.

@@ -45,4 +45,4 @@ The controller holds its queue only for the checks of `sync_map`; the transfer r
 
 ---
 
-Mirrored from `docs/adr/0048-maintenance-commands.md` at commit f656a253cc0cf2f0e69bf4bbd29ef05a6b512e74. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0048-maintenance-commands.md` at commit 81d429e8e971359e0400808368c2358112616112. Edit the file in the repository, not this wiki page.
