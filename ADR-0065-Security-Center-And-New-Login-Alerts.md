@@ -70,4 +70,4 @@ Migration `0008` adds `known_devices`, `users.password_changed_at`, `users.new_l
 
 ---
 
-Mirrored from `docs/adr/0065-security-center-and-new-login-alerts.md` at commit 0445bc6762d63c1f0bd7e978174ed00037baf794. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0065-security-center-and-new-login-alerts.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.

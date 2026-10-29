@@ -7,6 +7,7 @@
 - [Signing in with Apple](Guide-Apple-Login): the same with your Apple ID.
 - [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
 - [Your security page](Guide-Security): signed-in devices, signing one out, alerts about new sign-ins and the security events.
+- [Error codes in plain words](Guide-Error-Codes): what an error code means, where MowDeck explains it, and the searchable list of your mower's codes in its settings.
 - [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
@@ -15,4 +16,4 @@
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 0445bc6762d63c1f0bd7e978174ed00037baf794. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.

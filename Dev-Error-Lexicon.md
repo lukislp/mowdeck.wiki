@@ -121,7 +121,7 @@ from mowdeck_control_acme.lexicon import acme_lexicon
 category = acme_lexicon().category_of(raw_code)  # None for a code the lexicon does not know
 ```
 
-`MowerState.raw["lifted"] = True` stays the generic lift flag where the vendor reports one directly. With `error_category` set, nobody has to add your codes to `MOWDECK_NOTIFICATIONS_LIFT_ERROR_CODES`.
+`MowerState.raw["lifted"] = True` stays the generic lift flag where the vendor reports one directly. With `error_category` set the theft alarm works for your mower; the core holds no code lists (`MOWDECK_NOTIFICATIONS_LIFT_ERROR_CODES` and `MOWDECK_VISION_AUTO_ERROR_CODES` are empty operator overrides). Set `drive_recoverable` for the recoverable categories, or Vision's automatic analysis never starts for your mower.
 
 ## 4. Test it
 
@@ -156,4 +156,4 @@ The mower page shows the card with severity, category, code, title, cause and st
 
 ---
 
-Mirrored from `docs/dev/error-lexicon.md` at commit 0445bc6762d63c1f0bd7e978174ed00037baf794. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/error-lexicon.md` at commit 7286f275f5353d8aa6206a28f7f94b32484722e7. Edit the file in the repository, not this wiki page.

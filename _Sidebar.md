@@ -122,6 +122,7 @@
   - [ESP32 bridge: purchase and setup](Guide-Esp32-Bridge-Purchase-And-Setup)
   - [Signing in with a passkey](Guide-Passkeys)
   - [Signing in with GitHub](Guide-Github-Login)
+  - [Error codes in plain words](Guide-Error-Codes)
   - [Aerial photo under the map](Guide-Aerial-Photo)
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
