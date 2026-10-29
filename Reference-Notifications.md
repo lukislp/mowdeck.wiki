@@ -561,4 +561,4 @@ The `applicationServerKey` for `pushManager.subscribe`.
 
 ---
 
-Mirrored from `docs/reference/api/notifications.md` at commit bca81b167d181211d6d6ae93a04ef3da6de7461c. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/notifications.md` at commit 0445bc6762d63c1f0bd7e978174ed00037baf794. Edit the file in the repository, not this wiki page.
