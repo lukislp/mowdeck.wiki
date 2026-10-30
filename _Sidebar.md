@@ -105,6 +105,7 @@
   - [Operating MowDeck on Kubernetes (Helm)](Ops-Helm)
   - [Building the Bluetooth bridge (ESPHome on a XIAO ESP32-S3)](Ops-Ble-Bridge-Esphome)
   - [Releases](Ops-Release)
+  - [Vendor library updates](Ops-Vendor-Lib-Updates)
   - [Billing operations](Ops-Billing)
   - [Telemetry: retention and position downsampling](Ops-Telemetry-Retention)
   - [iPhone and Android apps](Ops-Mobile-Apps)
