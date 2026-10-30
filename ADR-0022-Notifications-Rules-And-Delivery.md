@@ -52,4 +52,4 @@ Consequences: a user without any target and without saved preferences still gets
 
 ---
 
-Mirrored from `docs/adr/0022-notifications-rules-and-delivery.md` at commit 92e148f2170c557620edba69704ad69dc99a9cba. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0022-notifications-rules-and-delivery.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.

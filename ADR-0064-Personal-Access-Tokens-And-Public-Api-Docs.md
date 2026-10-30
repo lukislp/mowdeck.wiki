@@ -67,4 +67,4 @@ Considered for the reference: Swagger UI, Redoc or Scalar as a static page, and 
 
 ---
 
-Mirrored from `docs/adr/0064-personal-access-tokens-and-public-api-docs.md` at commit 92e148f2170c557620edba69704ad69dc99a9cba. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0064-personal-access-tokens-and-public-api-docs.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.

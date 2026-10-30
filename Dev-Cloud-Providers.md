@@ -47,7 +47,7 @@ MowDeck is the same for every provider; a mower shows what its adapter declares 
     `tools/repo-checks/tests/test_vendor_isolation.py` then keeps the vendor out of the core. The lexicon guide: [Adding an error lexicon for a vendor](Dev-Error-Lexicon).
 5. **Tests** against recorded or handwritten payloads and a fake SDK client, no network.
 6. **Image** (the one mechanical core step): add the package to `services/device-gateway/pyproject.toml` and to the workspace `pyproject.toml` (dev group, `tool.uv.sources`, mypy files), then `uv lock`.
-7. **Docs**: a package README (what the user provides, capabilities, limits, rate limits, the fake accounts, "untested on real hardware") and a row in the root README.
+7. **Docs**: a package README (what the user provides, capabilities, limits, rate limits, the fake accounts, "untested on real hardware") and a row in the root README. Declare `ProviderSpec.capability_profiles` ([ADR 0071](ADR-0071-Capability-Matrix)): one `CapabilityProfile` per model family, its `capabilities` computed by your own capability code for a representative mower (never written by hand), the `reports` it fills, what `varies` by model, firmware or module, and what is `not_offered` by the mower or the vendor's API (everything else reads "not yet" in MowDeck). Then run `uv run poe capability-matrix` and commit `docs/reference/capabilities.md`; CI fails on a stale page.
 8. **Enable**: off by default until tested on real hardware; operators set `MOWDECK_CLOUD_PROVIDERS_ENABLE=<id>` (Compose: `GATEWAY_CLOUD_PROVIDERS_ENABLE`).
 
 ## Credentials
@@ -79,4 +79,4 @@ A vendor that shares no area geometry declares the starts its mowers offer in `M
 
 ---
 
-Mirrored from `docs/dev/cloud-providers.md` at commit 92e148f2170c557620edba69704ad69dc99a9cba. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/cloud-providers.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.

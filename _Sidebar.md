@@ -86,6 +86,7 @@
   - [ADR 0066: Cloud provider plugins and adapters for more vendors](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors)
   - [ADR 0067: Error code lexicon, provider independent](ADR-0067-Error-Code-Lexicon)
   - [ADR 0068: Public demo mode](ADR-0068-Public-Demo-Mode)
+  - [ADR 0071: Capability matrix generated from the adapters](ADR-0071-Capability-Matrix)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
@@ -136,6 +137,7 @@
   - [Apple Home and Google Home (Matter)](Guide-Matter)
   - [Worx Landroid, Kress and LandXcape mowers](Guide-Worx-Landroid)
   - [Scripting MowDeck](Guide-Scripting)
+- [Capability matrix](Reference-Capabilities)
 - **API reference**
   - [API reference](Reference-Index)
   - [billing API](Reference-Billing)
