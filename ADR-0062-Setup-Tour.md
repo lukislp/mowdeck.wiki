@@ -70,4 +70,4 @@ A fact that cannot be read is unknown: the step stays open, it is never counted 
 
 ---
 
-Mirrored from `docs/adr/0062-setup-tour.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0062-setup-tour.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.

@@ -59,7 +59,7 @@ Husqvarna Automower (and Gardena smart) mowers through the official Automower Co
 | --- | --- |
 | Mowing patterns on map areas | not offered |
 | Job options of a start | not offered |
-| Start plans (starts without map areas) | not yet |
+| Start plans (starts without map areas) | varies: now, zone, schedule |
 | Return to dock and resume the job later | not yet |
 | Blade height | not yet |
 | Path spacing | not offered |
@@ -332,4 +332,4 @@ A provider declares its profiles in `ProviderSpec.capability_profiles` ([Cloud p
 
 ---
 
-Mirrored from `docs/reference/capabilities.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/capabilities.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.

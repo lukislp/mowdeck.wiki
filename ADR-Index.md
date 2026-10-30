@@ -72,8 +72,9 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors) | Cloud provider plugins and adapters for more vendors | Proposed |
 | [0067](ADR-0067-Error-Code-Lexicon) | Error code lexicon, provider independent | Accepted |
 | [0068](ADR-0068-Public-Demo-Mode) | Public demo mode | Proposed |
+| [0069](ADR-0069-Provider-Conformance-Kit-And-Package-Template) | Provider conformance kit and provider package template | Proposed |
 | [0071](ADR-0071-Capability-Matrix) | Capability matrix generated from the adapters | Proposed |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.

@@ -35,4 +35,4 @@ Considered: a rotation index per mower instead of an angle (cannot continue acro
 
 ---
 
-Mirrored from `docs/adr/0061-mowing-angle-rotation.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0061-mowing-angle-rotation.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.

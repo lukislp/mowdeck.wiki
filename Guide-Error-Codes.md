@@ -34,4 +34,4 @@ The list comes from `GET /api/v1/telemetry/mowers/{id}/error-lexicon` (search `q
 
 ---
 
-Mirrored from `docs/guides/error-codes.md` at commit b52cccfea2503c98301131b99958abd10233e00a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/error-codes.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.
