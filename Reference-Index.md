@@ -20,6 +20,8 @@ Every MowDeck service publishes an HTTP API under `/api/v1/<service>` on the sam
 
 The raw OpenAPI 3.1 documents are in [`apps/web/openapi`](https://github.com/lukislp/mowdeck/blob/main/apps/web/openapi): load them into Swagger UI, Redoc, Scalar, Insomnia, Bruno or a client generator of your choice.
 
+**Try it live on the demo:** a public demo installation has an interactive explorer of these documents at `/api-explorer` (after "Try the demo"; simulated mowers, refused actions answer 403 `demo-mode`). See [Scripting MowDeck](Guide-Scripting#try-it-live-on-the-demo) and [ADR 0072](ADR-0072-Api-Explorer-In-The-Web-App).
+
 ---
 
-Mirrored from `docs/reference/api/index.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/index.md` at commit ffa4f4c458393307d969ad1d8044f488556c093e. Edit the file in the repository, not this wiki page.

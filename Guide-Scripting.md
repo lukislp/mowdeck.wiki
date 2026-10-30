@@ -2,6 +2,10 @@
 
 MowDeck has an HTTP API for everything the web app does. With a **personal access token** your own scripts can read the state of your mowers, start, pause and dock them, read their history and follow them live. This guide shows how, with examples in curl, Python ([httpx](https://www.python-httpx.org/)) and JavaScript (`fetch`, Node 18 or newer and browsers). The full list of operations is in the [API reference](Reference-Index); the design is in [ADR 0064](ADR-0064-Personal-Access-Tokens-And-Public-Api-Docs).
 
+## Try it live on the demo
+
+A public demo installation ([ADR 0068](ADR-0068-Public-Demo-Mode)) has an interactive **API explorer**: open the demo, click **Try the demo**, then **Try the API live** in the demo band (or go to `/api-explorer` of the demo, for example `http://localhost:8580/api-explorer` for a demo you run yourself, see [Public demo](Ops-Demo)). It shows every service's operations from the same OpenAPI documents as the [API reference](Reference-Index) and sends "Test Request" calls with your demo session, so you need no token there. The mowers are simulated, actions the demo does not allow answer 403 `demo-mode` (creating tokens among them), and the demo resets every few hours. On your own installation the explorer is off; use the steps below. Design: [ADR 0072](ADR-0072-Api-Explorer-In-The-Web-App).
+
 ## 1. Create a personal access token
 
 In the web app open **Einstellungen → API-Zugang** (Settings → API access):
@@ -400,9 +404,10 @@ Personal tokens are managed with a **user session**, never with a token: `GET`, 
 ## See also
 
 - [API reference](Reference-Index), generated from the OpenAPI documents of this version.
+- The API explorer of a demo installation (`/api-explorer`, [ADR 0072](ADR-0072-Api-Explorer-In-The-Web-App)): the same documents, interactive.
 - [Home Assistant integration](Dev-Home-Assistant): the same API, with an account API token created by an admin.
 - [Confirming critical actions](Guide-Step-Up).
 
 ---
 
-Mirrored from `docs/guides/scripting.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/scripting.md` at commit ffa4f4c458393307d969ad1d8044f488556c093e. Edit the file in the repository, not this wiki page.

@@ -88,6 +88,7 @@
   - [ADR 0068: Public demo mode](ADR-0068-Public-Demo-Mode)
   - [ADR 0069: Provider conformance kit and provider package template](ADR-0069-Provider-Conformance-Kit-And-Package-Template)
   - [ADR 0071: Capability matrix generated from the adapters](ADR-0071-Capability-Matrix)
+  - [ADR 0072: API explorer in the web app, for the public demo](ADR-0072-Api-Explorer-In-The-Web-App)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

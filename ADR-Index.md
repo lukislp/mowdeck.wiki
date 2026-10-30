@@ -74,7 +74,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0068](ADR-0068-Public-Demo-Mode) | Public demo mode | Proposed |
 | [0069](ADR-0069-Provider-Conformance-Kit-And-Package-Template) | Provider conformance kit and provider package template | Proposed |
 | [0071](ADR-0071-Capability-Matrix) | Capability matrix generated from the adapters | Proposed |
+| [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 683c261f90747f69f801a3c20ec66917b906697e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit ffa4f4c458393307d969ad1d8044f488556c093e. Edit the file in the repository, not this wiki page.
