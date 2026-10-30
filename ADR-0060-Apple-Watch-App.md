@@ -83,4 +83,4 @@ Options considered and rejected:
 
 ---
 
-Mirrored from `docs/adr/0060-apple-watch-app.md` at commit 14af01c2a57ec5adc34136f7375ca93f2a5b7226. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0060-apple-watch-app.md` at commit 92e148f2170c557620edba69704ad69dc99a9cba. Edit the file in the repository, not this wiki page.

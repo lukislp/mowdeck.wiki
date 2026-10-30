@@ -48,8 +48,10 @@ To update the toolchain: edit `.clusterfuzzlite/requirements.in` and compile it 
 
 ```bash
 uv pip compile .clusterfuzzlite/requirements.in --generate-hashes --python-version 3.13 \
-  --python-platform x86_64-manylinux_2_28 --no-header -o .clusterfuzzlite/requirements.txt
+  --python-platform x86_64-manylinux_2_28 -o .clusterfuzzlite/requirements.txt
 ```
+
+Keep the header uv writes: Dependabot reads it and then updates the file with `uv pip compile` too. Without it Dependabot falls back to pip-compile, which leaves out `setuptools` (an "unsafe" package to pip-compile, but needed by PyInstaller), and the `--require-hashes` install in the image fails.
 
 The builder image digest is bumped deliberately, like the other images; the uv image is the `UV_IMAGE` of `infra/compose/.env.example` (the repo check keeps them equal).
 
@@ -106,4 +108,4 @@ fast-check prints the seed and the shrunk counterexample of a failure; `fc.asser
 
 ---
 
-Mirrored from `docs/dev/fuzzing.md` at commit 14af01c2a57ec5adc34136f7375ca93f2a5b7226. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/fuzzing.md` at commit 92e148f2170c557620edba69704ad69dc99a9cba. Edit the file in the repository, not this wiki page.
