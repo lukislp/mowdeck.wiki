@@ -14,7 +14,7 @@ Run a demo only as its **own stack**: its own host or VM if possible, its own Co
 
 - The interactive API explorer at `/api-explorer` ([ADR 0072](ADR-0072-Api-Explorer-In-The-Web-App)), linked from the band ("Try the API live") and the sign-in page: every service's OpenAPI document in Scalar (self-hosted, nothing from a CDN), "Test Request" with the visitor's demo session. `docker-compose.demo.yml` turns it on (`MOWDECK_WEB_API_EXPLORER=true`); the API docs point visitors to `/api-explorer` of the demo, so once the demo has its public address, link that address in the README and the portfolio.
 
-All visitors share the one demo account: they see each other's commands live.
+All visitors share the one demo account: they see each other's commands live. Not each other's sign-ins, though: the security center's session list, its security events and its session count only show the visitor's own login session, so nobody sees another visitor's browser, network or times.
 
 ## What the demo refuses
 
@@ -114,4 +114,4 @@ The Playwright specs of the demo run against a test stack with the demo override
 
 ---
 
-Mirrored from `docs/ops/demo.md` at commit 0e88d466ecb9fb0d526fc18d42f47e2cece5eb05. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/demo.md` at commit 5bf8d41233e69cac299277ef9499775efecc8430. Edit the file in the repository, not this wiki page.
