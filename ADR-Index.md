@@ -73,9 +73,10 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0067](ADR-0067-Error-Code-Lexicon) | Error code lexicon, provider independent | Accepted |
 | [0068](ADR-0068-Public-Demo-Mode) | Public demo mode | Proposed |
 | [0069](ADR-0069-Provider-Conformance-Kit-And-Package-Template) | Provider conformance kit and provider package template | Proposed |
+| [0070](ADR-0070-Virtual-Zones) | Virtual zones for mowers without a vendor map | Accepted |
 | [0071](ADR-0071-Capability-Matrix) | Capability matrix generated from the adapters | Proposed |
 | [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit ffa4f4c458393307d969ad1d8044f488556c093e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 0e88d466ecb9fb0d526fc18d42f47e2cece5eb05. Edit the file in the repository, not this wiki page.
