@@ -13,7 +13,8 @@
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
 - [Apple Home and Google Home (Matter)](Guide-Matter): pair each mower with the Home app, start, pause and send it home from there.
 - [Scripting MowDeck](Guide-Scripting): personal access tokens, the API with examples in curl, Python and JavaScript, and the [API reference](Reference-Index).
+- [Worx Landroid, Kress and LandXcape mowers](Guide-Worx-Landroid): switch the untested provider on, link the app account, what works and the risks of the unofficial API.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 39f6a7b11a834ca2c25cb9bc29734489243fce8d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit fa330a74392821a6307b9a4801a3eceacc166baa. Edit the file in the repository, not this wiki page.

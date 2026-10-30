@@ -106,6 +106,7 @@ Only the Device-Gateway talks to mowers. App, Home Assistant and bridges are equ
 | `mowdeck-control` | mower control without the platform (scripts, other projects): `MowerConnection`, safety controller, simulated mower | available (0.1.0) |
 | `mowdeck-control-mammotion` (GPL-3.0, [ADR 0011](ADR-0011-Gpl-Package-For-Pymammotion-Adapter)) | the real Mammotion adapter on PyMammotion: `cloud` and `ble_bridge` connections ([ADR 0019](ADR-0019-Mammotion-Adapter-Transports)) | available (0.1.0), hardware run pending |
 | `mowdeck-control-husqvarna` | the Husqvarna Automower cloud provider on aioautomower (Automower Connect API, [ADR 0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors)) | available (0.1.0), untested on real hardware, off by default |
+| `mowdeck-control-worx` (GPL-3.0) | the Worx Landroid, Kress and LandXcape cloud provider on pyworxcloud (unofficial API, MQTT push, [ADR 0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors)) | available (0.1.0), untested on real hardware, off by default |
 | `mowdeck-contracts` | all API and event formats | available (0.1.0) |
 | `mowdeck-auth` | verify access tokens against Identity's cached JWKS (EdDSA), the kit's principal resolver, token issuing and test helpers ([ADR 0015](ADR-0015-Tokens-Sessions-And-Key-Rotation)) | available (0.1.0) |
 | `mowdeck-authz` | thin OpenFGA client: one question, fail closed, decision cache, tuple writer, in-memory fake on the real model, FastAPI dependencies ([ADR 0014](ADR-0014-Authorization-Model-And-Tuple-Ownership)) | available (0.1.0) |
@@ -151,4 +152,4 @@ Each service describes itself (rights it defines, plan features, events, UI area
 
 ---
 
-Mirrored from `docs/architecture/05-building-blocks.md` at commit 39f6a7b11a834ca2c25cb9bc29734489243fce8d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/05-building-blocks.md` at commit fa330a74392821a6307b9a4801a3eceacc166baa. Edit the file in the repository, not this wiki page.

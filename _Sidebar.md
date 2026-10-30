@@ -133,6 +133,7 @@
   - [Apple Watch](Guide-Apple-Watch)
   - [The setup tour](Guide-Setup-Tour)
   - [Apple Home and Google Home (Matter)](Guide-Matter)
+  - [Worx Landroid, Kress and LandXcape mowers](Guide-Worx-Landroid)
   - [Scripting MowDeck](Guide-Scripting)
 - **API reference**
   - [API reference](Reference-Index)
