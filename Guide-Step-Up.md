@@ -23,4 +23,4 @@ API tokens, for example the one Home Assistant uses, cannot confirm anything. Th
 
 ---
 
-Mirrored from `docs/guides/step-up.md` at commit 20efce891a6b21e5a427244130b6c0ff457f47e9. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/step-up.md` at commit 39f6a7b11a834ca2c25cb9bc29734489243fce8d. Edit the file in the repository, not this wiki page.
