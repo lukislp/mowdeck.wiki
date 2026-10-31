@@ -67,4 +67,4 @@ The capture worker (`vision-capture`) is removed in the first release after v0.2
 
 ---
 
-Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit ba48b2a269d43d4a393e2a0262758d8c20880aeb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0035-server-side-camera-frames-and-automatic-analysis.md` at commit 0b51164ccae892daef8e7473da86ee072409d2f4. Edit the file in the repository, not this wiki page.

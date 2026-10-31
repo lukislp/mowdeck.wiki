@@ -60,4 +60,4 @@ The full design, including the model and its tests, is in [Design: identity and 
 
 ---
 
-Mirrored from `docs/adr/0014-authorization-model-and-tuple-ownership.md` at commit ba48b2a269d43d4a393e2a0262758d8c20880aeb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0014-authorization-model-and-tuple-ownership.md` at commit 0b51164ccae892daef8e7473da86ee072409d2f4. Edit the file in the repository, not this wiki page.

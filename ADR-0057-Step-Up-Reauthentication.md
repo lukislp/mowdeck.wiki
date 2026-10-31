@@ -62,4 +62,4 @@ Wanted: a **fresh-authentication requirement** ("step-up") for the critical acti
 
 ---
 
-Mirrored from `docs/adr/0057-step-up-reauthentication.md` at commit ba48b2a269d43d4a393e2a0262758d8c20880aeb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0057-step-up-reauthentication.md` at commit 0b51164ccae892daef8e7473da86ee072409d2f4. Edit the file in the repository, not this wiki page.
