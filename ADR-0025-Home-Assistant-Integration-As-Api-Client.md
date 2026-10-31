@@ -41,4 +41,4 @@ Considered and rejected: depending on `mowdeck-contracts` (HACS would have to in
 
 ---
 
-Mirrored from `docs/adr/0025-home-assistant-integration-as-api-client.md` at commit 0031f1857a87c89bad7356661ca60578f18fedaf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0025-home-assistant-integration-as-api-client.md` at commit 2957c990a104fb0d6b36da97804512329dab720b. Edit the file in the repository, not this wiki page.

@@ -50,4 +50,4 @@ The forces:
 
 ---
 
-Mirrored from `docs/adr/0037-camera-panorama-calibration.md` at commit 0031f1857a87c89bad7356661ca60578f18fedaf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0037-camera-panorama-calibration.md` at commit 2957c990a104fb0d6b36da97804512329dab720b. Edit the file in the repository, not this wiki page.
