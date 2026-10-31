@@ -60,4 +60,4 @@ The rain rule, the forecast providers (Open-Meteo is asked in GMT with Unix time
 
 ---
 
-Mirrored from `docs/adr/0024-scheduler-recurrence-rain-pause-and-command-issuing.md` at commit 2957c990a104fb0d6b36da97804512329dab720b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0024-scheduler-recurrence-rain-pause-and-command-issuing.md` at commit 060894198a65d6f45388ca6d8792336be0ce6633. Edit the file in the repository, not this wiki page.
