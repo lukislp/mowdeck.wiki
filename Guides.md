@@ -17,4 +17,4 @@
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 060894198a65d6f45388ca6d8792336be0ce6633. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 77abd6c902863224a22ee4a6947315ba0b1ca8c9. Edit the file in the repository, not this wiki page.
