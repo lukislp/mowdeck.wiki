@@ -122,4 +122,4 @@ See the user guide [Signing in with Apple](Guide-Apple-Login).
 
 ---
 
-Mirrored from `docs/ops/apple-login.md` at commit 03da81704da1fa0c339e4411d3da225c77e3dd04. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/apple-login.md` at commit f9b3d06d45d8b6f9e9c24d2945abccd1c1eafcf3. Edit the file in the repository, not this wiki page.

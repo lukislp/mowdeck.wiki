@@ -91,6 +91,7 @@
   - [ADR 0071: Capability matrix generated from the adapters](ADR-0071-Capability-Matrix)
   - [ADR 0072: API explorer in the web app, for the public demo](ADR-0072-Api-Explorer-In-The-Web-App)
   - [ADR 0073: Guided tour with coach marks](ADR-0073-Guided-Tour)
+  - [ADR 0074: NATS authentication and per-service subject permissions](ADR-0074-Nats-Authentication-And-Subject-Permissions)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

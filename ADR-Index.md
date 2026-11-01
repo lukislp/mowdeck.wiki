@@ -77,7 +77,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0071](ADR-0071-Capability-Matrix) | Capability matrix generated from the adapters | Proposed |
 | [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
 | [0073](ADR-0073-Guided-Tour) | Guided tour with coach marks | Accepted |
+| [0074](ADR-0074-Nats-Authentication-And-Subject-Permissions) | NATS authentication and per-service subject permissions | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 03da81704da1fa0c339e4411d3da225c77e3dd04. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit f9b3d06d45d8b6f9e9c24d2945abccd1c1eafcf3. Edit the file in the repository, not this wiki page.

@@ -101,7 +101,7 @@ The labels in the web app are a courtesy; the enforcement is in the services.
 A network audit of a local demo found three gaps; the decision above is unchanged, the stack is tightened:
 
 - **IPv6 per /64.** Per-address limits keyed the full IPv6 address, so one connection (a /64) had unlimited buckets. Every Traefik rate limit (Compose and Helm) now sets `sourceCriterion.ipStrategy.ipv6Subnet=64`, and the in-process limiters (Identity's login throttle, Telemetry's public tracking limits) key `mowdeck_service_kit.client_address.limiter_key`: IPv4 unchanged, IPv6 its /64. The client address itself stays whole for audit logs and the security center. Telemetry's limiter no longer clears every counter when it holds 10,000 addresses; it forgets the least recently active ones.
-- **Host ports.** The demo published NATS (client and monitor), Postgres and OpenFGA on host loopback and an HTTPS port no router used. `docker-compose.demo.yml` now drops them (`ports: !reset []`, Traefik `ports: !override`); the regular stack is unchanged. NATS has no authentication in any stack; authenticating the services to NATS (one credential per service) is a follow-up with its own ADR.
+- **Host ports.** The demo published NATS (client and monitor), Postgres and OpenFGA on host loopback and an HTTPS port no router used. `docker-compose.demo.yml` now drops them (`ports: !reset []`, Traefik `ports: !override`); the regular stack is unchanged. NATS had no authentication in any stack; authenticating the services to NATS (one credential per service) was a follow-up with its own ADR, done in [ADR 0074](ADR-0074-Nats-Authentication-And-Subject-Permissions) (2026-11-01): every service has its own user with least-privilege subject permissions, in the demo too.
 - **Override allow-list.** `demo/reset.sh` compared a deny-list of lines, which a new router, Traefik API flags, `MOWDECK_CLIENT_IP_DEPTH`, ports or an image swap got around. It now diffs `docker compose config --format json` with and without `demo/demo.override.yml` (`demo/override_guard.py`, needs `python3`) and accepts only networks of existing services, new external networks, resource limits and logging.
 
 ## Amendment (2026-10-31): guarantees for the shared demo user
@@ -132,4 +132,4 @@ A re-audit tightened three points (every installation unless noted):
 
 ---
 
-Mirrored from `docs/adr/0068-public-demo-mode.md` at commit 03da81704da1fa0c339e4411d3da225c77e3dd04. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0068-public-demo-mode.md` at commit f9b3d06d45d8b6f9e9c24d2945abccd1c1eafcf3. Edit the file in the repository, not this wiki page.
