@@ -69,4 +69,4 @@ In the demo the banner links it ("API live testen" / "Try the API live"), the si
 
 ---
 
-Mirrored from `docs/adr/0072-api-explorer-in-the-web-app.md` at commit e96fff56729b4dafcf3c48330ccbda495f620251. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0072-api-explorer-in-the-web-app.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
