@@ -43,4 +43,4 @@ Existing pieces: the Device-Gateway answers `gateway.mower.<id>.photo` ([ADR 003
 
 ---
 
-Mirrored from `docs/adr/0056-camera-photo-in-push-notifications.md` at commit f9b3d06d45d8b6f9e9c24d2945abccd1c1eafcf3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0056-camera-photo-in-push-notifications.md` at commit e96fff56729b4dafcf3c48330ccbda495f620251. Edit the file in the repository, not this wiki page.

@@ -124,6 +124,7 @@
   - [Matter server](Ops-Matter)
   - [Source code offer (AGPL-3.0 section 13)](Ops-Source-Code)
   - [Public demo](Ops-Demo)
+  - [Load testing](Ops-Load-Testing)
 - **Spikes**
   - [Spikes](Spikes)
   - [Spike 0001: BLE bridge and PyMammotion](Spike-0001-Ble-Bridge-And-Pymammotion)

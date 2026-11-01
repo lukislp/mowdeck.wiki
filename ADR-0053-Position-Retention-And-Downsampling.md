@@ -55,4 +55,4 @@ Everything else is deleted. The same rules exist twice, as a pure function (`tel
 
 ---
 
-Mirrored from `docs/adr/0053-position-retention-and-downsampling.md` at commit f9b3d06d45d8b6f9e9c24d2945abccd1c1eafcf3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0053-position-retention-and-downsampling.md` at commit e96fff56729b4dafcf3c48330ccbda495f620251. Edit the file in the repository, not this wiki page.
