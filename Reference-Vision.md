@@ -613,4 +613,4 @@ Type: `"manual"` \| `"error"`
 
 ---
 
-Mirrored from `docs/reference/api/vision.md` at commit 0b51164ccae892daef8e7473da86ee072409d2f4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/vision.md` at commit 03da81704da1fa0c339e4411d3da225c77e3dd04. Edit the file in the repository, not this wiki page.

@@ -76,7 +76,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0070](ADR-0070-Virtual-Zones) | Virtual zones for mowers without a vendor map | Accepted |
 | [0071](ADR-0071-Capability-Matrix) | Capability matrix generated from the adapters | Proposed |
 | [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
+| [0073](ADR-0073-Guided-Tour) | Guided tour with coach marks | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 0b51164ccae892daef8e7473da86ee072409d2f4. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 03da81704da1fa0c339e4411d3da225c77e3dd04. Edit the file in the repository, not this wiki page.
