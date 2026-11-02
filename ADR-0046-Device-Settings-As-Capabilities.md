@@ -70,4 +70,4 @@ Owner decision: the Yuka models get every setting PyMammotion 0.10.9 supports fo
 
 ---
 
-Mirrored from `docs/adr/0046-device-settings-as-capabilities.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0046-device-settings-as-capabilities.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.

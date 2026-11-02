@@ -71,4 +71,4 @@ The follow-up above is decided in [ADR 0072](ADR-0072-Api-Explorer-In-The-Web-Ap
 
 ---
 
-Mirrored from `docs/adr/0064-personal-access-tokens-and-public-api-docs.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0064-personal-access-tokens-and-public-api-docs.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.

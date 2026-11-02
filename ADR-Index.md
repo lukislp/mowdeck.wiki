@@ -78,7 +78,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
 | [0073](ADR-0073-Guided-Tour) | Guided tour with coach marks | Accepted |
 | [0074](ADR-0074-Nats-Authentication-And-Subject-Permissions) | NATS authentication and per-service subject permissions | Accepted |
+| [0077](ADR-0077-Liveness-Readiness-And-Routing) | Liveness, readiness and routing | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.

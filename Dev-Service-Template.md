@@ -61,7 +61,7 @@ Ports are `typing.Protocol` classes in `application/ports.py`. Tests replace ada
 ## Conventions baked in
 
 - **Configuration** only from `MOWDECK_*` variables or `MOWDECK_<NAME>_FILE` secret files (`Settings.from_env()`); every field has a docstring, which is the settings reference.
-- **Operations**: `/healthz`, `/readyz`, `/metrics` and `/.well-known/mowdeck-module` from the kit; JSON logs on stdout; graceful shutdown hooks within `MOWDECK_SHUTDOWN_GRACE_SECONDS`.
+- **Operations**: `/healthz`, `/startupz` (the healthcheck of the snippet and the Dockerfile, [ADR 0077](ADR-0077-Liveness-Readiness-And-Routing)), `/readyz`, `/metrics` and `/.well-known/mowdeck-module` from the kit; JSON logs on stdout; graceful shutdown hooks within `MOWDECK_SHUTDOWN_GRACE_SECONDS`.
 - **Image**: built from the repository root with `uv sync --frozen --no-dev --no-editable --package <name>`, so only the service and the workspace libraries it depends on are installed. Runs as user `app` (uid 10001), sets `PYTHONDONTWRITEBYTECODE=1` and writes nothing at runtime: Compose runs it with `read_only: true` and a tmpfs at `/tmp`, Helm with `readOnlyRootFilesystem`. No architecture specific steps, so the same Dockerfile builds amd64 and arm64. The ignore file is `Dockerfile.dockerignore` because the build context is the repository root (BuildKit reads the ignore file next to the Dockerfile).
 - **Migrations** (needs_db) run as a separate step before the service: `python -m <package>.adapters.db.migrate` (Compose: one-shot `<name>-migrate` service, Helm: a Job). The Alembic configuration is built in code, so the image needs no `alembic.ini`. Migrations must stay backward compatible for rolling updates.
 - **Tests** have unique file names (`test_<package>_*.py`) and no `conftest.py` (mypy treats equally named modules of different packages as duplicates); shared helpers go into a uniquely named module next to the tests.
@@ -84,4 +84,4 @@ Change the template and the services generated from it together. `tools/repo-che
 
 ---
 
-Mirrored from `docs/dev/service-template.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/service-template.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.

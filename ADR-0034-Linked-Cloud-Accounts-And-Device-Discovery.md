@@ -49,4 +49,4 @@ Alternatives considered:
 
 ---
 
-Mirrored from `docs/adr/0034-linked-cloud-accounts-and-device-discovery.md` at commit ccac8bf3da8a6f86155c29f6cd1aad963968fb68. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0034-linked-cloud-accounts-and-device-discovery.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.
