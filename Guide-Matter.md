@@ -52,4 +52,4 @@ The code only works for the first pairing. To add the mower to a second app, tur
 
 ---
 
-Mirrored from `docs/guides/matter.md` at commit de8038b46aa78cffee0ece6a9b2522ff4f20e16a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/matter.md` at commit 964d7f763ae5ba6b666910c6d0b47e8c75b074b3. Edit the file in the repository, not this wiki page.
