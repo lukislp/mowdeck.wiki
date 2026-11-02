@@ -146,4 +146,4 @@ Type: `"permission"` \| `"no_areas"` \| `"state"` \| `"not_connected"`
 
 ---
 
-Mirrored from `docs/reference/api/assistant.md` at commit b59889bcfde3a2f6319e6966af3861be378a081f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/assistant.md` at commit fc91850a2b39cb822032acc284bb1e82241af0a8. Edit the file in the repository, not this wiki page.

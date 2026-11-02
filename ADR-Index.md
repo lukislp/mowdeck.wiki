@@ -81,7 +81,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0075](ADR-0075-Chat-Control-Assistant-Add-On) | Chat control as an optional assistant add-on | Accepted |
 | [0076](ADR-0076-Demo-Sandboxes) | Demo sandboxes, one account per visitor | Accepted |
 | [0077](ADR-0077-Liveness-Readiness-And-Routing) | Liveness, readiness and routing | Accepted |
+| [0078](ADR-0078-Batched-State-Ingestion) | Batched state ingestion | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit b59889bcfde3a2f6319e6966af3861be378a081f. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit fc91850a2b39cb822032acc284bb1e82241af0a8. Edit the file in the repository, not this wiki page.

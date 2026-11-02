@@ -95,6 +95,7 @@
   - [ADR 0075: Chat control as an optional assistant add-on](ADR-0075-Chat-Control-Assistant-Add-On)
   - [ADR 0076: Demo sandboxes, one account per visitor](ADR-0076-Demo-Sandboxes)
   - [ADR 0077: Liveness, readiness and routing](ADR-0077-Liveness-Readiness-And-Routing)
+  - [ADR 0078: Batched state ingestion](ADR-0078-Batched-State-Ingestion)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
