@@ -94,6 +94,7 @@ While the window is open, `mower_offline` / `mower_online` are held back for a m
 | vision | `mowdeck/vision:dev`, built from the repository | via Traefik at `/api/v1/vision` |
 | camera-relay (profile `relay`) | `mowdeck/camera-relay:dev`, built from the repository (with ffmpeg) | none (internal: NATS requests `relay.camera.*` and MediaMTX's auth callback; [ADR 0045](ADR-0045-Camera-Relay)) |
 | agora-bridge (profile `agora`, with `relay`) | `mowdeck-local/agora-bridge:local`, built locally from `integrations/agora-bridge` (contains Agora's SDK, never pulled or published) | none (listens on camera-relay's loopback `127.0.0.1:7700`, shares its network namespace; [Agora source](#agora-source-profile-agora)) |
+| assistant (profile `assistant`) | `mowdeck/assistant:dev`, built from the repository | via Traefik at `/api/v1/assistant`; HTTP only, no NATS user and no database (chat control, [operations](Ops-Assistant), [ADR 0075](ADR-0075-Chat-Control-Assistant-Add-On)) |
 | matter-server (profile `matter`) | `mowdeck/matter-server:dev`, built from the repository (Node 24, matter.js) | host network: UDP 5353 (mDNS) and one UDP port per mower from `MATTER_PORT_BASE`; admin API `MATTER_HTTP_PORT` (8790) via Traefik at `/api/v1/matter` ([Matter server](Ops-Matter), [ADR 0063](ADR-0063-Matter-Server)) |
 | mediamtx (profile `relay`) | `bluenviron/mediamtx:1.21.2` (MIT) | via Traefik at `/media/whep/r/` (WHEP only, `/media/whep` stripped); `RELAY_ICE_BIND:RELAY_ICE_PORT` UDP and TCP (ICE media, default 8189) |
 | web | `mowdeck/web:dev`, built from `apps/web/Dockerfile` | via Traefik at `/` (the web app; router priority 1, behind every `/api/v1` route) |
@@ -311,4 +312,4 @@ Users switch on "Automatische KI-Analyse bei Fehlern" on the AI provider page; w
 
 ---
 
-Mirrored from `docs/ops/compose.md` at commit 95d19172b2ebfac2f07102a45b6e1e595d7eec88. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/compose.md` at commit de8038b46aa78cffee0ece6a9b2522ff4f20e16a. Edit the file in the repository, not this wiki page.

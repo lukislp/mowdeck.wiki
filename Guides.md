@@ -12,9 +12,10 @@
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
 - [Apple Watch](Guide-Apple-Watch): the mower's state on the wrist and on the watch face, Start, Pause, Station and the emergency stop.
 - [Apple Home and Google Home (Matter)](Guide-Matter): pair each mower with the Home app, start, pause and send it home from there.
+- [Chat control](Guide-Chat-Control): type what the mower should do, check the work order, confirm it.
 - [Scripting MowDeck](Guide-Scripting): personal access tokens, the API with examples in curl, Python and JavaScript, and the [API reference](Reference-Index).
 - [Worx Landroid, Kress and LandXcape mowers](Guide-Worx-Landroid): switch the untested provider on, link the app account, what works and the risks of the unofficial API.
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 95d19172b2ebfac2f07102a45b6e1e595d7eec88. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit de8038b46aa78cffee0ece6a9b2522ff4f20e16a. Edit the file in the repository, not this wiki page.

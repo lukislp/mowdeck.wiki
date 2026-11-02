@@ -78,9 +78,10 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0072](ADR-0072-Api-Explorer-In-The-Web-App) | API explorer in the web app, for the public demo | Accepted |
 | [0073](ADR-0073-Guided-Tour) | Guided tour with coach marks | Accepted |
 | [0074](ADR-0074-Nats-Authentication-And-Subject-Permissions) | NATS authentication and per-service subject permissions | Accepted |
+| [0075](ADR-0075-Chat-Control-Assistant-Add-On) | Chat control as an optional assistant add-on | Accepted |
 | [0076](ADR-0076-Demo-Sandboxes) | Demo sandboxes, one account per visitor | Accepted |
 | [0077](ADR-0077-Liveness-Readiness-And-Routing) | Liveness, readiness and routing | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 95d19172b2ebfac2f07102a45b6e1e595d7eec88. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit de8038b46aa78cffee0ece6a9b2522ff4f20e16a. Edit the file in the repository, not this wiki page.
