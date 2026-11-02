@@ -92,6 +92,7 @@
   - [ADR 0072: API explorer in the web app, for the public demo](ADR-0072-Api-Explorer-In-The-Web-App)
   - [ADR 0073: Guided tour with coach marks](ADR-0073-Guided-Tour)
   - [ADR 0074: NATS authentication and per-service subject permissions](ADR-0074-Nats-Authentication-And-Subject-Permissions)
+  - [ADR 0076: Demo sandboxes, one account per visitor](ADR-0076-Demo-Sandboxes)
   - [ADR 0077: Liveness, readiness and routing](ADR-0077-Liveness-Readiness-And-Routing)
 - **Development**
   - [Getting started](Dev-Getting-Started)

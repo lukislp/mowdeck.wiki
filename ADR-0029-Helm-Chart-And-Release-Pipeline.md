@@ -53,4 +53,4 @@ Phase 4 brings the cloud operating mode of the project plan ("Betriebsarten"): t
 
 ---
 
-Mirrored from `docs/adr/0029-helm-chart-and-release-pipeline.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0029-helm-chart-and-release-pipeline.md` at commit 95d19172b2ebfac2f07102a45b6e1e595d7eec88. Edit the file in the repository, not this wiki page.

@@ -12,4 +12,4 @@ You do not see the toggle if your server has no photo source configured or the m
 
 ---
 
-Mirrored from `docs/guides/aerial-photo.md` at commit 0149c6b76044166feac06c60e036fc57a529119b. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/aerial-photo.md` at commit 95d19172b2ebfac2f07102a45b6e1e595d7eec88. Edit the file in the repository, not this wiki page.
