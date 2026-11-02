@@ -52,4 +52,4 @@ The owner lifted the deferral: the web app runs on `@sveltejs/kit` 3.0.1 with `@
 
 ---
 
-Mirrored from `docs/adr/0020-web-app-architecture.md` at commit 964d7f763ae5ba6b666910c6d0b47e8c75b074b3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0020-web-app-architecture.md` at commit b59889bcfde3a2f6319e6966af3861be378a081f. Edit the file in the repository, not this wiki page.
