@@ -110,6 +110,7 @@
   - [Home Assistant integration](Dev-Home-Assistant)
   - [Camera source bridge protocol](Dev-Camera-Relay-Bridge-Protocol)
   - [Fuzzing and property-based tests](Dev-Fuzzing)
+  - [CI and pull request scope](Dev-Ci)
   - [GitHub wiki mirror](Dev-Wiki)
 - **Operations**
   - [Operating the Compose stack](Ops-Compose)
