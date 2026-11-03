@@ -79,4 +79,4 @@ curl https://mowdeck.example.org/api/v1/billing/status
 
 ---
 
-Mirrored from `docs/ops/billing.md` at commit 85963aa7891af1809fc26a9941dc7a1f10054a4d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/billing.md` at commit ea8b3955b591ac0393dfcfda93ecacdeb6b8f1c3. Edit the file in the repository, not this wiki page.

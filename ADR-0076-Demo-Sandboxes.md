@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (2026-11-01). Extends [ADR 0068](ADR-0068-Public-Demo-Mode) (public demo mode) and answers its open question "shared or isolated accounts"; changes where [ADR 0073](ADR-0073-Guided-Tour) stores the tour's outcome in the demo.
+Accepted (2026-11-01). Extends [ADR 0068](ADR-0068-Public-Demo-Mode) (public demo mode) and answers its open question "shared or isolated accounts"; changes where [ADR 0073](ADR-0073-Guided-Tour) stores the tour's outcome in the demo. Amended by [ADR 0079](ADR-0079-Fast-Sandbox-Lifecycle) (2026-11-03): the history is copied from a daily template, the pool holds 8, sandboxes made on the spot are made outside the claim lock (at most three at once), and the sweep runs soon after a logout and after the settle time.
 
 ## Context
 
@@ -101,4 +101,4 @@ The cost of a watched sandbox is not the simulator (the Device-Gateway is about 
 
 ---
 
-Mirrored from `docs/adr/0076-demo-sandboxes.md` at commit 85963aa7891af1809fc26a9941dc7a1f10054a4d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0076-demo-sandboxes.md` at commit ea8b3955b591ac0393dfcfda93ecacdeb6b8f1c3. Edit the file in the repository, not this wiki page.

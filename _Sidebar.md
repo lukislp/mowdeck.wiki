@@ -96,6 +96,7 @@
   - [ADR 0076: Demo sandboxes, one account per visitor](ADR-0076-Demo-Sandboxes)
   - [ADR 0077: Liveness, readiness and routing](ADR-0077-Liveness-Readiness-And-Routing)
   - [ADR 0078: Batched state ingestion](ADR-0078-Batched-State-Ingestion)
+  - [ADR 0079: Fast demo sandbox claim and release](ADR-0079-Fast-Sandbox-Lifecycle)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

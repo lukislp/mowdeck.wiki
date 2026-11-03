@@ -82,7 +82,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0076](ADR-0076-Demo-Sandboxes) | Demo sandboxes, one account per visitor | Accepted |
 | [0077](ADR-0077-Liveness-Readiness-And-Routing) | Liveness, readiness and routing | Accepted |
 | [0078](ADR-0078-Batched-State-Ingestion) | Batched state ingestion | Accepted |
+| [0079](ADR-0079-Fast-Sandbox-Lifecycle) | Fast demo sandbox claim and release | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 85963aa7891af1809fc26a9941dc7a1f10054a4d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit ea8b3955b591ac0393dfcfda93ecacdeb6b8f1c3. Edit the file in the repository, not this wiki page.
