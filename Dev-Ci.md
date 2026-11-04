@@ -25,7 +25,7 @@ The authoritative list is `RULES` in `ci_scope.py` (first match wins); `tools/re
 
 **Fail safe.** A path no rule knows runs every job. A failed `changes` job leaves its outputs empty, and since the jobs only skip on an explicit `false`, they all run. When `ci.yml` itself changes, the script compares the two versions job by job (with the YAML anchors resolved, so a changed shared step counts for every job that uses it): a changed job runs, a change outside `jobs` (`on`, `env`, `permissions`, `concurrency`) or of a job it does not know runs everything.
 
-**`ci-config`** runs on every pull request: [actionlint](https://github.com/rhysd/actionlint) (pinned release, checked against its SHA-256; it runs shellcheck on every `run:` block), shellcheck of the CI shell scripts, and, when the python job is skipped, ruff, mypy and the tests of `tools/repo-checks`, which check the workflows, Dependabot, the release configuration and the other repository conventions. When the python job runs, it runs those tests itself.
+**`ci-config`** runs on every pull request: [actionlint](https://github.com/rhysd/actionlint) (pinned release, checked against its SHA-256; it runs shellcheck on every `run:` block), shellcheck of the CI shell scripts, [`reuse lint`](https://reuse.software/) (pinned version; every file names its licence and copyright, in an SPDX header or in `REUSE.toml`, see CONTRIBUTING.md, "Licence headers"), and, when the python job is skipped, ruff, mypy and the tests of `tools/repo-checks`, which check the workflows, Dependabot, the release configuration and the other repository conventions. When the python job runs, it runs those tests itself.
 
 The jobs that start the Compose stack (`camera-relay-media`, `e2e`, `e2e-web`, `e2e-demo`) build the images from the cache the `docker` job fills. They wait for it (and for `python` or `web`) when those run, and also run when those are skipped, for example when only their own definition in `ci.yml` changed.
 
@@ -54,4 +54,4 @@ A pull request that only changes CI configuration releases nothing (details in [
 
 ---
 
-Mirrored from `docs/dev/ci.md` at commit 470ddb38944abe6c2946c2d0503144e2b104c76a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/ci.md` at commit 032fbc950ccc2ded3ab5f369817edaf77b298c9d. Edit the file in the repository, not this wiki page.
