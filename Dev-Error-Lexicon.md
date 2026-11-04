@@ -166,4 +166,4 @@ The mower page shows the card with severity, category, code, title, cause and st
 
 ---
 
-Mirrored from `docs/dev/error-lexicon.md` at commit ea8b3955b591ac0393dfcfda93ecacdeb6b8f1c3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/error-lexicon.md` at commit 8968b0f22a7c63a6801970522a36f9ae738b66ad. Edit the file in the repository, not this wiki page.
