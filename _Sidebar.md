@@ -110,6 +110,7 @@
   - [Web app](Dev-Web-App)
   - [Home Assistant integration](Dev-Home-Assistant)
   - [Camera source bridge protocol](Dev-Camera-Relay-Bridge-Protocol)
+  - [Security assurance case](Dev-Security-Assurance)
   - [Fuzzing and property-based tests](Dev-Fuzzing)
   - [CI and pull request scope](Dev-Ci)
   - [GitHub wiki mirror](Dev-Wiki)

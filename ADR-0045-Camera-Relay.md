@@ -144,4 +144,4 @@ Step 8's fallback is gone: the capture worker of ADR 0035 is removed in the firs
 
 ---
 
-Mirrored from `docs/adr/0045-camera-relay.md` at commit 8968b0f22a7c63a6801970522a36f9ae738b66ad. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0045-camera-relay.md` at commit ccf15147a68f9cbf23b5f3fbed23007131f94ef3. Edit the file in the repository, not this wiki page.

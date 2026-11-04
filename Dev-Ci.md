@@ -9,7 +9,7 @@ The first job, `changes`, lists the files the pull request changes (the diff bet
 | Changed path | Jobs that run (besides `ci-config`) |
 | --- | --- |
 | `.github/**` (workflows, Dependabot, templates), `.releaserc.json`, `socket.yml`, `osv-scanner.toml`, `.pre-commit-config.yaml`, `.clusterfuzzlite/**`, repo-checks tests and CI-only scripts | none; for `ci.yml` the jobs whose definition changed (below) |
-| `docs/**`, `mkdocs.yml`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` | docs |
+| `docs/**`, `mkdocs.yml`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `GOVERNANCE.md`, `ROADMAP.md` | docs |
 | `infra/helm/**` | helm |
 | `tests/load/**` | compose |
 | `apps/mobile/**` | web (+ gradle-wrapper for the Gradle wrapper) |
@@ -50,4 +50,4 @@ A pull request that only changes CI configuration releases nothing (details in [
 
 ---
 
-Mirrored from `docs/dev/ci.md` at commit 8968b0f22a7c63a6801970522a36f9ae738b66ad. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/ci.md` at commit ccf15147a68f9cbf23b5f3fbed23007131f94ef3. Edit the file in the repository, not this wiki page.
