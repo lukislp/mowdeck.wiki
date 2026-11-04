@@ -113,6 +113,7 @@
   - [Security assurance case](Dev-Security-Assurance)
   - [Fuzzing and property-based tests](Dev-Fuzzing)
   - [CI and pull request scope](Dev-Ci)
+  - [Reproducible builds](Dev-Reproducible-Builds)
   - [GitHub wiki mirror](Dev-Wiki)
 - **Operations**
   - [Operating the Compose stack](Ops-Compose)

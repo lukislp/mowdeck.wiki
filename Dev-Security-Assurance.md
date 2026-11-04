@@ -143,4 +143,4 @@ No external security review has taken place so far. The next internal review is 
 
 ---
 
-Mirrored from `docs/dev/security-assurance.md` at commit ccf15147a68f9cbf23b5f3fbed23007131f94ef3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/security-assurance.md` at commit 05e866d6c1e5933a45569176769f20c4e05643a8. Edit the file in the repository, not this wiki page.

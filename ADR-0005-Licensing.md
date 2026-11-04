@@ -22,4 +22,4 @@ License services, apps, tooling and infrastructure under AGPL-3.0. License the r
 
 ---
 
-Mirrored from `docs/adr/0005-licensing.md` at commit ccf15147a68f9cbf23b5f3fbed23007131f94ef3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0005-licensing.md` at commit 05e866d6c1e5933a45569176769f20c4e05643a8. Edit the file in the repository, not this wiki page.

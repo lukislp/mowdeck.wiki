@@ -561,4 +561,4 @@ From the first run; 1, 4 and 7 are done, 2 in part:
 
 ---
 
-Mirrored from `docs/ops/load-testing.md` at commit ccf15147a68f9cbf23b5f3fbed23007131f94ef3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/load-testing.md` at commit 05e866d6c1e5933a45569176769f20c4e05643a8. Edit the file in the repository, not this wiki page.
