@@ -280,4 +280,4 @@ Settings: `MOWDECK_AUTH_JWKS_URL` (Compose: `http://identity:8000/.well-known/jw
 
 ---
 
-Mirrored from `docs/dev/libraries.md` at commit 05e866d6c1e5933a45569176769f20c4e05643a8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/libraries.md` at commit 470ddb38944abe6c2946c2d0503144e2b104c76a. Edit the file in the repository, not this wiki page.
