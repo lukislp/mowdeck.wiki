@@ -118,6 +118,7 @@
 - **Operations**
   - [Operating the Compose stack](Ops-Compose)
   - [Operating MowDeck on Kubernetes (Helm)](Ops-Helm)
+  - [Internal TLS](Ops-Internal-Tls)
   - [Building the Bluetooth bridge (ESPHome on a XIAO ESP32-S3)](Ops-Ble-Bridge-Esphome)
   - [Releases](Ops-Release)
   - [Vendor library updates](Ops-Vendor-Lib-Updates)

@@ -92,7 +92,7 @@ flowchart LR
 | `web` | `/` | - | always |
 | `whoami` | `/api/v1/whoami` | - | whoami |
 
-Infrastructure containers: `mediamtx`, `nats`, `openfga`, `postgres`, `traefik`, `whoami`. One-shot jobs (migrations, bootstrap): `authz-bootstrap`, `billing-migrate`, `entitlements-migrate`, `fleet-migrate`, `identity-migrate`, `nats-streams`, `notifications-migrate`, `openfga-migrate`, `planner-migrate`, `scheduler-migrate`, `telemetry-migrate`, `vision-migrate`.
+Infrastructure containers: `mediamtx`, `nats`, `openfga`, `postgres`, `traefik`, `whoami`. One-shot jobs (migrations, bootstrap): `authz-bootstrap`, `billing-migrate`, `entitlements-migrate`, `fleet-migrate`, `identity-migrate`, `nats-streams`, `notifications-migrate`, `openfga-migrate`, `planner-migrate`, `scheduler-migrate`, `telemetry-migrate`, `tls-init`, `vision-migrate`.
 
 ## Platform dependencies
 
@@ -596,4 +596,4 @@ Services without a database: `agora-bridge`, `assistant`, `camera-relay`, `devic
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit 032fbc950ccc2ded3ab5f369817edaf77b298c9d. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 0577ce1bb94fd7b527ae4a2466ea4f812c5b0405. Edit the file in the repository, not this wiki page.
