@@ -51,6 +51,14 @@ Phase 4 brings the cloud operating mode of the project plan ("Betriebsarten"): t
 
 **Consequences.** The commit type of every merged change decides the release, so `CONTRIBUTING.md` treats it as part of the change. A job that fails after `tag` leaves a release without all assets until its jobs are re-run. Verification is documented in [Releases](Ops-Release#verifying-a-release) and `SECURITY.md`, and OpenSSF Scorecard's Signed-Releases check finds the signature and provenance files on each release.
 
+## Amendment (2026-11-06): the tag and the release come from the lktec-bot App
+
+**Context.** semantic-release needed a write deploy key, an SSH signing key for the tag and a race retry, and its toolchain was pinned in a shared action. The lktec-bot GitHub App has a release module that does the same work through the GitHub API with an installation token narrowed to one repository.
+
+**Decision.** The jobs `version` (dry run) and `tag` (semantic-release, SSH-signed tag) are replaced by the job `release`, which calls the reusable workflow of `lukislp/lktec-bot` (pinned by commit). It reads the Conventional Commits since the last tag with the rules of `.github/lktec-bot.yml` (the rules of the former `.releaserc.json`, translated one to one: breaking changes are a minor release on the 0.x line, `refactor` is a patch, `fix(ci)` releases nothing), creates the tag `v<version>` and the GitHub release with generated notes, and is skipped when its commit is no longer the tip of `main`. The job `guard` keeps the CI-only rule (no release when every changed file is CI configuration), which the module does not have. A small job `version` passes the released version, or the input of a test build, on to the build jobs, which are unchanged. The tag is no longer SSH-signed: it is a lightweight tag created by the App. The images, the chart and the release files keep their Sigstore signatures and build provenance, which are what a user verifies. The secrets `DEPLOY_SIGNING_KEY` and `SEMANTIC_RELEASE_DEPLOY_KEY` are no longer used by the release.
+
+**Consequences.** Releases need the App installed and the secrets `LKTEC_BOT_APP_ID` and `LKTEC_BOT_PRIVATE_KEY`. The module is a second code path with the same decisions as semantic-release; where several rules match one commit the first rule wins, not the highest (the rules of this repository do not overlap).
+
 ---
 
-Mirrored from `docs/adr/0029-helm-chart-and-release-pipeline.md` at commit 1f9120c82452c317743d34b3a352825cc31ed3ce. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0029-helm-chart-and-release-pipeline.md` at commit a89d0b645d910c323ec6264267d259a1d899fdf1. Edit the file in the repository, not this wiki page.

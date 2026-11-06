@@ -8,7 +8,7 @@ The first job, `changes`, lists the files the pull request changes (the diff bet
 
 | Changed path | Jobs that run (besides `ci-config`) |
 | --- | --- |
-| `.github/**` (workflows, Dependabot, templates), `.releaserc.json`, `socket.yml`, `osv-scanner.toml`, `.pre-commit-config.yaml`, `.clusterfuzzlite/**`, repo-checks tests and CI-only scripts | none; for `ci.yml` the jobs whose definition changed (below) |
+| `.github/**` (workflows, Dependabot, templates, the release policy), `socket.yml`, `osv-scanner.toml`, `.pre-commit-config.yaml`, `.clusterfuzzlite/**`, repo-checks tests and CI-only scripts | none; for `ci.yml` the jobs whose definition changed (below) |
 | `docs/**`, `mkdocs.yml`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `GOVERNANCE.md`, `ROADMAP.md` | docs |
 | `infra/helm/**` | helm |
 | `tests/load/**` | compose |
@@ -50,8 +50,8 @@ Other workflows that only matter for some paths keep their own `paths` filter, b
 
 ## Releases from CI-only changes
 
-A pull request that only changes CI configuration releases nothing (details in [Releases](Ops-Release#ci-only-changes)): Dependabot's GitHub Actions and ClusterFuzzLite bumps are `ci:` commits, `fix(ci):` is not a release type in `.releaserc.json`, and the release workflow skips a release whose changes since the last tag are CI configuration only.
+A pull request that only changes CI configuration releases nothing (details in [Releases](Ops-Release#ci-only-changes)): Dependabot's GitHub Actions and ClusterFuzzLite bumps are `ci:` commits, `fix(ci):` is not a release type in `.github/lktec-bot.yml`, and the release workflow skips a release whose changes since the last tag are CI configuration only.
 
 ---
 
-Mirrored from `docs/dev/ci.md` at commit 1f9120c82452c317743d34b3a352825cc31ed3ce. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/ci.md` at commit a89d0b645d910c323ec6264267d259a1d899fdf1. Edit the file in the repository, not this wiki page.

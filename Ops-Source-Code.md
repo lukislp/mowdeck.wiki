@@ -26,7 +26,7 @@ The release workflow passes, for every image:
 
 ```text
 MOWDECK_VERSION=<version>                     # e.g. 0.3.0
-MOWDECK_SOURCE_REF=v<version>                 # the signed tag; a test build without a tag: the commit SHA
+MOWDECK_SOURCE_REF=v<version>                 # the release tag; a test build without a tag: the commit SHA
 MOWDECK_SOURCE_URL=<server_url>/<repository>  # ${{ github.server_url }}/${{ github.repository }}
 ```
 
@@ -50,4 +50,4 @@ Do not remove the link or the header; they are how the installation meets sectio
 
 ---
 
-Mirrored from `docs/ops/source-code.md` at commit 1f9120c82452c317743d34b3a352825cc31ed3ce. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/source-code.md` at commit a89d0b645d910c323ec6264267d259a1d899fdf1. Edit the file in the repository, not this wiki page.

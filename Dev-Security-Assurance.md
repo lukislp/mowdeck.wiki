@@ -42,7 +42,7 @@ What it does **not** claim: protection against an attacker who already controls 
 | TB5 | Service to service | NATS with one user per service and least-privilege subject permissions, generated from one reviewable map ([ADR 0074](ADR-0074-Nats-Authentication-And-Subject-Permissions)). CI fails on any permission violation. Synchronous calls carry the caller's token or a service token. OpenFGA needs its preshared key. |
 | TB6 | MowDeck to mower and vendor cloud | Vendor adapters in their own packages ([ADR 0066](ADR-0066-Cloud-Provider-Plugins-And-More-Vendors)). Every frame from a vendor is parsed into contracts and fuzzed. The Bluetooth bridge is an ESPHome proxy whose API is encrypted with its own key ([ESP32 bridge](Ops-Ble-Bridge-Esphome)). The controller enforces the safety rules for every adapter ([ADR 0012](ADR-0012-Mower-Control-Interface-And-Safety-Rules)). |
 | TB7 | Services to user-chosen URLs | Web Push endpoints only on the allowed push service hosts, ntfy only on configured servers, AI provider URLs without private, loopback or single-label hosts on hosted installations (Vision `public` policy). |
-| TB8 | Source to release | Required checks and signed commits on `main`, CodeQL, dependency review and Socket on every pull request, SHA-pinned actions behind `harden-runner`, keyless-signed images, chart and release files with SLSA provenance, an SSH-signed tag ([releases](Ops-Release)). |
+| TB8 | Source to release | Required checks and signed commits on `main`, CodeQL, dependency review and Socket on every pull request, SHA-pinned actions behind `harden-runner`, keyless-signed images, chart and release files with SLSA provenance, a tag created by the lktec-bot GitHub App through the API ([releases](Ops-Release)). |
 
 ## Threat model (STRIDE)
 
@@ -143,4 +143,4 @@ No external security review has taken place so far. The next internal review is 
 
 ---
 
-Mirrored from `docs/dev/security-assurance.md` at commit 1f9120c82452c317743d34b3a352825cc31ed3ce. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/security-assurance.md` at commit a89d0b645d910c323ec6264267d259a1d899fdf1. Edit the file in the repository, not this wiki page.
