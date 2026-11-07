@@ -83,7 +83,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0077](ADR-0077-Liveness-Readiness-And-Routing) | Liveness, readiness and routing | Accepted |
 | [0078](ADR-0078-Batched-State-Ingestion) | Batched state ingestion | Accepted |
 | [0079](ADR-0079-Fast-Sandbox-Lifecycle) | Fast demo sandbox claim and release | Accepted |
+| [0080](ADR-0080-Codespaces-Dev-Container) | GitHub Codespaces dev container with the full Compose stack | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit e388d4d5a0f885a69856087e01823afd21c5b282. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 9cad8d1ed66947fb51085ac758372b9938c30b2c. Edit the file in the repository, not this wiki page.
