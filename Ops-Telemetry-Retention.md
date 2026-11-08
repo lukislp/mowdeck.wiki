@@ -78,4 +78,4 @@ Rule of thumb: multiply the bytes of query 1 by the ratio `rows_after_approx / r
 
 ---
 
-Mirrored from `docs/ops/telemetry-retention.md` at commit 50952efddb7ab18fe35d787029b15a247150b169. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/telemetry-retention.md` at commit e206b78625e2bd14f37d6f987d1b760b01bbe187. Edit the file in the repository, not this wiki page.

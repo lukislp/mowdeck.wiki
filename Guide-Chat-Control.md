@@ -26,4 +26,4 @@ An installation may run chat control with a built-in phrase parser instead (alwa
 
 ---
 
-Mirrored from `docs/guides/chat-control.md` at commit 50952efddb7ab18fe35d787029b15a247150b169. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/chat-control.md` at commit e206b78625e2bd14f37d6f987d1b760b01bbe187. Edit the file in the repository, not this wiki page.
