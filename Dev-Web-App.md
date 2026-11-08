@@ -196,7 +196,7 @@ In the image, `nginx/40-mowdeck-runtime-config.sh` (an `/docker-entrypoint.d` ho
 
 ## Report a problem
 
-Settings → About has a "Report a problem" button. It opens the repository's bug report form (`.github/ISSUE_TEMPLATE/bug_report.yml`) on GitHub in a new tab, with the fields filled in from the running app: `version` (the build, or "dev build"), `mower` (model and link kind of the first mower, empty without one) and `environment` (app version with its source address, platform web, iOS or Android shell with browser and OS, locale, whether this is the demo, and, for a release build of the official repository, a Codespaces link to the exact version). Only this environment data is sent: no tokens, account names, serial numbers, positions, mower ids or log lines, and the form shows everything before anything is submitted. It is a plain external link, so it works on the demo too. Code: `apps/web/src/lib/support/` (`report-problem.ts` builds the address, a test reads the form's YAML so the field ids cannot drift).
+Settings → About has a "Report a problem" button. It opens the repository's bug report form (`.github/ISSUE_TEMPLATE/bug_report.yml`) on GitHub in a new tab, with the fields filled in from the running app: `version` (the build, or "dev build"), `mower` (model and link kind of the first mower, empty without one) and `environment` (app version with its source address, platform web, iOS or Android shell with browser and OS, locale, whether this is the demo, and, for a release build of the official repository, how to reproduce it in a Codespace: the link of a new Codespace plus `git checkout v<version> && .devcontainer/post-start.sh`, because a Codespace always starts from a branch and GitHub ignores a release tag in the link). Only this environment data is sent: no tokens, account names, serial numbers, positions, mower ids or log lines, and the form shows everything before anything is submitted. It is a plain external link, so it works on the demo too. Code: `apps/web/src/lib/support/` (`report-problem.ts` builds the address, a test reads the form's YAML so the field ids cannot drift).
 
 ## What's new ("Was ist neu")
 
@@ -559,4 +559,4 @@ nginx sends a strict Content Security Policy (`apps/web/nginx/security-headers.c
 
 ---
 
-Mirrored from `docs/dev/web-app.md` at commit 2af5fcd6acec043fcbe8d1102f00c642dabece05. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/web-app.md` at commit a33dd7e105514f9371f3644ce0a8a0104913c9e8. Edit the file in the repository, not this wiki page.

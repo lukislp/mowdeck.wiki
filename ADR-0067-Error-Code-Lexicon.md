@@ -101,4 +101,4 @@ The automatic AI analysis on errors ([ADR 0035](ADR-0035-Server-Side-Camera-Fram
 
 ---
 
-Mirrored from `docs/adr/0067-error-code-lexicon.md` at commit 2af5fcd6acec043fcbe8d1102f00c642dabece05. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0067-error-code-lexicon.md` at commit a33dd7e105514f9371f3644ce0a8a0104913c9e8. Edit the file in the repository, not this wiki page.
