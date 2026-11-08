@@ -410,4 +410,4 @@ Personal tokens are managed with a **user session**, never with a token: `GET`, 
 
 ---
 
-Mirrored from `docs/guides/scripting.md` at commit e7659792f744237b3185ebb196d87c0eca1ca954. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/scripting.md` at commit 2af5fcd6acec043fcbe8d1102f00c642dabece05. Edit the file in the repository, not this wiki page.
