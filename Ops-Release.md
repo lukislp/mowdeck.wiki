@@ -30,7 +30,7 @@ The tag is created with the App's installation token, not with `GITHUB_TOKEN`, s
 
 A change that only touches CI configuration ships nothing to an installation and never releases a version. Two rules make sure of it:
 
-- **Commit types.** Use `ci:` for workflow, Dependabot, release and CI script changes. The policy `.github/lktec-bot.yml` also maps `fix(ci):` to no release (`{type: fix, scope: ci, release: none}`), so a CI fix written as a fix does not cut a patch either. Dependabot's GitHub Actions and ClusterFuzzLite toolchain bumps arrive as `ci: bump ...`; the runtime dependencies (`uv`, `npm`) stay `fix(deps): bump ...` and release a patch as before.
+- **Commit types.** Use `ci:` for workflow, Dependabot, release and CI script changes. The policy `.github/lktec-bot.yml` also maps `fix(ci):` to no release (`{type: fix, scope: ci, release: none}`), so a CI fix written as a fix does not cut a patch either. Dependabot's GitHub Actions, ClusterFuzzLite toolchain and dev container bumps arrive as `ci: bump ...`; the runtime dependencies (`uv`, `npm`) stay `fix(deps): bump ...` and release a patch as before.
 - **Changed files.** Job `guard` checks the files changed since the last tag with `tools/repo-checks/scripts/ci_scope.py release-guard`. When every one of them is CI configuration (`CI_PATTERNS`: `.github/**`, `socket.yml`, `osv-scanner.toml`, `.pre-commit-config.yaml`, `.clusterfuzzlite/**`, the repo-checks tests and the CI-only scripts), it publishes nothing even if a commit says `fix:` or `feat:`. Any error of this check (no tag, git, the script) falls through to the normal release. Those commits are not lost: the next real release lists them.
 
 Pull requests are scoped the same way in CI: a CI-only pull request runs `ci-config` and the jobs whose definition it changes, not the whole pipeline ([CI and pull request scope](Dev-Ci)).
@@ -205,4 +205,4 @@ When a step still fails after its retries:
 
 ---
 
-Mirrored from `docs/ops/release.md` at commit a33dd7e105514f9371f3644ce0a8a0104913c9e8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/release.md` at commit 4f8c08eaa8fb83d24e38b15c86cac162c6e7e52c. Edit the file in the repository, not this wiki page.

@@ -36,4 +36,4 @@ Considered: putting billing into Entitlements (rejected: money and permission ar
 
 ---
 
-Mirrored from `docs/adr/0031-billing-with-stripe-adapter.md` at commit a33dd7e105514f9371f3644ce0a8a0104913c9e8. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0031-billing-with-stripe-adapter.md` at commit 4f8c08eaa8fb83d24e38b15c86cac162c6e7e52c. Edit the file in the repository, not this wiki page.
