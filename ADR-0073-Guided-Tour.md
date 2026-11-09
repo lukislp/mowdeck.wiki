@@ -99,4 +99,4 @@ All texts are Paraglide messages (`tour_*`) in German and English; the i18n chec
 
 ---
 
-Mirrored from `docs/adr/0073-guided-tour.md` at commit 4f8c08eaa8fb83d24e38b15c86cac162c6e7e52c. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0073-guided-tour.md` at commit 06ecfd19ef8af60be6cf99aa33121af07e8a71ac. Edit the file in the repository, not this wiki page.
