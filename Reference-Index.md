@@ -25,4 +25,4 @@ The raw OpenAPI 3.1 documents are in [`apps/web/openapi`](https://github.com/luk
 
 ---
 
-Mirrored from `docs/reference/api/index.md` at commit e9e46cc8b56769d68c4df818c8d54cc8cc5fe8e3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/index.md` at commit 366b0ab8673442f74b4515471c308919eb2369e2. Edit the file in the repository, not this wiki page.

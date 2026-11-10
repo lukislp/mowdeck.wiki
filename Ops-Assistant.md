@@ -55,4 +55,4 @@ A public demo ([ADR 0068](ADR-0068-Public-Demo-Mode)) takes no Compose profiles,
 
 ---
 
-Mirrored from `docs/ops/assistant.md` at commit e9e46cc8b56769d68c4df818c8d54cc8cc5fe8e3. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/assistant.md` at commit 366b0ab8673442f74b4515471c308919eb2369e2. Edit the file in the repository, not this wiki page.
