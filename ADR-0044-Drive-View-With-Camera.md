@@ -46,4 +46,4 @@ To check on hardware: Safari on macOS and iOS and the iOS app with `?camdebug=1`
 
 ---
 
-Mirrored from `docs/adr/0044-drive-view-with-camera.md` at commit 4d9b1bf64a6cb49e2885ea1b3e9d2dcd4cf4a578. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0044-drive-view-with-camera.md` at commit e9e46cc8b56769d68c4df818c8d54cc8cc5fe8e3. Edit the file in the repository, not this wiki page.
