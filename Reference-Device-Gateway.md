@@ -71,4 +71,4 @@ Type: `"idle"` \| `"mowing"` \| `"paused"` \| `"returning"` \| `"docked"` \| `"c
 
 ---
 
-Mirrored from `docs/reference/api/device-gateway.md` at commit 7e8a8734a7896892dc1bf582ae9b6d6715180c4e. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/device-gateway.md` at commit d50dd5b5bbaecfc02da4afb95e76c8e466dc7538. Edit the file in the repository, not this wiki page.
