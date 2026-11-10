@@ -92,4 +92,4 @@ A release that brings this change is a breaking change for operators (`feat!:`);
 
 ---
 
-Mirrored from `docs/adr/0074-nats-authentication-and-subject-permissions.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0074-nats-authentication-and-subject-permissions.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.

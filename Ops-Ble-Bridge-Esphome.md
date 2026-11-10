@@ -205,4 +205,4 @@ A USB Bluetooth dongle works only on a computer within Bluetooth range of the mo
 
 ---
 
-Mirrored from `docs/ops/ble-bridge-esphome.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/ble-bridge-esphome.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.

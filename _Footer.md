@@ -1,1 +1,1 @@
-Mirrored from the `docs/` directory at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the files in the repository, not this wiki.
+Mirrored from the `docs/` directory at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the files in the repository, not this wiki.

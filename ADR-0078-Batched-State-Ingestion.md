@@ -59,4 +59,4 @@ See [Load testing](Ops-Load-Testing), "Ingestion cost" (method: `tools/repo-chec
 
 ---
 
-Mirrored from `docs/adr/0078-batched-state-ingestion.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0078-batched-state-ingestion.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.
