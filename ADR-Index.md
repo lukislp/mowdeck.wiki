@@ -84,7 +84,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0078](ADR-0078-Batched-State-Ingestion) | Batched state ingestion | Accepted |
 | [0079](ADR-0079-Fast-Sandbox-Lifecycle) | Fast demo sandbox claim and release | Accepted |
 | [0080](ADR-0080-Codespaces-Dev-Container) | GitHub Codespaces dev container with the full Compose stack | Accepted |
+| [0081](ADR-0081-Explicit-Consent-Before-Cloud-Ai) | Explicit consent before camera pictures or text go to a cloud AI provider | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 366b0ab8673442f74b4515471c308919eb2369e2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.

@@ -98,6 +98,7 @@
   - [ADR 0078: Batched state ingestion](ADR-0078-Batched-State-Ingestion)
   - [ADR 0079: Fast demo sandbox claim and release](ADR-0079-Fast-Sandbox-Lifecycle)
   - [ADR 0080: GitHub Codespaces dev container with the full Compose stack](ADR-0080-Codespaces-Dev-Container)
+  - [ADR 0081: Explicit consent before camera pictures or text go to a cloud AI provider](ADR-0081-Explicit-Consent-Before-Cloud-Ai)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)

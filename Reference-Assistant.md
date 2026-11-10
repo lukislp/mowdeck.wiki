@@ -25,6 +25,7 @@ Interpret one request for one mower and validate the result against the mower's 
 | Status | Meaning | Body |
 | --- | --- | --- |
 | 200 | Successful Response | `application/json` [ProposalOut](#proposalout) |
+| 403 | `assistant-consent-required`: no consent to a cloud AI. | no body |
 | 404 | The mower does not exist or the caller cannot see it. | no body |
 | 409 | `assistant-provider-missing`: no AI provider configured. | no body |
 | 422 | Empty or too long text, or an unknown time zone. | no body |
@@ -146,4 +147,4 @@ Type: `"permission"` \| `"no_areas"` \| `"state"` \| `"not_connected"`
 
 ---
 
-Mirrored from `docs/reference/api/assistant.md` at commit 366b0ab8673442f74b4515471c308919eb2369e2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/assistant.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.

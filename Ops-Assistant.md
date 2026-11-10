@@ -7,7 +7,7 @@ It is off unless you enable it. Without it nothing changes and no chat box appea
 ## What it needs
 
 - **No secret, no database, no NATS user.** The assistant only calls MowDeck's HTTP API (Identity, Fleet, Telemetry, Vision) with the token of the user who asked.
-- **An AI provider** for the default interpreter `provider`: each user's own provider (Settings, AI provider) or the installation's model (`VISION_DEFAULT_*`, plan feature `ai_recover_hosted`), the same as AI assist ([ADR 0033](ADR-0033-Vision-Assisted-Recovery-With-Approval)). Users without one see a link to the provider settings. Vision limits the requests per user and hour (`VISION_STRUCTURED_PER_HOUR`, default 30) and records them in its cost accounting with kind `structured`.
+- **An AI provider** for the default interpreter `provider`: each user's own provider (Settings, AI provider) or the installation's model (`VISION_DEFAULT_*`, plan feature `ai_recover_hosted`), the same as AI assist ([ADR 0033](ADR-0033-Vision-Assisted-Recovery-With-Approval)). Users without one see a link to the provider settings. With a cloud model the typed text, the mower name and the area names go to that provider, so the user agrees once before the first request ([ADR 0081](ADR-0081-Explicit-Consent-Before-Cloud-Ai)); Vision enforces it and the assistant only passes its refusal on (`403 assistant-consent-required`). Vision limits the requests per user and hour (`VISION_STRUCTURED_PER_HOUR`, default 30) and records them in its cost accounting with kind `structured`.
 - Or the interpreter **`phrases`**: a built-in phrase parser for a few German and English requests, without any AI. Demo mode always uses it.
 
 ## Docker Compose
@@ -55,4 +55,4 @@ A public demo ([ADR 0068](ADR-0068-Public-Demo-Mode)) takes no Compose profiles,
 
 ---
 
-Mirrored from `docs/ops/assistant.md` at commit 366b0ab8673442f74b4515471c308919eb2369e2. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/assistant.md` at commit 4f8a329f7369f5c1ab5ef7cb4956139e329377f2. Edit the file in the repository, not this wiki page.
