@@ -232,7 +232,7 @@ All routes are under the authenticated layout except `/login` and `/register` (t
 - **Users** (minimal): list members, create a sub-user (username, display name, temporary password with `must_change_password`, one role at account level), disable or enable, reset password. Role editing and per-group assignments come later.
 - **API tokens** (minimal): list, create with name and grants (preset: "Home Assistant: view and control, account level"), show the secret once with a copy button, revoke.
 - **Theme:** System (default), Light, Dark (section 12.2).
-- **Language:** Deutsch (default), English (section 6).
+- **Language:** Deutsch (default), English (section 6). The same switch sits in the footer of the sign-in and registration pages.
 - **Install:** Chromium fires `beforeinstallprompt`; the app stores the event and shows an "Install app" action in the account page and once as a dismissible hint on the list (https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeinstallprompt_event). iOS has no such event; the hint shows the Share, "Zum Home-Bildschirm" instructions instead. Installed state is detected with `matchMedia('(display-mode: standalone)')`.
 
 ### 4.5 Notifications (Task 12)
@@ -853,4 +853,4 @@ Corrections to sections 3.1, 4.4 and 12.6 and to the Task 21 note on grouping mo
 
 ---
 
-Mirrored from `docs/dev/design-web-app.md` at commit d50dd5b5bbaecfc02da4afb95e76c8e466dc7538. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/design-web-app.md` at commit a35da1c528dcd060bfbd8118f84e42f08a3e872d. Edit the file in the repository, not this wiki page.
