@@ -11,7 +11,7 @@ Every MowDeck service publishes an HTTP API under `/api/v1/<service>` on the sam
 | [device-gateway](Reference-Device-Gateway) | `/api/v1/device-gateway` | 1 | Mower links of the installation (operator view). |
 | [entitlements](Reference-Entitlements) | `/api/v1/entitlements` | 8 | What the account's plan allows; usage and limits. |
 | [fleet](Reference-Fleet) | `/api/v1/fleet` | 55 | Mowers, sites, groups, linked cloud accounts, base stations and commands. |
-| [identity](Reference-Identity) | `/api/v1/identity` | 75 | Accounts, users, roles, sessions, API tokens and personal access tokens. |
+| [identity](Reference-Identity) | `/api/v1/identity` | 76 | Accounts, users, roles, sessions, API tokens and personal access tokens. |
 | [notifications](Reference-Notifications) | `/api/v1/notifications` | 22 | Inbox, rules, channels and push devices. |
 | [planner](Reference-Planner) | `/api/v1/planner` | 8 | Mowing patterns, spot paths and plans. |
 | [realtime](Reference-Realtime) | `/api/v1/realtime` | 0 | The WebSocket for live state and command results (protocol in the guide). |
@@ -25,4 +25,4 @@ The raw OpenAPI 3.1 documents are in [`apps/web/openapi`](https://github.com/luk
 
 ---
 
-Mirrored from `docs/reference/api/index.md` at commit 07eeaceb31d96dee0ab460317f014c7719f83f9c. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/index.md` at commit 74312c4db261f8bce0412791408d375e2dc9b749. Edit the file in the repository, not this wiki page.
