@@ -45,4 +45,4 @@ Source research (verified 2026-10-27): the Bayerische Vermessungsverwaltung publ
 
 ---
 
-Mirrored from `docs/adr/0054-aerial-photo-under-the-map.md` at commit 74312c4db261f8bce0412791408d375e2dc9b749. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0054-aerial-photo-under-the-map.md` at commit 19df91dea97494481133b3e3d483de36f52d421a. Edit the file in the repository, not this wiki page.

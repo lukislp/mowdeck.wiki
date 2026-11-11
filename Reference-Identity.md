@@ -1920,4 +1920,4 @@ A widget credential: an API token for the iOS widgets (never with its secret, ex
 
 ---
 
-Mirrored from `docs/reference/api/identity.md` at commit 74312c4db261f8bce0412791408d375e2dc9b749. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/identity.md` at commit 19df91dea97494481133b3e3d483de36f52d421a. Edit the file in the repository, not this wiki page.
