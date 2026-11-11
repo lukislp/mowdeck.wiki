@@ -34,4 +34,4 @@ A joystick sends about ten samples per second. Sending each one as `POST /api/v1
 
 ---
 
-Mirrored from `docs/adr/0026-manual-drive-channel.md` at commit f4a8f10b69d9b77b7d1cd0a921dad3dde70c5338. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0026-manual-drive-channel.md` at commit 1b3278c5940ceb41527b62c357eb64017dcff5bf. Edit the file in the repository, not this wiki page.

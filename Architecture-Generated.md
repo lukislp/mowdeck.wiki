@@ -394,6 +394,11 @@ flowchart LR
 | Subject | Stream | Publishes or requests | Subscribes or answers |
 |---|---|---|---|
 | `account.erase.*` | core | identity | - |
+| `account.erase.entitlements` | core | - | entitlements |
+| `account.erase.fleet` | core | - | fleet |
+| `account.erase.planner` | core | - | planner |
+| `account.erase.scheduler` | core | - | scheduler |
+| `account.erase.telemetry` | core | - | telemetry |
 | `camera.mower.*.relay.*` | CAMERA | camera-relay | fleet |
 | `command.mower.*` | COMMANDS | fleet, realtime, vision | device-gateway, notifications, vision |
 | `command.result.mower.*` | COMMANDS | device-gateway | fleet, realtime, telemetry, vision |
@@ -597,4 +602,4 @@ Services without a database: `agora-bridge`, `assistant`, `camera-relay`, `devic
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit f4a8f10b69d9b77b7d1cd0a921dad3dde70c5338. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 1b3278c5940ceb41527b62c357eb64017dcff5bf. Edit the file in the repository, not this wiki page.
