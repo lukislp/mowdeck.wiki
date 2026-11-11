@@ -101,4 +101,4 @@ The cost of a watched sandbox is not the simulator (the Device-Gateway is about 
 
 ---
 
-Mirrored from `docs/adr/0076-demo-sandboxes.md` at commit 1b3278c5940ceb41527b62c357eb64017dcff5bf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0076-demo-sandboxes.md` at commit 9cbe2b5595d21840113def93fa0281dd5c10a378. Edit the file in the repository, not this wiki page.
