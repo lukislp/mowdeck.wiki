@@ -24,4 +24,4 @@ Deploys are silent for the owner; real outages that coincide with a deploy are r
 
 ---
 
-Mirrored from `docs/adr/0055-deploy-maintenance-window.md` at commit 19df91dea97494481133b3e3d483de36f52d421a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0055-deploy-maintenance-window.md` at commit 1a2c62c63de082cc86b7e7ac11a13f2cc8c09467. Edit the file in the repository, not this wiki page.

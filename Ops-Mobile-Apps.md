@@ -58,7 +58,7 @@ TestFlight builds register with **production** APNs: set `APNS_ENVIRONMENT=produ
 
 ## iPhone: build and install from the Mac
 
-Prerequisites on the Mac: Xcode (from the App Store, opened once, `sudo xcode-select -s /Applications/Xcode.app`), Node.js 24 (24.21 or newer) with `corepack enable` (pnpm), git and a clone of this repository. Everything below also works over SSH from the PC.
+Prerequisites on the Mac: Xcode (from the App Store, opened once, `sudo xcode-select -s /Applications/Xcode.app`), Node.js 24 (24.21 or newer) with pnpm ([set up through Corepack](Dev-Web-App#pnpm-and-corepack)), git and a clone of this repository. Everything below also works over SSH from the PC.
 
 ### One-time setup
 
@@ -386,4 +386,4 @@ The configuration, scripts and native code were written against the Capacitor 8.
 
 ---
 
-Mirrored from `docs/ops/mobile-apps.md` at commit 19df91dea97494481133b3e3d483de36f52d421a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/mobile-apps.md` at commit 1a2c62c63de082cc86b7e7ac11a13f2cc8c09467. Edit the file in the repository, not this wiki page.
