@@ -41,4 +41,4 @@ The last 30 days of what happened to your account, newest first: sign-ins and fa
 
 ---
 
-Mirrored from `docs/guides/security.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/security.md` at commit f4a8f10b69d9b77b7d1cd0a921dad3dde70c5338. Edit the file in the repository, not this wiki page.

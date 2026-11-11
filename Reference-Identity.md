@@ -46,7 +46,7 @@ Rename the account (`can_manage_users`).
 
 **Delete Account**
 
-Request deletion (owner): locked for the grace period. Needs the password in the body or, without it, a recent step-up confirmation.
+Schedule the deletion (owner): locked for the grace period (the owner keeps every permission), purged in every service after it (ADR 0082). 409 while other members exist. Needs the password in the body or, without it, a recent step-up confirmation.
 
 | Parameter | In | Type | Required | Notes |
 | --- | --- | --- | --- | --- |
@@ -1883,4 +1883,4 @@ A widget credential: an API token for the iOS widgets (never with its secret, ex
 
 ---
 
-Mirrored from `docs/reference/api/identity.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/api/identity.md` at commit f4a8f10b69d9b77b7d1cd0a921dad3dde70c5338. Edit the file in the repository, not this wiki page.

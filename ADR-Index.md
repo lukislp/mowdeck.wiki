@@ -85,7 +85,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0079](ADR-0079-Fast-Sandbox-Lifecycle) | Fast demo sandbox claim and release | Accepted |
 | [0080](ADR-0080-Codespaces-Dev-Container) | GitHub Codespaces dev container with the full Compose stack | Accepted |
 | [0081](ADR-0081-Explicit-Consent-Before-Cloud-Ai) | Explicit consent before camera pictures or text go to a cloud AI provider | Accepted |
+| [0082](ADR-0082-Account-Deletion-Inside-The-App) | Deleting your own account inside the app | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit f6efe55ed8a069a5c0e89836b48e1076b56793c6. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit f4a8f10b69d9b77b7d1cd0a921dad3dde70c5338. Edit the file in the repository, not this wiki page.

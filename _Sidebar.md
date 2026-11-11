@@ -99,6 +99,7 @@
   - [ADR 0079: Fast demo sandbox claim and release](ADR-0079-Fast-Sandbox-Lifecycle)
   - [ADR 0080: GitHub Codespaces dev container with the full Compose stack](ADR-0080-Codespaces-Dev-Container)
   - [ADR 0081: Explicit consent before camera pictures or text go to a cloud AI provider](ADR-0081-Explicit-Consent-Before-Cloud-Ai)
+  - [ADR 0082: Deleting your own account inside the app](ADR-0082-Account-Deletion-Inside-The-App)
 - **Development**
   - [Getting started](Dev-Getting-Started)
   - [Service template](Dev-Service-Template)
