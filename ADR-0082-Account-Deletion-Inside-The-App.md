@@ -192,4 +192,4 @@ A guard test (`tools/repo-checks/tests/test_user_erasure_registry.py`) reads eve
 
 ---
 
-Mirrored from `docs/adr/0082-account-deletion-inside-the-app.md` at commit 1a2c62c63de082cc86b7e7ac11a13f2cc8c09467. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0082-account-deletion-inside-the-app.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.

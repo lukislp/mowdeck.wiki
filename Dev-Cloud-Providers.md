@@ -79,4 +79,4 @@ A vendor that shares no area geometry declares the starts its mowers offer in `M
 
 ---
 
-Mirrored from `docs/dev/cloud-providers.md` at commit 1a2c62c63de082cc86b7e7ac11a13f2cc8c09467. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/cloud-providers.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.

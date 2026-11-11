@@ -108,4 +108,4 @@ Saving a provider asks for consent right after it is saved, because the classifi
 
 ---
 
-Mirrored from `docs/adr/0081-explicit-consent-before-cloud-ai.md` at commit 1a2c62c63de082cc86b7e7ac11a13f2cc8c09467. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0081-explicit-consent-before-cloud-ai.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.
