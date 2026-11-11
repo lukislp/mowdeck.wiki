@@ -54,4 +54,4 @@ Consequences: `order` was accepted and validated before but not sent; it is now 
 
 ---
 
-Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0030-mowing-patterns-and-planner.md` at commit 9a8ea60d02ea1eb5fe3e6bdaa849ccd3d85b6f41. Edit the file in the repository, not this wiki page.

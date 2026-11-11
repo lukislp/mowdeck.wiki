@@ -136,4 +136,4 @@ The open question "shared or isolated accounts" is decided in [ADR 0076](ADR-007
 
 ---
 
-Mirrored from `docs/adr/0068-public-demo-mode.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0068-public-demo-mode.md` at commit 9a8ea60d02ea1eb5fe3e6bdaa849ccd3d85b6f41. Edit the file in the repository, not this wiki page.

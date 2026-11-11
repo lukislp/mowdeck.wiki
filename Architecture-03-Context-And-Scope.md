@@ -48,4 +48,4 @@ flowchart LR
 
 ---
 
-Mirrored from `docs/architecture/03-context-and-scope.md` at commit a32fc11dbcd7e3caeae05af4158899d8f788c57a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/03-context-and-scope.md` at commit 9a8ea60d02ea1eb5fe3e6bdaa849ccd3d85b6f41. Edit the file in the repository, not this wiki page.
