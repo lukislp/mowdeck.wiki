@@ -21,4 +21,4 @@ Use one repository with a uv workspace (`libs/*`, `services/*`, `tools/*`) and o
 
 ---
 
-Mirrored from `docs/adr/0004-monorepo-with-uv-workspace.md` at commit 9cbe2b5595d21840113def93fa0281dd5c10a378. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0004-monorepo-with-uv-workspace.md` at commit fe982d5967d1a9f826fe38724c14dc22179f9052. Edit the file in the repository, not this wiki page.
