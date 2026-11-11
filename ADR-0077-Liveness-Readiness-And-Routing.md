@@ -51,4 +51,4 @@ Alongside, as part of the same follow-up: the database pools are bounded and bud
 
 ---
 
-Mirrored from `docs/adr/0077-liveness-readiness-and-routing.md` at commit 7c5edcdcd70ca503dbf167ec2dc4eded6ef2e78a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0077-liveness-readiness-and-routing.md` at commit 07eeaceb31d96dee0ab460317f014c7719f83f9c. Edit the file in the repository, not this wiki page.

@@ -21,4 +21,4 @@ Use PostgreSQL 16 everywhere. In self-hosted mode there is one PostgreSQL instan
 
 ---
 
-Mirrored from `docs/adr/0006-postgresql-for-all-persistence.md` at commit 7c5edcdcd70ca503dbf167ec2dc4eded6ef2e78a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0006-postgresql-for-all-persistence.md` at commit 07eeaceb31d96dee0ab460317f014c7719f83f9c. Edit the file in the repository, not this wiki page.

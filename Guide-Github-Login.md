@@ -26,4 +26,4 @@ In the iPhone or Android app the panel tells you to link GitHub in the browser; 
 
 ---
 
-Mirrored from `docs/guides/github-login.md` at commit 7c5edcdcd70ca503dbf167ec2dc4eded6ef2e78a. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/github-login.md` at commit 07eeaceb31d96dee0ab460317f014c7719f83f9c. Edit the file in the repository, not this wiki page.
