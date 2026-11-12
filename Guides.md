@@ -7,6 +7,7 @@
 - [Signing in with Apple](Guide-Apple-Login): the same with your Apple ID.
 - [Confirming critical actions](Guide-Step-Up): why MowDeck asks for your passkey or password again.
 - [Your security page](Guide-Security): signed-in devices, signing one out, alerts about new sign-ins and the security events.
+- [Deleting your account or yourself](Guide-Delete-Account): where to find it in the app, what is deleted at once or after the waiting period, cancelling, and what may remain.
 - [Error codes in plain words](Guide-Error-Codes): what an error code means, where MowDeck explains it, and the searchable list of your mower's codes in its settings.
 - [Aerial photo under the map](Guide-Aerial-Photo): lay a photo of your garden under the mower map, with an opacity slider.
 - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets): home and lock screen widgets, the map widget and the Live Activity of a job.
@@ -18,4 +19,4 @@
 
 ---
 
-Mirrored from `docs/guides/index.md` at commit 57d1a67d517716dc0956f51231e9d24412ee03aa. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/index.md` at commit 8ee98f6575ec2e217cee42f31788b66abe284196. Edit the file in the repository, not this wiki page.

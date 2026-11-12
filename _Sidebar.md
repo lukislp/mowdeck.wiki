@@ -151,6 +151,7 @@
   - [Signing in with Apple](Guide-Apple-Login)
   - [Confirming critical actions](Guide-Step-Up)
   - [Your security page](Guide-Security)
+  - [Deleting your account or yourself](Guide-Delete-Account)
   - [iPhone widgets and the mowing Live Activity](Guide-Ios-Widgets)
   - [Apple Watch](Guide-Apple-Watch)
   - [The setup tour](Guide-Setup-Tour)
