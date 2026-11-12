@@ -86,7 +86,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0080](ADR-0080-Codespaces-Dev-Container) | GitHub Codespaces dev container with the full Compose stack | Accepted |
 | [0081](ADR-0081-Explicit-Consent-Before-Cloud-Ai) | Explicit consent before camera pictures or text go to a cloud AI provider | Accepted |
 | [0082](ADR-0082-Account-Deletion-Inside-The-App) | Deleting your own account inside the app | Accepted |
+| [0083](ADR-0083-Payments-Ledger-And-Operator-Dashboard) | Payments ledger and operator dashboard | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 4340d59a48558d8e500a8964409de9cbadc48cba. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit 3bef5e5e3fee108c0a0082ec76312c44477bf6d2. Edit the file in the repository, not this wiki page.
