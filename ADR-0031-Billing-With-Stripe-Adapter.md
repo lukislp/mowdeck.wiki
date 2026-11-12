@@ -32,8 +32,8 @@ Considered: putting billing into Entitlements (rejected: money and permission ar
 - An installation that sells plans sets `COMPOSE_PROFILES=billing`, `ENTITLEMENTS_BILLING_ENABLED=true`, the Stripe keys and the price ids, and adds the webhook endpoint in Stripe; nothing else is configured per plan.
 - Payment problems never stop a mower: `grace` and `expired` keep viewing and the emergency stop (ADR 0028).
 - stripe-mock verifies every request against Stripe's OpenAPI document but keeps no state and sends no webhooks; the webhook path is covered by signed fixtures. A run against Stripe test mode (Stripe CLI `stripe listen`, `stripe trigger`) is pending the owner's keys.
-- Follow-ups: a `billing` notification kind from `billing.subscription.changed`, account deletion cancelling subscriptions (`BillingService.cancel` exists), further providers behind `PaymentProvider`, real legal texts by the operator.
+- Follow-ups: a `billing` notification kind from `billing.subscription.changed`, account deletion ending the subscriptions and deleting the customer (done: [ADR 0082](ADR-0082-Account-Deletion-Inside-The-App), section 5), further providers behind `PaymentProvider`, real legal texts by the operator.
 
 ---
 
-Mirrored from `docs/adr/0031-billing-with-stripe-adapter.md` at commit 78542f6de6366747f568724c79146dc748cfba97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0031-billing-with-stripe-adapter.md` at commit 57d1a67d517716dc0956f51231e9d24412ee03aa. Edit the file in the repository, not this wiki page.

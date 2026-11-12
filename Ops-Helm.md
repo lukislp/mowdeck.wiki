@@ -311,6 +311,8 @@ Migrations never run inside a service process. How they run depends on where the
 
 **Upgrading from a release before ADR 0074** (NATS without authentication): the render fails until every `secrets.NATS_PASSWORD_*` is given (or `natsAuth.createSecret: false` with your own Secret); add them to your secrets values file first. During the rolling update the old pods lose their NATS connection once the server restarts with the users (they have no credentials) until they are replaced; the new pods move their durable JetStream consumers to their own inbox without losing their position.
 
+**Upgrading from a release in which the account erasure was off** ([ADR 0082](ADR-0082-Account-Deletion-Inside-The-App)): `config.IDENTITY_ERASURE_ENABLED` is now `true` by default. Accounts whose deletion was requested and whose grace period is over are purged at the first sweep after the upgrade, with no second grace period and no notice; a values file that sets it to `false` keeps the purge off. Look first (`select id, name, delete_after from accounts where status = 'deleting'` in the `identity` database), and after the upgrade `kubectl exec deploy/mowdeck-identity -- python -m identity.cli erasures --scheduled`; the steps are the ones of [Compose operations, Account erasure](Ops-Compose#account-erasure). The chart tells Identity that Billing must confirm an erasure when `services.billing.enabled` is true; nothing else is to set.
+
 Migrations are backward compatible (the template's rule), so old pods run against a migrated database during the rolling update, and `wait-for-schema` lets an older image start against a newer schema. Configuration changes roll the pods (checksum annotations). The authorization model follows the same pattern: the bootstrap Job of the new revision writes the model, and the new pods start only once the latest model equals the one in their release (`wait-for-model`), so no pod pins an older model. Rolling back: [Releases](Ops-Release#rolling-back).
 
 ## Backups
@@ -360,4 +362,4 @@ Every service serves Prometheus metrics at `/metrics` on port 8000 (HTTP request
 
 ---
 
-Mirrored from `docs/ops/helm.md` at commit 78542f6de6366747f568724c79146dc748cfba97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/helm.md` at commit 57d1a67d517716dc0956f51231e9d24412ee03aa. Edit the file in the repository, not this wiki page.

@@ -398,6 +398,7 @@ flowchart LR
 | Subject | Stream | Publishes or requests | Subscribes or answers |
 |---|---|---|---|
 | `account.erase.*` | core | identity | - |
+| `account.erase.billing` | core | - | billing |
 | `account.erase.entitlements` | core | - | entitlements |
 | `account.erase.fleet` | core | - | fleet |
 | `account.erase.notifications` | core | - | notifications |
@@ -610,4 +611,4 @@ Services without a database: `agora-bridge`, `assistant`, `camera-relay`, `devic
 
 ---
 
-Mirrored from `docs/architecture/generated.md` at commit 78542f6de6366747f568724c79146dc748cfba97. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/generated.md` at commit 57d1a67d517716dc0956f51231e9d24412ee03aa. Edit the file in the repository, not this wiki page.
