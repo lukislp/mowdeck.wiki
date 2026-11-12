@@ -362,4 +362,4 @@ Every service serves Prometheus metrics at `/metrics` on port 8000 (HTTP request
 
 ---
 
-Mirrored from `docs/ops/helm.md` at commit 8ee98f6575ec2e217cee42f31788b66abe284196. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/helm.md` at commit d2f1ec75d6111ecbaa180e3f0e612423b38d9409. Edit the file in the repository, not this wiki page.
