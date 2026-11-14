@@ -36,7 +36,7 @@ What each service refuses, and what it forces regardless of its variables:
 
 | Service | Refused in demo mode | Forced in demo mode |
 | --- | --- | --- |
-| Identity | everything but `POST /demo/session`, `POST /demo/seed` (seed secret), refresh, logout, the permission check and the setup tour: registration, password, passkey, GitHub and Apple sign-in, the app hand-off, token exchange, personal access tokens, widget credentials, password and passkey changes, step-up, logout everywhere, the security center's alert switch and ending sessions ([ADR 0065](ADR-0065-Security-Center-And-New-Login-Alerts); its overview, sessions and events stay readable), account, users, roles, API tokens, platform | registration `closed`, passkeys, GitHub and Apple off; demo sign-ins remember no device and raise no new-login alert |
+| Identity | everything but `POST /demo/session`, `POST /demo/seed` (seed secret), refresh, logout, the permission check and the setup tour: registration, password, passkey, GitHub and Apple sign-in, the app hand-off, token exchange, personal access tokens, widget credentials, password and passkey changes, step-up, logout everywhere, the security center's alert switch and ending sessions ([ADR 0065](ADR-0065-Security-Center-And-New-Login-Alerts); its overview, sessions and events stay readable), account, users, roles, API tokens, platform | registration `closed`, passkeys, GitHub and Apple off; demo sign-ins remember no device and raise no new-login alert (amended: no `mowdeck_device` cookie is set, a present one is ignored and expired, whatever the sign-in method; `IdentityConfig.remembers_devices`) |
 | Fleet | linking manufacturer accounts, adding, renaming, reconfiguring or removing mowers, the Bluetooth bridge link, every base station change (adding, renaming, removing, its firmware, a mower's base station) | `allowed_connection_kinds = {simulated}` |
 | Device-Gateway | (no API) | only simulated connections are created (`SimulatedOnlyError` for any other kind), no cloud factory, no cloud discovery |
 | Notifications | Web Push subscriptions, APNs devices, Live Activities, ntfy, the test message | no channel at all (the inbox only), no ntfy servers, no push photos |
@@ -136,4 +136,4 @@ The open question "shared or isolated accounts" is decided in [ADR 0076](ADR-007
 
 ---
 
-Mirrored from `docs/adr/0068-public-demo-mode.md` at commit d0d4f1484c82e316ce32914d08c277ddcc1cd113. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0068-public-demo-mode.md` at commit 907588b29ea5686563eb7a05da943eb83c2466d7. Edit the file in the repository, not this wiki page.
