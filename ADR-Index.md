@@ -87,7 +87,8 @@ Every architecture decision is recorded as an ADR in a MADR-like format with the
 | [0081](ADR-0081-Explicit-Consent-Before-Cloud-Ai) | Explicit consent before camera pictures or text go to a cloud AI provider | Accepted |
 | [0082](ADR-0082-Account-Deletion-Inside-The-App) | Deleting your own account inside the app | Accepted |
 | [0083](ADR-0083-Payments-Ledger-And-Operator-Dashboard) | Payments ledger and operator dashboard | Accepted |
+| [0084](ADR-0084-Area-Clear-Confirmation-On-Native-Surfaces) | Area-clear confirmation on the native surfaces | Accepted |
 
 ---
 
-Mirrored from `docs/adr/README.md` at commit 53cc3e83c62ba6aa3a357810a98472a0986f6dfb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/README.md` at commit d0d4f1484c82e316ce32914d08c277ddcc1cd113. Edit the file in the repository, not this wiki page.

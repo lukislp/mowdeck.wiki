@@ -296,7 +296,7 @@ The AI assist approval asks in `AssistStore.approve` (`assist_drive` for a maneu
 
 Questions of different kinds that arrive while the sheet is open (it is non-modal) queue, each with its own wording and answer; only the same kind asked again shares one answer. Leaving the page (`SafetySheet` watches the path) cancels every pending question, so a start cannot fire later on another screen.
 
-Not covered: the Siri intents, widgets and Watch app start a mower with one tap and need native changes.
+The native surfaces ask the same question with the same wording: the widget's Start opens the app's confirmation, Siri and Shortcuts use the system confirmation, the Apple Watch a confirmation dialog ([ADR 0084](ADR-0084-Area-Clear-Confirmation-On-Native-Surfaces); policy and wording in `apps/mobile/ios/MowerWidgetKit`, `MotionSafety.swift`). Keep the native `Localizable.strings` in step when `safety_title`, `safety_statement` or `safety_confirm` change.
 
 ## Manual drive
 
@@ -602,4 +602,4 @@ nginx sends a strict Content Security Policy (`apps/web/nginx/security-headers.c
 
 ---
 
-Mirrored from `docs/dev/web-app.md` at commit 53cc3e83c62ba6aa3a357810a98472a0986f6dfb. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/web-app.md` at commit d0d4f1484c82e316ce32914d08c277ddcc1cd113. Edit the file in the repository, not this wiki page.
