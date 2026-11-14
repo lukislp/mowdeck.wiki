@@ -79,4 +79,4 @@ python3 tools/repo-checks/scripts/compare_builds.py /tmp/fleet-a /tmp/fleet-b
 
 ---
 
-Mirrored from `docs/dev/reproducible-builds.md` at commit 907588b29ea5686563eb7a05da943eb83c2466d7. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/reproducible-builds.md` at commit 3f06fd164c718d856728b34de2acbd64dabca82b. Edit the file in the repository, not this wiki page.
