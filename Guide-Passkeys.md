@@ -22,4 +22,4 @@ Remove its passkey under **Passkeys** after signing in with your password or ano
 
 ---
 
-Mirrored from `docs/guides/passkeys.md` at commit 486d902bc6ed1a38fa761c7017c1080b4ee2cd02. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/guides/passkeys.md` at commit 7ee0f46afae707f4eb97b43dd8b728ad16406aa1. Edit the file in the repository, not this wiki page.
