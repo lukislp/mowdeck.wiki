@@ -250,4 +250,4 @@ How many visitors the demo's host holds, where it breaks first and how to measur
 
 ---
 
-Mirrored from `docs/ops/demo.md` at commit e25917172d66b58969060529dbe3cf80499d8f62. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/demo.md` at commit d4833bb9d75c8d89f469a75a1a804a326ace82cf. Edit the file in the repository, not this wiki page.
