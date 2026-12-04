@@ -51,4 +51,4 @@ To check on hardware before the first real run: what the LUBA reports while it l
 
 ---
 
-Mirrored from `docs/adr/0041-spot-runs-from-the-dock-undock-transit-return.md` at commit d4833bb9d75c8d89f469a75a1a804a326ace82cf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0041-spot-runs-from-the-dock-undock-transit-return.md` at commit 7c5e5c17544da72a18ed5d96065237ead0ac7046. Edit the file in the repository, not this wiki page.

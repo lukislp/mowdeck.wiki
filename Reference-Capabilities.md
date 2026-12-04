@@ -127,7 +127,7 @@ LUBA and Yuka mowers through the Mammotion cloud (MQTT): state, maps, native job
 | LUBA 1 | `Luba` | no |
 | LUBA 2 AWD | `Luba-VS` | no |
 | LUBA 2 AWD X | `Luba-VP` | yes |
-| LUBA mini and LUBA 3 | `Luba-MN`, `Luba-LD`, `Luba-VA`, `Luba-MD`, `Luba-LA`, `Luba-MB`, `Luba-HM`, `Luba-MH`, `Luba-ME`, `Luba-SP`, `Luba-TR`, `Luba-LS`, `Luba-MS` | no |
+| LUBA mini and LUBA 3 | `Luba-MN`, `Luba-LD`, `Luba-VA`, `Luba-MD`, `Luba-LA`, `Luba-MB`, `Luba-HM`, `Luba-MH`, `Luba-ME`, `Luba-SP`, `Luba-TR`, `Taru-MR`, `Luba-LS`, `Luba-MS` | no |
 | Yuka | `Yuka-` | no |
 | Yuka mini | `Yuka-MN`, `Yuka-YM`, `Yuka-VP`, `Yuka-MV`, `Yuka-ML`, `Ezy-VT`, `Yuka-CV`, `Ezy-LD`, `Yuka-HS` | no |
 
@@ -332,4 +332,4 @@ A provider declares its profiles in `ProviderSpec.capability_profiles` ([Cloud p
 
 ---
 
-Mirrored from `docs/reference/capabilities.md` at commit d4833bb9d75c8d89f469a75a1a804a326ace82cf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/reference/capabilities.md` at commit 7c5e5c17544da72a18ed5d96065237ead0ac7046. Edit the file in the repository, not this wiki page.

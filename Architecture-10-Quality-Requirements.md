@@ -17,4 +17,4 @@
 
 ---
 
-Mirrored from `docs/architecture/10-quality-requirements.md` at commit d4833bb9d75c8d89f469a75a1a804a326ace82cf. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/architecture/10-quality-requirements.md` at commit 7c5e5c17544da72a18ed5d96065237ead0ac7046. Edit the file in the repository, not this wiki page.
