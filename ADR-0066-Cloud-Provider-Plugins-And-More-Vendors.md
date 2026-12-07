@@ -107,4 +107,4 @@ Alternatives considered:
 
 ---
 
-Mirrored from `docs/adr/0066-cloud-provider-plugins-and-more-vendors.md` at commit 7c5e5c17544da72a18ed5d96065237ead0ac7046. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0066-cloud-provider-plugins-and-more-vendors.md` at commit 7c45dc040bbc7a9f59dc632a839a486658a64bd8. Edit the file in the repository, not this wiki page.
