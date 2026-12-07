@@ -74,4 +74,4 @@ Verified with the API tests (the strict fake GitHub records every request; a log
 
 ---
 
-Mirrored from `docs/adr/0051-sign-in-with-github.md` at commit eee73e80af280fe20eefdace45e055a65a7acb65. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0051-sign-in-with-github.md` at commit b43689b8167f9e9893fc16c3cfb72bfffe00d695. Edit the file in the repository, not this wiki page.
