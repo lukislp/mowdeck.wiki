@@ -12,11 +12,11 @@ The first job, `changes`, lists the files the pull request changes (the diff bet
 | `docs/**`, `mkdocs.yml`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `GOVERNANCE.md`, `ROADMAP.md` | docs |
 | `infra/helm/**` | helm |
 | `tests/load/**` | compose |
-| `apps/mobile/**` | web (+ gradle-wrapper for the Gradle wrapper; + ios for `apps/mobile/ios/**`, `apps/mobile/scripts/**`, `apps/mobile/capacitor.config.ts` and `apps/mobile/package.json`) |
+| `apps/mobile/**` | web (+ ios for `apps/mobile/ios/**`; + android for `apps/mobile/android/**`, + gradle-wrapper for its Gradle wrapper; + ios and android for `apps/mobile/scripts/**`, `apps/mobile/capacitor.config.ts` and `apps/mobile/package.json`) |
 | `apps/web/**`, `libs/mowdeck-ui/**`, `tools/ts-codegen/**`, `services/matter-server/**`, `package.json`, `pnpm-lock.yaml`, `.node-version`, `.corepack-version`, ESLint/Stylelint/Prettier configuration | web, docker, camera-relay-media, e2e, e2e-web, e2e-demo (`apps/web/openapi/**` also python and docs) |
 | `services/**`, `libs/**` | python, docs, docker, camera-relay-media, e2e, e2e-web, e2e-demo (`libs/**` also openfga-model) |
-| `pyproject.toml`, `uv.lock`, `.python-version`, `infra/compose/**`, `infra/mirror-env.sh`, `infra/openfga/**`, `infra/billing/**`, `infra/entitlements/**` | every job except web, gradle-wrapper and ios |
-| `tests/e2e/**` | python, e2e |
+| `pyproject.toml`, `uv.lock`, `.python-version`, `infra/compose/**`, `infra/mirror-env.sh`, `infra/openfga/**`, `infra/billing/**`, `infra/entitlements/**` | every job except web, gradle-wrapper, ios and android |
+| `patches/**` (pnpm patches of third-party packages) | web, ios, android and the image and stack jobs |
 | `tests/e2e-web/**` | web, compose, e2e-web, e2e-demo |
 | `LICENSE`, `LICENSING.md`, `LICENSES/**` (copied into every image) | docs and the image and stack jobs |
 | anything else | every job |
@@ -56,4 +56,4 @@ A pull request that only changes CI configuration releases nothing (details in [
 
 ---
 
-Mirrored from `docs/dev/ci.md` at commit b43689b8167f9e9893fc16c3cfb72bfffe00d695. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/dev/ci.md` at commit 5032aff4fd8d750d2b149334b66338d6c3285f86. Edit the file in the repository, not this wiki page.

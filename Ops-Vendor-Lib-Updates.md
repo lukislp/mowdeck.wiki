@@ -80,4 +80,4 @@ A new adapter declares its library in `[tool.mowdeck.adapter] vendor-modules`. A
 
 ---
 
-Mirrored from `docs/ops/vendor-lib-updates.md` at commit b43689b8167f9e9893fc16c3cfb72bfffe00d695. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/vendor-lib-updates.md` at commit 5032aff4fd8d750d2b149334b66338d6c3285f86. Edit the file in the repository, not this wiki page.

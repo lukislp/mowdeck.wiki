@@ -46,4 +46,4 @@ Both families are consumed like the telemetry stream: ephemeral consumers on `ev
 
 ---
 
-Mirrored from `docs/adr/0018-realtime-websocket-protocol.md` at commit b43689b8167f9e9893fc16c3cfb72bfffe00d695. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/adr/0018-realtime-websocket-protocol.md` at commit 5032aff4fd8d750d2b149334b66338d6c3285f86. Edit the file in the repository, not this wiki page.
