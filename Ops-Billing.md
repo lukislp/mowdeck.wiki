@@ -162,4 +162,4 @@ API (operator admins): `GET /api/v1/billing/operator/payments?months=12` (1 to 3
 
 ---
 
-Mirrored from `docs/ops/billing.md` at commit 5032aff4fd8d750d2b149334b66338d6c3285f86. Edit the file in the repository, not this wiki page.
+Mirrored from `docs/ops/billing.md` at commit 213221ba22277552d48ea464c07b488bc9943fb1. Edit the file in the repository, not this wiki page.
